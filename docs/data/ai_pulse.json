@@ -171,14 +171,14 @@
       ]
     },
     {
-      "title": "[cs.AI] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attac...",
-      "url": "http://arxiv.org/abs/2611.41910v1",
+      "title": "[cs.AI] Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery ...",
+      "url": "http://arxiv.org/abs/2612.02456v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Chenchen Jing, Hongli Guo, Huarong Jia",
-      "published_at": "2026-11-30",
+      "authors": "John Lau, Ziheng Tan, Chenyu Lu",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -187,14 +187,14 @@
       ]
     },
     {
-      "title": "[cs.AI] RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-st...",
-      "url": "http://arxiv.org/abs/2611.41908v1",
+      "title": "[cs.AI] WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them...",
+      "url": "http://arxiv.org/abs/2612.02446v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng",
-      "published_at": "2026-11-30",
+      "authors": "Xi Lin, Zhixu Li, Wenqian Zhang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -203,14 +203,14 @@
       ]
     },
     {
-      "title": "[cs.AI] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barri...",
-      "url": "http://arxiv.org/abs/2611.41906v1",
+      "title": "[cs.AI] SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggl...",
+      "url": "http://arxiv.org/abs/2612.02447v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou",
-      "published_at": "2026-11-30",
+      "authors": "Minkyeong Jeon, Seokju Cho, Eunju Yang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -219,14 +219,14 @@
       ]
     },
     {
-      "title": "[cs.AI] EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data...",
-      "url": "http://arxiv.org/abs/2611.41901v1",
+      "title": "[cs.AI] Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great ...",
+      "url": "http://arxiv.org/abs/2612.02442v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu",
-      "published_at": "2026-11-30",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -235,14 +235,14 @@
       ]
     },
     {
-      "title": "[cs.AI] The Emergence of Action Spaces in Reinforcement Learning",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through i...",
-      "url": "http://arxiv.org/abs/2611.41888v1",
+      "title": "[cs.AI] Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on...",
+      "url": "http://arxiv.org/abs/2612.02437v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan",
-      "published_at": "2026-11-30",
+      "authors": "Caroline Choi, Neil Band, Nick Rui",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -251,14 +251,14 @@
       ]
     },
     {
-      "title": "[cs.AI] Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
-      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mec...",
-      "url": "http://arxiv.org/abs/2611.41871v1",
+      "title": "[cs.AI] When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The ex...",
+      "url": "http://arxiv.org/abs/2612.02436v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Tobias Möltner, Peter Manzl, Sebastian Weyrer",
-      "published_at": "2026-11-30",
+      "authors": "Luis Leal",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -267,14 +267,14 @@
       ]
     },
     {
-      "title": "[cs.AI] MExAS: Measuring Exhaustive Agentic Search",
-      "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the proble...",
-      "url": "http://arxiv.org/abs/2611.41869v1",
+      "title": "[cs.AI] EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human ...",
+      "url": "http://arxiv.org/abs/2612.02431v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson",
-      "published_at": "2026-11-30",
+      "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -283,14 +283,14 @@
       ]
     },
     {
-      "title": "[cs.AI] Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imper...",
-      "url": "http://arxiv.org/abs/2611.41862v1",
+      "title": "[cs.AI] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how...",
+      "url": "http://arxiv.org/abs/2612.02428v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Milad Aghajohari, Kamran Chitsaz, Sarath Chandar",
-      "published_at": "2026-11-30",
+      "authors": "Xinye Li, Liuzhou Zhang, Te Sun",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -299,14 +299,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
-      "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 el...",
-      "url": "http://arxiv.org/abs/2611.41880v1",
+      "title": "[cs.CR Security] Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs",
+      "summary": "Confidential Virtual Machines (CVMs) are increasingly deployed to secure proprietary workloads and data in multi-tenant cloud environments. However, the Trusted Computing Base (TCB) of CVMs includes a complex and potenti...",
+      "url": "http://arxiv.org/abs/2612.02371v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Ziyuan Wang, Genliang Zhu, Xiaobo Chen",
-      "published_at": "2026-11-30",
+      "authors": "Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -316,14 +316,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
-      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one mod...",
-      "url": "http://arxiv.org/abs/2611.41870v1",
+      "title": "[cs.CR Security] How Not to Anonymize Search Logs",
+      "summary": "Article 6(11) of the European Union's Digital Markets Act (DMA) requires designated search engines to share user data including ranking, query, click, and view data with eligible online search engines, and requires that ...",
+      "url": "http://arxiv.org/abs/2612.02344v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Engin Deniz Alpman, Hüseyin Oktay Altun",
-      "published_at": "2026-11-30",
+      "authors": "Kareem Amin, Alessandro Epasto, Alex Kulesza",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -333,14 +333,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Security Fix Dynamics: the Case of the Linux Kernel",
-      "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes,...",
-      "url": "http://arxiv.org/abs/2611.41856v1",
+      "title": "[cs.CR Security] Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
+      "summary": "Autonomous-agent security certifications increasingly inform deployment decisions. However, deployed agents publish a security charter and act on beliefs no certification mechanism tests, spanning administrator authority...",
+      "url": "http://arxiv.org/abs/2612.02340v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Nicholas CL Beale",
-      "published_at": "2026-11-30",
+      "authors": "Youssef Hamdi Zafan Ibrahim, Mohammed Khalaf Salama",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -350,14 +350,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Flowsh: An Information Flow-Controlled Shell for AI Agents",
-      "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection ...",
-      "url": "http://arxiv.org/abs/2611.41839v1",
+      "title": "[cs.CR Security] AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+      "summary": "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecti...",
+      "url": "http://arxiv.org/abs/2612.02318v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Juhee Kim, Leon Trampert, Boris Köpf",
-      "published_at": "2026-11-30",
+      "authors": "Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -367,14 +367,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion",
-      "summary": "We introduce prism tables, which improve the time-memory tradeoff for inverting a function $f\\colon[N]\\to[N]$ by a factor of $\\log N$. For a random function, it gives $TM^2=O(N^2/\\log N)$, the first asymptotic improvemen...",
-      "url": "http://arxiv.org/abs/2611.41810v1",
+      "title": "[cs.CR Security] Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
+      "summary": "We propose a novel cognitive biometrics modality based on written language-usage of an individual. This is a feasibility study using Internet-scale blogs, with tens of thousands of authors to create a cognitive fingerpri...",
+      "url": "http://arxiv.org/abs/2612.02279v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Moni Naor, Michael Sieradzki",
-      "published_at": "2026-11-30",
+      "authors": "Neeti Pokhriyal, Kshitij Tayal, Ifeoma Nwogu",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -384,14 +384,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Verifying $\\varepsilon$-Differential Privacy Bit by Bit",
-      "summary": "We propose a symbolic execution method for verifying $\\varepsilon$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic. In contrast to existing approaches, which reason over the real n...",
-      "url": "http://arxiv.org/abs/2611.41787v1",
+      "title": "[cs.CR Security] Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+      "summary": "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning. Privacy audits of tabular synthetic data, however, large...",
+      "url": "http://arxiv.org/abs/2612.02259v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Zachary Susag, Justin Hsu",
-      "published_at": "2026-11-30",
+      "authors": "Joshua Ward, Haoyuan Cheng, Yue Zhang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -401,14 +401,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] LLMs Leak Secrets Through Unrelated Outputs",
-      "summary": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probabil...",
-      "url": "http://arxiv.org/abs/2611.41785v1",
+      "title": "[cs.CR Security] Two-Photon Communication and Mediated Parity Agreement with Remote Optical Couplers",
+      "summary": "A reader sends one photon into each input of a remotely controlled two-port coupler and measures both returning modes. Selecting complete reflection or balanced mixing encodes one classical bit in the split or bunched oc...",
+      "url": "http://arxiv.org/abs/2612.02252v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Kayshav Bhardwaj, Yigitcan Kaya, Christopher Kruegel",
-      "published_at": "2026-11-30",
+      "authors": "Luis Adrián Lizama-Pérez",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -418,14 +418,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
-      "summary": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent on...",
-      "url": "http://arxiv.org/abs/2611.41714v1",
+      "title": "[cs.CR Security] Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+      "summary": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of this...",
+      "url": "http://arxiv.org/abs/2612.02245v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Hisham Ali, Vasileios Mavroeidis, Nikolaos Pitropakis",
-      "published_at": "2026-11-30",
+      "authors": "Luciano Juvinski",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -435,47 +435,15 @@
       ]
     },
     {
-      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-      "summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their ...",
-      "url": "https://huggingface.co/papers/2611.39694",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 7",
-      "upvotes": 7,
-      "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai",
-      "published_at": "2026-11-28",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities...",
-      "url": "https://huggingface.co/papers/2611.41879",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 12",
-      "upvotes": 12,
-      "authors": "Dong Chen, Shuai Ge, Yu Fu",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
-      "summary": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing differ...",
-      "url": "https://huggingface.co/papers/2611.38972",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind...",
+      "url": "https://huggingface.co/papers/2612.00750",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
       "badge": "⭐ 2",
       "upvotes": 2,
-      "authors": "Yu Liu, Yuedong Tan, Zhilin Liu",
-      "published_at": "2026-11-27",
+      "authors": "Sixue Xing, Kerui Wu, Haoyu He",
+      "published_at": "2026-11-30",
       "tags": [
         "paper",
         "arxiv",
@@ -483,15 +451,15 @@
       ]
     },
     {
-      "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-      "summary": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactiv...",
-      "url": "https://huggingface.co/papers/2611.41539",
+      "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+      "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark t...",
+      "url": "https://huggingface.co/papers/2612.01883",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 0",
-      "upvotes": 0,
-      "authors": "Tatsuki Okada, Yusuke Sakai, Taro Watanabe",
-      "published_at": "2026-11-29",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Simone Caldarella, Matteo Farina, Rahaf Aljundi",
+      "published_at": "2026-11-30",
       "tags": [
         "paper",
         "arxiv",
@@ -499,62 +467,14 @@
       ]
     },
     {
-      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-      "summary": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central ...",
-      "url": "https://huggingface.co/papers/2611.36487",
+      "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+      "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running...",
+      "url": "https://huggingface.co/papers/2611.37246",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Amy Xin, Xinming Xu, Yunjia Qi",
-      "published_at": "2026-11-25",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
-      "summary": "It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially large...",
-      "url": "https://huggingface.co/papers/2611.41554",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 0",
-      "upvotes": 0,
-      "authors": "Tatsuki Okada, Toru Sugimoto, Yusuke Sakai",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
-      "summary": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex output...",
-      "url": "https://huggingface.co/papers/2611.39795",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 10",
-      "upvotes": 10,
-      "authors": "Zhangyue Yin, Yufei Huang, Xiong Kuang",
-      "published_at": "2026-11-28",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair",
-      "summary": "Outpainting models decide what to paint, but the sides to extend and the amount on each side are still set by the user. We present ANON (Asymmetric and Narrated Outward-expansion Network), a fine-tuned vision-language mo...",
-      "url": "https://huggingface.co/papers/2611.37640",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 7",
-      "upvotes": 7,
-      "authors": "Kuan-Lin Chen, Yuan-Kang Lee, Chia-Che Chang",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Albert Garifullin, Nikolay Mayorov, Nikolay Petrov",
       "published_at": "2026-11-26",
       "tags": [
         "paper",
@@ -563,175 +483,15 @@
       ]
     },
     {
-      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cr...",
-      "url": "https://huggingface.co/papers/2611.41909",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 37",
-      "upvotes": 37,
-      "authors": "Xu He, Runqi Wang, Hejia Chen",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
-      "summary": "Given a continuous RGB-D stream and a language request, streaming 3D affordance grounding requires an agent to decide when to respond and where to locate the requested functional part using only observations available so...",
-      "url": "https://huggingface.co/papers/2611.34067",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 8",
-      "upvotes": 8,
-      "authors": "Wenting Luan, Weilong Yan, Siqi Lu",
-      "published_at": "2026-11-24",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-      "summary": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We ...",
-      "url": "https://huggingface.co/papers/2611.40952",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 4",
-      "upvotes": 4,
-      "authors": "Meng Yang, Rongxue Li, Shurui Li",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-      "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representati...",
-      "url": "https://huggingface.co/papers/2611.41446",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 11",
-      "upvotes": 11,
-      "authors": "Daehyeon Choi, Sangwoo Youn, Chanho Park",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
-      "summary": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. Howe...",
-      "url": "https://huggingface.co/papers/2611.41711",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Jiho Choi, Inha Kang, Seojeong Park",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-      "summary": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers g...",
-      "url": "https://huggingface.co/papers/2611.41277",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 11",
-      "upvotes": 11,
-      "authors": "Anbang Wang, Jiahao Lu, Yongsen Mao",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-      "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them onl...",
-      "url": "https://huggingface.co/papers/2611.40295",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 14",
-      "upvotes": 14,
-      "authors": "Minjung Shin, Sooyeon Go, Dongseok Shim",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
-      "summary": "Earth-observation (EO) foundation models are pretrained on large satellite archives with substantial spatial redundancy. While these archives are often sampled using hand-designed geographic and metadata-based rules, the...",
-      "url": "https://huggingface.co/papers/2611.41412",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Guillaume Astruc, Nicolas Gonthier, Clément Mallet",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
-      "summary": "4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. W...",
-      "url": "https://huggingface.co/papers/2611.40544",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Longjun Luo, Weilong Yan, Hongbin Xu",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
-      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes....",
-      "url": "https://huggingface.co/papers/2611.40972",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 31",
-      "upvotes": 31,
-      "authors": "Yi Wang, Xin Zhao, Tian Meng",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
-      "summary": "Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior me...",
-      "url": "https://huggingface.co/papers/2611.38522",
+      "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+      "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is esse...",
+      "url": "https://huggingface.co/papers/2611.10746",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
       "badge": "⭐ 1",
       "upvotes": 1,
-      "authors": "Quan Dao, Tuan Pham, Anh Nguyen",
-      "published_at": "2026-11-27",
+      "authors": "Deguo Xia, Zihan Li, Jiaqi Wang",
+      "published_at": "2026-11-23",
       "tags": [
         "paper",
         "arxiv",
@@ -739,14 +499,14 @@
       ]
     },
     {
-      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
-      "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive deco...",
-      "url": "https://huggingface.co/papers/2611.40926",
+      "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+      "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collec...",
+      "url": "https://huggingface.co/papers/2612.00084",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 30",
-      "upvotes": 30,
-      "authors": "Qinglong Zhang, Yun Liu, Yunjia Xi",
+      "badge": "⭐ 2",
+      "upvotes": 2,
+      "authors": "Dong Xie, Jiaosai Li, Zhilan Yang",
       "published_at": "2026-11-29",
       "tags": [
         "paper",
@@ -755,126 +515,420 @@
       ]
     },
     {
-      "title": "[CRITICAL] CVE-2026-137199 (CWE-78): cross-spawn: Command injection on Windows when spawning batch files",
-      "summary": "### Impact\n\nOn Windows, `cross-spawn` runs commands that aren't executables (`.exe` or `.com`), such as batch files (`.bat` or `.cmd`), through `cmd.exe`, and escapes the command and its arguments for it.\n\nA batch file t...",
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "CRITICAL",
-      "published_at": "2026-12-01",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recip...",
+      "url": "https://huggingface.co/papers/2612.02432",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 2",
+      "upvotes": 2,
+      "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao",
+      "published_at": "2026-11-30",
       "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-78"
+        "paper",
+        "arxiv",
+        "ai-research"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137200 (CWE-248): Socket.IO: Engine.IO DoS via unhandled upgrade error",
-      "summary": "### Summary\n\nA Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to **unhandled socket errors** when processing invalid upgrade requests. If a client sends an upgrade request to a non-Engine.IO path an...",
-      "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+      "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+      "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to stee...",
+      "url": "https://huggingface.co/papers/2611.39630",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 10",
+      "upvotes": 10,
+      "authors": "Paul Gavrikov, Arnas Uselis, Jovita Lukasik",
+      "published_at": "2026-11-28",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+      "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, w...",
+      "url": "https://huggingface.co/papers/2611.36705",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Mirko Casu, Sebastiano Battiato, Andrea Cavallaro",
+      "published_at": "2026-11-25",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breakin...",
+      "url": "https://huggingface.co/papers/2612.01881",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Dolly Sah, Tanmay Sah, Harshul Jain",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+      "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that an...",
+      "url": "https://huggingface.co/papers/2611.37400",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Georgios Feretzakis, Alexandros Papaspyridis",
+      "published_at": "2026-11-26",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+      "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We iden...",
+      "url": "https://huggingface.co/papers/2611.36272",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 8",
+      "upvotes": 8,
+      "authors": "Philippe Bich, Chiara Boretti, Hyun-Min Chang",
+      "published_at": "2026-11-25",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Stereo Geometry Transformer",
+      "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for fu...",
+      "url": "https://huggingface.co/papers/2612.01501",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Junpeng Jing, Yihan Wang, Zhelun Shen",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally...",
+      "url": "https://huggingface.co/papers/2612.00173",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Zhaoyang Chu, Tianyi Zhao, Shuaiting Li",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-co...",
+      "url": "https://huggingface.co/papers/2612.01153",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 15",
+      "upvotes": 15,
+      "authors": "Heng-Zhuang Li, Zhen Xu, Hao-Run Cai",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Steering Policies with Emergent Registers",
+      "summary": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or av...",
+      "url": "https://huggingface.co/papers/2612.01958",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Bahri Batuhan Bilecen, Korrawe Karunratanakul, Vasileios Choutas",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+      "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteri...",
+      "url": "https://huggingface.co/papers/2612.00189",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 6",
+      "upvotes": 6,
+      "authors": "Michael Glöckler, Hannah Kniesel, Xi Wang",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+      "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce p...",
+      "url": "https://huggingface.co/papers/2612.02445",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+      "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anyth...",
+      "url": "https://huggingface.co/papers/2611.38227",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 7",
+      "upvotes": 7,
+      "authors": "Yifei Liu, Jiahui Sun, Huaxi Huang",
+      "published_at": "2026-11-26",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, exi...",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 15",
+      "upvotes": 15,
+      "authors": "Ziheng Wang, Chengyi Yang, Renxu Bao",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional ...",
+      "url": "https://huggingface.co/papers/2611.40699",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 8",
+      "upvotes": 8,
+      "authors": "Guanzhou Lan, Xukun Qin, Pingrui Zhang",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140234 (CWE-158): node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "summary": "### Summary\n\nNames are cut at the first NUL with `.replace(/\\0.*/, '')`. Without the `s` flag, `.` doesn't match `\\n`, `\\r`, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NU...",
+      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-248"
+        "cwe-158"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137181 (CWE-863): OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-      "summary": "In OpenFGA, the Check or BatchCheck APIs, as well as ListObjects or StreamedListObjects with `--listObjects-pipeline-enabled=false`, could return incorrect results.\n\n### Preconditions\n\nThis applies if all of the followin...",
-      "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf",
+      "title": "[HIGH] CVE-2026-140235 (CWE-20, CWE-436): node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "summary": "### Summary\nnode-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifi...",
+      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-863"
+        "cwe-20",
+        "cwe-436"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-139995 (CWE-400, CWE-407): React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-      "summary": "React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, potentially resulting in denial of service.\n\n**Affected Modes:** Framewo...",
-      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+      "title": "[HIGH] CVE-2026-140236 (CWE-436): node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "summary": "### Summary\n\nThe GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped `Header.decode` from applying extended-header values to non-file blocks. `ReadEntry`, however, still copies the PAX `size` onto meta entries (GNU long-name/...",
+      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-400",
-        "cwe-407"
+        "cwe-436"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-139996 (CWE-1321): React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-      "summary": "A prototype pollution vulnerability in React Router’s data deserialization may allow attacker-controlled serialized data to interfere with application behavior, potentially compromising application integrity or availabil...",
-      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "HIGH",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-1321"
-      ]
-    },
-    {
-      "title": "[MEDIUM] CVE-2026-139994 (CWE-79): React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
-      "summary": "React Router’s unstable React Server Components support contains a cross-site scripting vulnerability when rendering redirects containing untrusted input, potentially allowing JavaScript execution in the application’s or...",
-      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+      "title": "[MEDIUM] CVE-2026-140237 (CWE-436): node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+      "summary": "### Summary\n\nA crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both `tar.list()` and `tar.extract()...",
+      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-79"
+        "cwe-436"
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-4whp-jx7j-xvrm (CWE-79): Hugo highlight wrapperClass option allows stored cross-site scripting",
-      "summary": "### Summary\n\nThe `wrapperClass` option of the built-in `highlight` shortcode (and the `transform.Highlight` template function) was written unescaped into the wrapping `<div class=\"...\">`, allowing a content author to inj...",
-      "url": "https://github.com/advisories/GHSA-4whp-jx7j-xvrm",
+      "title": "[HIGH] CVE-2026-140238 (CWE-22, CWE-93): node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "summary": "### Summary\n\nnode-tar's PAX extended-header **record framing is not enforced by byte length**, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbit...",
+      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-79"
+        "cwe-22",
+        "cwe-93"
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-r48v-r4vw-h9v8 (CWE-22): Hugo: Build-host file disclosure through path traversal in vendored module metadata",
-      "summary": "### Summary\n\nA theme or module can ship a `_vendor/modules.txt` with an import path containing `..` segments. Hugo used this path as the module's root directory without checking that it stays inside `_vendor`, so a malic...",
-      "url": "https://github.com/advisories/GHSA-r48v-r4vw-h9v8",
+      "title": "[HIGH] CVE-2026-140239 (CWE-20, CWE-345): node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "summary": "## Summary\n\nA tar archive with a **Global Extended Header** (PAX type `g`) with a `linkpath` field injects that value into every entry returned by `tar.Parser` , including plain `File` and `Directory` entries, with **zer...",
+      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-20",
+        "cwe-345"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140240 (CWE-401, CWE-407, CWE-770): node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "summary": "### Summary\n\nThe GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of `entry.path` with `maxDepth`. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with ...",
+      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-401",
+        "cwe-407",
+        "cwe-770"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140241 (CWE-248, CWE-755): node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "summary": "### Summary\nAn unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd sup...",
+      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-248",
+        "cwe-755"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140242 (CWE-1284): node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "summary": "## Summary\n\n`tar` (node-tar) does not validate that a numeric `size` value supplied through a PAX extended header (typeflag `x`) is finite before it is applied to the following archive entry. A PAX record such as `17 siz...",
+      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-1284"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140244 (CWE-22, CWE-59): node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "summary": "### Summary\n\nnode-tar checks that a symlink's target stays inside `cwd`, but the check is lexical. It runs `path.resolve(dirname, linkpath)`, which collapses `..` without following symlinks. Entry 1 `s1 -> .` is accepted...",
+      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-22",
+        "cwe-59"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140245 (CWE-22): node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "summary": "### Summary\n\nA relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is ...",
+      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
@@ -884,125 +938,151 @@
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-cx3c-rmcx-ff35 (CWE-172): OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
-      "summary": "## Summary\n\nThe exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then ...",
-      "url": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-172"
-      ]
-    },
-    {
-      "title": "[MEDIUM] CVE-2026-137196 (CWE-400, CWE-405, CWE-770): Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-      "summary": "`glob` sets `braceExpandMax: 10_000` when it parses *pattern* patterns, but the `Ignore` class builds its own `minimatch` options and omits `braceExpandMax` entirely, so ignore patterns fall back to minimatch's default o...",
-      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-400",
-        "cwe-405",
-        "cwe-770"
-      ]
-    },
-    {
-      "title": "[HIGH] CVE-2026-137190 (CWE-78, CWE-95): Vite+: Shell Command Injection via an Unvalidated Registry Version String",
-      "summary": "## Summary\n\n`vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file sel...",
-      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+      "title": "[HIGH] CVE-2026-140246 (CWE-22, CWE-59): node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "summary": "### Summary\n\nOn a non-Windows host, extracting a crafted tar with default options makes node-tar (<= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the docu...",
+      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-78",
-        "cwe-95"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137191 (CWE-494, CWE-829): Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
-      "summary": "## Summary\n\nA newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own ...",
-      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
+      "title": "[HIGH] CVE-2026-140247 (CWE-22, CWE-59): node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "summary": "## Summary\nWith default options, `tar.x()` / `Unpack` / `UnpackSync` can be made to create `SymbolicLink` entries whose targets resolve outside the extraction directory, although the README states that \"`Link` and `Symbo...",
+      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-494",
-        "cwe-829"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] GHSA-8r27-mm5g-38ww (CWE-129): blakesmith/ar: Denial of service through negative archive-member size",
-      "summary": "Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count,...",
-      "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww",
+      "title": "[HIGH] CVE-2026-140248 (CWE-59): node-tar: Nested symlink target can escape node-tar extraction root",
+      "summary": "## Summary\n\nWith default `preservePaths: false`, `tar` 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second ...",
+      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-129"
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] GHSA-q8r2-h7c5-29vp (CWE-248): Go Event Log: Denial of service through unknown event types",
-      "summary": "In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.U...",
-      "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
+      "title": "[HIGH] CVE-2026-140249 (CWE-22, CWE-59): node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "summary": "### Summary\n\nSummary\nWith default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a di...",
+      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-248"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[MEDIUM] CVE-2026-137188 (CWE-918): PinePaper MCP: Server-side request forgery in URL fetching",
-      "summary": "### Summary\n\nIn @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local...",
-      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "Hacker News (418 pts, 88 comments) by @estebandalelr",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "418 pts",
+      "upvotes": 418,
+      "published_at": "Hôm nay",
       "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-918"
+        "hackernews",
+        "tech-news",
+        "discussion"
       ]
     },
     {
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "summary": "Hacker News (83 pts, 15 comments) by @miohtama",
-      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "Hacker News (67 pts, 44 comments) by @ivorius",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "67 pts",
+      "upvotes": 67,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "summary": "Hacker News (437 pts, 186 comments) by @baud147258",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "437 pts",
+      "upvotes": 437,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "Hacker News (1671 pts, 653 comments) by @mtw14",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "1671 pts",
+      "upvotes": 1671,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "summary": "Hacker News (253 pts, 311 comments) by @speckx",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "253 pts",
+      "upvotes": 253,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+      "summary": "Hacker News (83 pts, 36 comments) by @geox",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
       "source": "Hacker News",
       "category": "Hacker News Tech",
       "badge": "83 pts",
@@ -1015,13 +1095,13 @@
       ]
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "Hacker News (612 pts, 315 comments) by @nwcs",
-      "url": "https://cirg.org/statements/1/",
+      "title": "TinyGo 0.45.0",
+      "summary": "Hacker News (265 pts, 36 comments) by @iaaan",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "612 pts",
-      "upvotes": 612,
+      "badge": "265 pts",
+      "upvotes": 265,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1030,13 +1110,13 @@
       ]
     },
     {
-      "title": "C++ Needs to Catch Up, and Fast",
-      "summary": "Hacker News (27 pts, 13 comments) by @simonask",
-      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "summary": "Hacker News (221 pts, 196 comments) by @adtovkat",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "27 pts",
-      "upvotes": 27,
+      "badge": "221 pts",
+      "upvotes": 221,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1045,13 +1125,13 @@
       ]
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "summary": "Hacker News (405 pts, 272 comments) by @kartik147",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "title": "Advent of Code 2026",
+      "summary": "Hacker News (637 pts, 635 comments) by @saisundar",
+      "url": "https://adventofcode.com/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "405 pts",
-      "upvotes": 405,
+      "badge": "637 pts",
+      "upvotes": 637,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1060,13 +1140,13 @@
       ]
     },
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "summary": "Hacker News (143 pts, 31 comments) by @reddmachine",
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Hacker News (360 pts, 175 comments) by @gmays",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "143 pts",
-      "upvotes": 143,
+      "badge": "360 pts",
+      "upvotes": 360,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1075,13 +1155,13 @@
       ]
     },
     {
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "summary": "Hacker News (153 pts, 93 comments) by @illidan1000",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "title": "OpenMono: The open-source mono font",
+      "summary": "Hacker News (292 pts, 89 comments) by @hn-aarvin",
+      "url": "https://openmono.com/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "153 pts",
-      "upvotes": 153,
+      "badge": "292 pts",
+      "upvotes": 292,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1090,13 +1170,13 @@
       ]
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "Hacker News (254 pts, 125 comments) by @Skrillor",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "summary": "Hacker News (1 pts, 0 comments) by @adawg4",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "254 pts",
-      "upvotes": 254,
+      "badge": "1 pts",
+      "upvotes": 1,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1105,13 +1185,13 @@
       ]
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "Hacker News (444 pts, 165 comments) by @Vxtzq",
-      "url": "https://www.crowdgpt.net/",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "summary": "Hacker News (338 pts, 114 comments) by @gmays",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "444 pts",
-      "upvotes": 444,
+      "badge": "338 pts",
+      "upvotes": 338,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1120,13 +1200,13 @@
       ]
     },
     {
-      "title": "Bob's Company",
-      "summary": "Hacker News (4 pts, 0 comments) by @BerislavLopac",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "Hacker News (662 pts, 149 comments) by @burntsushi",
+      "url": "https://astral.sh/blog/ty-1.0",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "4 pts",
-      "upvotes": 4,
+      "badge": "662 pts",
+      "upvotes": 662,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1135,88 +1215,13 @@
       ]
     },
     {
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "summary": "Hacker News (219 pts, 56 comments) by @ruslan5t",
-      "url": "https://adventofpuzzles.io/",
+      "title": "Paprika Powers This Village in Serbia",
+      "summary": "Hacker News (104 pts, 48 comments) by @mooreds",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "219 pts",
-      "upvotes": 219,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary": "Hacker News (257 pts, 110 comments) by @matanyall",
-      "url": "https://usb2shell.com/",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "257 pts",
-      "upvotes": 257,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "summary": "Hacker News (110 pts, 12 comments) by @joshcsimmons",
-      "url": "https://github.com/Th0rgal/satmux",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "110 pts",
-      "upvotes": 110,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "We Must Pace the Frontier, Part 2",
-      "summary": "Hacker News (494 pts, 977 comments) by @denysvitali",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "494 pts",
-      "upvotes": 494,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "summary": "Hacker News (172 pts, 72 comments) by @solyin",
-      "url": "https://bel.belfortlabs.com/",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "172 pts",
-      "upvotes": 172,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-      "summary": "Hacker News (86 pts, 24 comments) by @Skyfall106",
-      "url": "https://retrocomputing.stackexchange.com/questions/15611",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "86 pts",
-      "upvotes": 86,
+      "badge": "104 pts",
+      "upvotes": 104,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -1561,14 +1566,14 @@
       ]
     },
     {
-      "title": "[cs.AI] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attac...",
-      "url": "http://arxiv.org/abs/2611.41910v1",
+      "title": "[cs.AI] Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery ...",
+      "url": "http://arxiv.org/abs/2612.02456v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Chenchen Jing, Hongli Guo, Huarong Jia",
-      "published_at": "2026-11-30",
+      "authors": "John Lau, Ziheng Tan, Chenyu Lu",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1577,14 +1582,14 @@
       ]
     },
     {
-      "title": "[cs.AI] RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-st...",
-      "url": "http://arxiv.org/abs/2611.41908v1",
+      "title": "[cs.AI] WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them...",
+      "url": "http://arxiv.org/abs/2612.02446v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng",
-      "published_at": "2026-11-30",
+      "authors": "Xi Lin, Zhixu Li, Wenqian Zhang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1593,14 +1598,14 @@
       ]
     },
     {
-      "title": "[cs.AI] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barri...",
-      "url": "http://arxiv.org/abs/2611.41906v1",
+      "title": "[cs.AI] SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggl...",
+      "url": "http://arxiv.org/abs/2612.02447v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou",
-      "published_at": "2026-11-30",
+      "authors": "Minkyeong Jeon, Seokju Cho, Eunju Yang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1609,14 +1614,14 @@
       ]
     },
     {
-      "title": "[cs.AI] EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data...",
-      "url": "http://arxiv.org/abs/2611.41901v1",
+      "title": "[cs.AI] Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great ...",
+      "url": "http://arxiv.org/abs/2612.02442v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu",
-      "published_at": "2026-11-30",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1625,14 +1630,14 @@
       ]
     },
     {
-      "title": "[cs.AI] The Emergence of Action Spaces in Reinforcement Learning",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through i...",
-      "url": "http://arxiv.org/abs/2611.41888v1",
+      "title": "[cs.AI] Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on...",
+      "url": "http://arxiv.org/abs/2612.02437v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan",
-      "published_at": "2026-11-30",
+      "authors": "Caroline Choi, Neil Band, Nick Rui",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1641,14 +1646,14 @@
       ]
     },
     {
-      "title": "[cs.AI] Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
-      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mec...",
-      "url": "http://arxiv.org/abs/2611.41871v1",
+      "title": "[cs.AI] When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The ex...",
+      "url": "http://arxiv.org/abs/2612.02436v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Tobias Möltner, Peter Manzl, Sebastian Weyrer",
-      "published_at": "2026-11-30",
+      "authors": "Luis Leal",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1657,14 +1662,14 @@
       ]
     },
     {
-      "title": "[cs.AI] MExAS: Measuring Exhaustive Agentic Search",
-      "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the proble...",
-      "url": "http://arxiv.org/abs/2611.41869v1",
+      "title": "[cs.AI] EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human ...",
+      "url": "http://arxiv.org/abs/2612.02431v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson",
-      "published_at": "2026-11-30",
+      "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1673,14 +1678,14 @@
       ]
     },
     {
-      "title": "[cs.AI] Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imper...",
-      "url": "http://arxiv.org/abs/2611.41862v1",
+      "title": "[cs.AI] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how...",
+      "url": "http://arxiv.org/abs/2612.02428v1",
       "source": "arXiv (cs.AI)",
       "category": "arXiv Preprints",
       "badge": "cs.AI",
-      "authors": "Milad Aghajohari, Kamran Chitsaz, Sarath Chandar",
-      "published_at": "2026-11-30",
+      "authors": "Xinye Li, Liuzhou Zhang, Te Sun",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1689,14 +1694,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
-      "summary": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 el...",
-      "url": "http://arxiv.org/abs/2611.41880v1",
+      "title": "[cs.CR Security] Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs",
+      "summary": "Confidential Virtual Machines (CVMs) are increasingly deployed to secure proprietary workloads and data in multi-tenant cloud environments. However, the Trusted Computing Base (TCB) of CVMs includes a complex and potenti...",
+      "url": "http://arxiv.org/abs/2612.02371v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Ziyuan Wang, Genliang Zhu, Xiaobo Chen",
-      "published_at": "2026-11-30",
+      "authors": "Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1706,14 +1711,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
-      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one mod...",
-      "url": "http://arxiv.org/abs/2611.41870v1",
+      "title": "[cs.CR Security] How Not to Anonymize Search Logs",
+      "summary": "Article 6(11) of the European Union's Digital Markets Act (DMA) requires designated search engines to share user data including ranking, query, click, and view data with eligible online search engines, and requires that ...",
+      "url": "http://arxiv.org/abs/2612.02344v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Engin Deniz Alpman, Hüseyin Oktay Altun",
-      "published_at": "2026-11-30",
+      "authors": "Kareem Amin, Alessandro Epasto, Alex Kulesza",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1723,14 +1728,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Security Fix Dynamics: the Case of the Linux Kernel",
-      "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes,...",
-      "url": "http://arxiv.org/abs/2611.41856v1",
+      "title": "[cs.CR Security] Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
+      "summary": "Autonomous-agent security certifications increasingly inform deployment decisions. However, deployed agents publish a security charter and act on beliefs no certification mechanism tests, spanning administrator authority...",
+      "url": "http://arxiv.org/abs/2612.02340v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Nicholas CL Beale",
-      "published_at": "2026-11-30",
+      "authors": "Youssef Hamdi Zafan Ibrahim, Mohammed Khalaf Salama",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1740,14 +1745,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Flowsh: An Information Flow-Controlled Shell for AI Agents",
-      "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection ...",
-      "url": "http://arxiv.org/abs/2611.41839v1",
+      "title": "[cs.CR Security] AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+      "summary": "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecti...",
+      "url": "http://arxiv.org/abs/2612.02318v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Juhee Kim, Leon Trampert, Boris Köpf",
-      "published_at": "2026-11-30",
+      "authors": "Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1757,14 +1762,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion",
-      "summary": "We introduce prism tables, which improve the time-memory tradeoff for inverting a function $f\\colon[N]\\to[N]$ by a factor of $\\log N$. For a random function, it gives $TM^2=O(N^2/\\log N)$, the first asymptotic improvemen...",
-      "url": "http://arxiv.org/abs/2611.41810v1",
+      "title": "[cs.CR Security] Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
+      "summary": "We propose a novel cognitive biometrics modality based on written language-usage of an individual. This is a feasibility study using Internet-scale blogs, with tens of thousands of authors to create a cognitive fingerpri...",
+      "url": "http://arxiv.org/abs/2612.02279v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Moni Naor, Michael Sieradzki",
-      "published_at": "2026-11-30",
+      "authors": "Neeti Pokhriyal, Kshitij Tayal, Ifeoma Nwogu",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1774,14 +1779,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Verifying $\\varepsilon$-Differential Privacy Bit by Bit",
-      "summary": "We propose a symbolic execution method for verifying $\\varepsilon$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic. In contrast to existing approaches, which reason over the real n...",
-      "url": "http://arxiv.org/abs/2611.41787v1",
+      "title": "[cs.CR Security] Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+      "summary": "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning. Privacy audits of tabular synthetic data, however, large...",
+      "url": "http://arxiv.org/abs/2612.02259v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Zachary Susag, Justin Hsu",
-      "published_at": "2026-11-30",
+      "authors": "Joshua Ward, Haoyuan Cheng, Yue Zhang",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1791,14 +1796,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] LLMs Leak Secrets Through Unrelated Outputs",
-      "summary": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probabil...",
-      "url": "http://arxiv.org/abs/2611.41785v1",
+      "title": "[cs.CR Security] Two-Photon Communication and Mediated Parity Agreement with Remote Optical Couplers",
+      "summary": "A reader sends one photon into each input of a remotely controlled two-port coupler and measures both returning modes. Selecting complete reflection or balanced mixing encodes one classical bit in the split or bunched oc...",
+      "url": "http://arxiv.org/abs/2612.02252v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Kayshav Bhardwaj, Yigitcan Kaya, Christopher Kruegel",
-      "published_at": "2026-11-30",
+      "authors": "Luis Adrián Lizama-Pérez",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1808,14 +1813,14 @@
       ]
     },
     {
-      "title": "[cs.CR Security] Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
-      "summary": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent on...",
-      "url": "http://arxiv.org/abs/2611.41714v1",
+      "title": "[cs.CR Security] Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+      "summary": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of this...",
+      "url": "http://arxiv.org/abs/2612.02245v1",
       "source": "arXiv (cs.CR Security)",
       "category": "arXiv Preprints",
       "badge": "cs.CR Security",
-      "authors": "Hisham Ali, Vasileios Mavroeidis, Nikolaos Pitropakis",
-      "published_at": "2026-11-30",
+      "authors": "Luciano Juvinski",
+      "published_at": "2026-12-01",
       "tags": [
         "arxiv",
         "paper",
@@ -1825,47 +1830,15 @@
       ]
     },
     {
-      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-      "summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their ...",
-      "url": "https://huggingface.co/papers/2611.39694",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 7",
-      "upvotes": 7,
-      "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai",
-      "published_at": "2026-11-28",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities...",
-      "url": "https://huggingface.co/papers/2611.41879",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 12",
-      "upvotes": 12,
-      "authors": "Dong Chen, Shuai Ge, Yu Fu",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
-      "summary": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing differ...",
-      "url": "https://huggingface.co/papers/2611.38972",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind...",
+      "url": "https://huggingface.co/papers/2612.00750",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
       "badge": "⭐ 2",
       "upvotes": 2,
-      "authors": "Yu Liu, Yuedong Tan, Zhilin Liu",
-      "published_at": "2026-11-27",
+      "authors": "Sixue Xing, Kerui Wu, Haoyu He",
+      "published_at": "2026-11-30",
       "tags": [
         "paper",
         "arxiv",
@@ -1873,15 +1846,15 @@
       ]
     },
     {
-      "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-      "summary": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactiv...",
-      "url": "https://huggingface.co/papers/2611.41539",
+      "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+      "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark t...",
+      "url": "https://huggingface.co/papers/2612.01883",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 0",
-      "upvotes": 0,
-      "authors": "Tatsuki Okada, Yusuke Sakai, Taro Watanabe",
-      "published_at": "2026-11-29",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Simone Caldarella, Matteo Farina, Rahaf Aljundi",
+      "published_at": "2026-11-30",
       "tags": [
         "paper",
         "arxiv",
@@ -1889,62 +1862,14 @@
       ]
     },
     {
-      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-      "summary": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central ...",
-      "url": "https://huggingface.co/papers/2611.36487",
+      "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+      "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running...",
+      "url": "https://huggingface.co/papers/2611.37246",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Amy Xin, Xinming Xu, Yunjia Qi",
-      "published_at": "2026-11-25",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
-      "summary": "It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially large...",
-      "url": "https://huggingface.co/papers/2611.41554",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 0",
-      "upvotes": 0,
-      "authors": "Tatsuki Okada, Toru Sugimoto, Yusuke Sakai",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
-      "summary": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex output...",
-      "url": "https://huggingface.co/papers/2611.39795",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 10",
-      "upvotes": 10,
-      "authors": "Zhangyue Yin, Yufei Huang, Xiong Kuang",
-      "published_at": "2026-11-28",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair",
-      "summary": "Outpainting models decide what to paint, but the sides to extend and the amount on each side are still set by the user. We present ANON (Asymmetric and Narrated Outward-expansion Network), a fine-tuned vision-language mo...",
-      "url": "https://huggingface.co/papers/2611.37640",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 7",
-      "upvotes": 7,
-      "authors": "Kuan-Lin Chen, Yuan-Kang Lee, Chia-Che Chang",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Albert Garifullin, Nikolay Mayorov, Nikolay Petrov",
       "published_at": "2026-11-26",
       "tags": [
         "paper",
@@ -1953,175 +1878,15 @@
       ]
     },
     {
-      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cr...",
-      "url": "https://huggingface.co/papers/2611.41909",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 37",
-      "upvotes": 37,
-      "authors": "Xu He, Runqi Wang, Hejia Chen",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
-      "summary": "Given a continuous RGB-D stream and a language request, streaming 3D affordance grounding requires an agent to decide when to respond and where to locate the requested functional part using only observations available so...",
-      "url": "https://huggingface.co/papers/2611.34067",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 8",
-      "upvotes": 8,
-      "authors": "Wenting Luan, Weilong Yan, Siqi Lu",
-      "published_at": "2026-11-24",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-      "summary": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We ...",
-      "url": "https://huggingface.co/papers/2611.40952",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 4",
-      "upvotes": 4,
-      "authors": "Meng Yang, Rongxue Li, Shurui Li",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-      "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representati...",
-      "url": "https://huggingface.co/papers/2611.41446",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 11",
-      "upvotes": 11,
-      "authors": "Daehyeon Choi, Sangwoo Youn, Chanho Park",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
-      "summary": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. Howe...",
-      "url": "https://huggingface.co/papers/2611.41711",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Jiho Choi, Inha Kang, Seojeong Park",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-      "summary": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers g...",
-      "url": "https://huggingface.co/papers/2611.41277",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 11",
-      "upvotes": 11,
-      "authors": "Anbang Wang, Jiahao Lu, Yongsen Mao",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-      "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them onl...",
-      "url": "https://huggingface.co/papers/2611.40295",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 14",
-      "upvotes": 14,
-      "authors": "Minjung Shin, Sooyeon Go, Dongseok Shim",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
-      "summary": "Earth-observation (EO) foundation models are pretrained on large satellite archives with substantial spatial redundancy. While these archives are often sampled using hand-designed geographic and metadata-based rules, the...",
-      "url": "https://huggingface.co/papers/2611.41412",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Guillaume Astruc, Nicolas Gonthier, Clément Mallet",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
-      "summary": "4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. W...",
-      "url": "https://huggingface.co/papers/2611.40544",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 2",
-      "upvotes": 2,
-      "authors": "Longjun Luo, Weilong Yan, Hongbin Xu",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
-      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes....",
-      "url": "https://huggingface.co/papers/2611.40972",
-      "source": "Hugging Face Daily Papers",
-      "category": "Hugging Face Papers",
-      "badge": "⭐ 31",
-      "upvotes": 31,
-      "authors": "Yi Wang, Xin Zhao, Tian Meng",
-      "published_at": "2026-11-29",
-      "tags": [
-        "paper",
-        "arxiv",
-        "ai-research"
-      ]
-    },
-    {
-      "title": "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
-      "summary": "Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior me...",
-      "url": "https://huggingface.co/papers/2611.38522",
+      "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+      "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is esse...",
+      "url": "https://huggingface.co/papers/2611.10746",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
       "badge": "⭐ 1",
       "upvotes": 1,
-      "authors": "Quan Dao, Tuan Pham, Anh Nguyen",
-      "published_at": "2026-11-27",
+      "authors": "Deguo Xia, Zihan Li, Jiaqi Wang",
+      "published_at": "2026-11-23",
       "tags": [
         "paper",
         "arxiv",
@@ -2129,14 +1894,14 @@
       ]
     },
     {
-      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
-      "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive deco...",
-      "url": "https://huggingface.co/papers/2611.40926",
+      "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+      "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collec...",
+      "url": "https://huggingface.co/papers/2612.00084",
       "source": "Hugging Face Daily Papers",
       "category": "Hugging Face Papers",
-      "badge": "⭐ 30",
-      "upvotes": 30,
-      "authors": "Qinglong Zhang, Yun Liu, Yunjia Xi",
+      "badge": "⭐ 2",
+      "upvotes": 2,
+      "authors": "Dong Xie, Jiaosai Li, Zhilan Yang",
       "published_at": "2026-11-29",
       "tags": [
         "paper",
@@ -2145,126 +1910,420 @@
       ]
     },
     {
-      "title": "[CRITICAL] CVE-2026-137199 (CWE-78): cross-spawn: Command injection on Windows when spawning batch files",
-      "summary": "### Impact\n\nOn Windows, `cross-spawn` runs commands that aren't executables (`.exe` or `.com`), such as batch files (`.bat` or `.cmd`), through `cmd.exe`, and escapes the command and its arguments for it.\n\nA batch file t...",
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "CRITICAL",
-      "published_at": "2026-12-01",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recip...",
+      "url": "https://huggingface.co/papers/2612.02432",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 2",
+      "upvotes": 2,
+      "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao",
+      "published_at": "2026-11-30",
       "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-78"
+        "paper",
+        "arxiv",
+        "ai-research"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137200 (CWE-248): Socket.IO: Engine.IO DoS via unhandled upgrade error",
-      "summary": "### Summary\n\nA Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to **unhandled socket errors** when processing invalid upgrade requests. If a client sends an upgrade request to a non-Engine.IO path an...",
-      "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+      "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+      "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to stee...",
+      "url": "https://huggingface.co/papers/2611.39630",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 10",
+      "upvotes": 10,
+      "authors": "Paul Gavrikov, Arnas Uselis, Jovita Lukasik",
+      "published_at": "2026-11-28",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+      "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, w...",
+      "url": "https://huggingface.co/papers/2611.36705",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Mirko Casu, Sebastiano Battiato, Andrea Cavallaro",
+      "published_at": "2026-11-25",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breakin...",
+      "url": "https://huggingface.co/papers/2612.01881",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Dolly Sah, Tanmay Sah, Harshul Jain",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+      "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that an...",
+      "url": "https://huggingface.co/papers/2611.37400",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Georgios Feretzakis, Alexandros Papaspyridis",
+      "published_at": "2026-11-26",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+      "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We iden...",
+      "url": "https://huggingface.co/papers/2611.36272",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 8",
+      "upvotes": 8,
+      "authors": "Philippe Bich, Chiara Boretti, Hyun-Min Chang",
+      "published_at": "2026-11-25",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Stereo Geometry Transformer",
+      "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for fu...",
+      "url": "https://huggingface.co/papers/2612.01501",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 0",
+      "upvotes": 0,
+      "authors": "Junpeng Jing, Yihan Wang, Zhelun Shen",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally...",
+      "url": "https://huggingface.co/papers/2612.00173",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Zhaoyang Chu, Tianyi Zhao, Shuaiting Li",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-co...",
+      "url": "https://huggingface.co/papers/2612.01153",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 15",
+      "upvotes": 15,
+      "authors": "Heng-Zhuang Li, Zhen Xu, Hao-Run Cai",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Steering Policies with Emergent Registers",
+      "summary": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or av...",
+      "url": "https://huggingface.co/papers/2612.01958",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Bahri Batuhan Bilecen, Korrawe Karunratanakul, Vasileios Choutas",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+      "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteri...",
+      "url": "https://huggingface.co/papers/2612.00189",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 6",
+      "upvotes": 6,
+      "authors": "Michael Glöckler, Hannah Kniesel, Xi Wang",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+      "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce p...",
+      "url": "https://huggingface.co/papers/2612.02445",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 1",
+      "upvotes": 1,
+      "authors": "Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+      "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anyth...",
+      "url": "https://huggingface.co/papers/2611.38227",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 7",
+      "upvotes": 7,
+      "authors": "Yifei Liu, Jiahui Sun, Huaxi Huang",
+      "published_at": "2026-11-26",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, exi...",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 15",
+      "upvotes": 15,
+      "authors": "Ziheng Wang, Chengyi Yang, Renxu Bao",
+      "published_at": "2026-11-30",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional ...",
+      "url": "https://huggingface.co/papers/2611.40699",
+      "source": "Hugging Face Daily Papers",
+      "category": "Hugging Face Papers",
+      "badge": "⭐ 8",
+      "upvotes": 8,
+      "authors": "Guanzhou Lan, Xukun Qin, Pingrui Zhang",
+      "published_at": "2026-11-29",
+      "tags": [
+        "paper",
+        "arxiv",
+        "ai-research"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140234 (CWE-158): node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "summary": "### Summary\n\nNames are cut at the first NUL with `.replace(/\\0.*/, '')`. Without the `s` flag, `.` doesn't match `\\n`, `\\r`, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NU...",
+      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-248"
+        "cwe-158"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137181 (CWE-863): OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-      "summary": "In OpenFGA, the Check or BatchCheck APIs, as well as ListObjects or StreamedListObjects with `--listObjects-pipeline-enabled=false`, could return incorrect results.\n\n### Preconditions\n\nThis applies if all of the followin...",
-      "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf",
+      "title": "[HIGH] CVE-2026-140235 (CWE-20, CWE-436): node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "summary": "### Summary\nnode-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifi...",
+      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-863"
+        "cwe-20",
+        "cwe-436"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-139995 (CWE-400, CWE-407): React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-      "summary": "React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, potentially resulting in denial of service.\n\n**Affected Modes:** Framewo...",
-      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+      "title": "[HIGH] CVE-2026-140236 (CWE-436): node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "summary": "### Summary\n\nThe GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped `Header.decode` from applying extended-header values to non-file blocks. `ReadEntry`, however, still copies the PAX `size` onto meta entries (GNU long-name/...",
+      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-400",
-        "cwe-407"
+        "cwe-436"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-139996 (CWE-1321): React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-      "summary": "A prototype pollution vulnerability in React Router’s data deserialization may allow attacker-controlled serialized data to interfere with application behavior, potentially compromising application integrity or availabil...",
-      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "HIGH",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-1321"
-      ]
-    },
-    {
-      "title": "[MEDIUM] CVE-2026-139994 (CWE-79): React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
-      "summary": "React Router’s unstable React Server Components support contains a cross-site scripting vulnerability when rendering redirects containing untrusted input, potentially allowing JavaScript execution in the application’s or...",
-      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+      "title": "[MEDIUM] CVE-2026-140237 (CWE-436): node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+      "summary": "### Summary\n\nA crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both `tar.list()` and `tar.extract()...",
+      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-79"
+        "cwe-436"
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-4whp-jx7j-xvrm (CWE-79): Hugo highlight wrapperClass option allows stored cross-site scripting",
-      "summary": "### Summary\n\nThe `wrapperClass` option of the built-in `highlight` shortcode (and the `transform.Highlight` template function) was written unescaped into the wrapping `<div class=\"...\">`, allowing a content author to inj...",
-      "url": "https://github.com/advisories/GHSA-4whp-jx7j-xvrm",
+      "title": "[HIGH] CVE-2026-140238 (CWE-22, CWE-93): node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "summary": "### Summary\n\nnode-tar's PAX extended-header **record framing is not enforced by byte length**, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbit...",
+      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-79"
+        "cwe-22",
+        "cwe-93"
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-r48v-r4vw-h9v8 (CWE-22): Hugo: Build-host file disclosure through path traversal in vendored module metadata",
-      "summary": "### Summary\n\nA theme or module can ship a `_vendor/modules.txt` with an import path containing `..` segments. Hugo used this path as the module's root directory without checking that it stays inside `_vendor`, so a malic...",
-      "url": "https://github.com/advisories/GHSA-r48v-r4vw-h9v8",
+      "title": "[HIGH] CVE-2026-140239 (CWE-20, CWE-345): node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "summary": "## Summary\n\nA tar archive with a **Global Extended Header** (PAX type `g`) with a `linkpath` field injects that value into every entry returned by `tar.Parser` , including plain `File` and `Directory` entries, with **zer...",
+      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-20",
+        "cwe-345"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140240 (CWE-401, CWE-407, CWE-770): node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "summary": "### Summary\n\nThe GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of `entry.path` with `maxDepth`. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with ...",
+      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-401",
+        "cwe-407",
+        "cwe-770"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140241 (CWE-248, CWE-755): node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "summary": "### Summary\nAn unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd sup...",
+      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-248",
+        "cwe-755"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140242 (CWE-1284): node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "summary": "## Summary\n\n`tar` (node-tar) does not validate that a numeric `size` value supplied through a PAX extended header (typeflag `x`) is finite before it is applied to the following archive entry. A PAX record such as `17 siz...",
+      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-1284"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140244 (CWE-22, CWE-59): node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "summary": "### Summary\n\nnode-tar checks that a symlink's target stays inside `cwd`, but the check is lexical. It runs `path.resolve(dirname, linkpath)`, which collapses `..` without following symlinks. Entry 1 `s1 -> .` is accepted...",
+      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
+      "tags": [
+        "cve",
+        "cwe",
+        "security",
+        "vulnerability",
+        "cwe-22",
+        "cwe-59"
+      ]
+    },
+    {
+      "title": "[HIGH] CVE-2026-140245 (CWE-22): node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "summary": "### Summary\n\nA relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is ...",
+      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+      "source": "CVE & Security Advisory",
+      "category": "Lỗ Hổng CVE/CWE",
+      "badge": "HIGH",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
@@ -2274,125 +2333,151 @@
       ]
     },
     {
-      "title": "[MEDIUM] GHSA-cx3c-rmcx-ff35 (CWE-172): OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
-      "summary": "## Summary\n\nThe exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then ...",
-      "url": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-172"
-      ]
-    },
-    {
-      "title": "[MEDIUM] CVE-2026-137196 (CWE-400, CWE-405, CWE-770): Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-      "summary": "`glob` sets `braceExpandMax: 10_000` when it parses *pattern* patterns, but the `Ignore` class builds its own `minimatch` options and omits `braceExpandMax` entirely, so ignore patterns fall back to minimatch's default o...",
-      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
-      "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-400",
-        "cwe-405",
-        "cwe-770"
-      ]
-    },
-    {
-      "title": "[HIGH] CVE-2026-137190 (CWE-78, CWE-95): Vite+: Shell Command Injection via an Unvalidated Registry Version String",
-      "summary": "## Summary\n\n`vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file sel...",
-      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+      "title": "[HIGH] CVE-2026-140246 (CWE-22, CWE-59): node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "summary": "### Summary\n\nOn a non-Windows host, extracting a crafted tar with default options makes node-tar (<= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the docu...",
+      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-78",
-        "cwe-95"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] CVE-2026-137191 (CWE-494, CWE-829): Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
-      "summary": "## Summary\n\nA newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own ...",
-      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
+      "title": "[HIGH] CVE-2026-140247 (CWE-22, CWE-59): node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "summary": "## Summary\nWith default options, `tar.x()` / `Unpack` / `UnpackSync` can be made to create `SymbolicLink` entries whose targets resolve outside the extraction directory, although the README states that \"`Link` and `Symbo...",
+      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-494",
-        "cwe-829"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] GHSA-8r27-mm5g-38ww (CWE-129): blakesmith/ar: Denial of service through negative archive-member size",
-      "summary": "Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count,...",
-      "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww",
+      "title": "[HIGH] CVE-2026-140248 (CWE-59): node-tar: Nested symlink target can escape node-tar extraction root",
+      "summary": "## Summary\n\nWith default `preservePaths: false`, `tar` 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second ...",
+      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-129"
+        "cwe-59"
       ]
     },
     {
-      "title": "[HIGH] GHSA-q8r2-h7c5-29vp (CWE-248): Go Event Log: Denial of service through unknown event types",
-      "summary": "In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.U...",
-      "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
+      "title": "[HIGH] CVE-2026-140249 (CWE-22, CWE-59): node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "summary": "### Summary\n\nSummary\nWith default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a di...",
+      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
       "source": "CVE & Security Advisory",
       "category": "Lỗ Hổng CVE/CWE",
       "badge": "HIGH",
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "tags": [
         "cve",
         "cwe",
         "security",
         "vulnerability",
-        "cwe-248"
+        "cwe-22",
+        "cwe-59"
       ]
     },
     {
-      "title": "[MEDIUM] CVE-2026-137188 (CWE-918): PinePaper MCP: Server-side request forgery in URL fetching",
-      "summary": "### Summary\n\nIn @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local...",
-      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-      "source": "CVE & Security Advisory",
-      "category": "Lỗ Hổng CVE/CWE",
-      "badge": "MEDIUM",
-      "published_at": "2026-12-01",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "Hacker News (418 pts, 88 comments) by @estebandalelr",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "418 pts",
+      "upvotes": 418,
+      "published_at": "Hôm nay",
       "tags": [
-        "cve",
-        "cwe",
-        "security",
-        "vulnerability",
-        "cwe-918"
+        "hackernews",
+        "tech-news",
+        "discussion"
       ]
     },
     {
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "summary": "Hacker News (83 pts, 15 comments) by @miohtama",
-      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "Hacker News (67 pts, 44 comments) by @ivorius",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "67 pts",
+      "upvotes": 67,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "summary": "Hacker News (437 pts, 186 comments) by @baud147258",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "437 pts",
+      "upvotes": 437,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "Hacker News (1671 pts, 653 comments) by @mtw14",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "1671 pts",
+      "upvotes": 1671,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "summary": "Hacker News (253 pts, 311 comments) by @speckx",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "category": "Hacker News Tech",
+      "badge": "253 pts",
+      "upvotes": 253,
+      "published_at": "Hôm nay",
+      "tags": [
+        "hackernews",
+        "tech-news",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+      "summary": "Hacker News (83 pts, 36 comments) by @geox",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
       "source": "Hacker News",
       "category": "Hacker News Tech",
       "badge": "83 pts",
@@ -2405,13 +2490,13 @@
       ]
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "Hacker News (612 pts, 315 comments) by @nwcs",
-      "url": "https://cirg.org/statements/1/",
+      "title": "TinyGo 0.45.0",
+      "summary": "Hacker News (265 pts, 36 comments) by @iaaan",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "612 pts",
-      "upvotes": 612,
+      "badge": "265 pts",
+      "upvotes": 265,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2420,13 +2505,13 @@
       ]
     },
     {
-      "title": "C++ Needs to Catch Up, and Fast",
-      "summary": "Hacker News (27 pts, 13 comments) by @simonask",
-      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "summary": "Hacker News (221 pts, 196 comments) by @adtovkat",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "27 pts",
-      "upvotes": 27,
+      "badge": "221 pts",
+      "upvotes": 221,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2435,13 +2520,13 @@
       ]
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "summary": "Hacker News (405 pts, 272 comments) by @kartik147",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "title": "Advent of Code 2026",
+      "summary": "Hacker News (637 pts, 635 comments) by @saisundar",
+      "url": "https://adventofcode.com/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "405 pts",
-      "upvotes": 405,
+      "badge": "637 pts",
+      "upvotes": 637,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2450,13 +2535,13 @@
       ]
     },
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "summary": "Hacker News (143 pts, 31 comments) by @reddmachine",
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Hacker News (360 pts, 175 comments) by @gmays",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "143 pts",
-      "upvotes": 143,
+      "badge": "360 pts",
+      "upvotes": 360,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2465,13 +2550,13 @@
       ]
     },
     {
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "summary": "Hacker News (153 pts, 93 comments) by @illidan1000",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "title": "OpenMono: The open-source mono font",
+      "summary": "Hacker News (292 pts, 89 comments) by @hn-aarvin",
+      "url": "https://openmono.com/",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "153 pts",
-      "upvotes": 153,
+      "badge": "292 pts",
+      "upvotes": 292,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2480,13 +2565,13 @@
       ]
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "Hacker News (254 pts, 125 comments) by @Skrillor",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "summary": "Hacker News (1 pts, 0 comments) by @adawg4",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "254 pts",
-      "upvotes": 254,
+      "badge": "1 pts",
+      "upvotes": 1,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2495,13 +2580,13 @@
       ]
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "Hacker News (444 pts, 165 comments) by @Vxtzq",
-      "url": "https://www.crowdgpt.net/",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "summary": "Hacker News (338 pts, 114 comments) by @gmays",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "444 pts",
-      "upvotes": 444,
+      "badge": "338 pts",
+      "upvotes": 338,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2510,13 +2595,13 @@
       ]
     },
     {
-      "title": "Bob's Company",
-      "summary": "Hacker News (4 pts, 0 comments) by @BerislavLopac",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "Hacker News (662 pts, 149 comments) by @burntsushi",
+      "url": "https://astral.sh/blog/ty-1.0",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "4 pts",
-      "upvotes": 4,
+      "badge": "662 pts",
+      "upvotes": 662,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
@@ -2525,88 +2610,13 @@
       ]
     },
     {
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "summary": "Hacker News (219 pts, 56 comments) by @ruslan5t",
-      "url": "https://adventofpuzzles.io/",
+      "title": "Paprika Powers This Village in Serbia",
+      "summary": "Hacker News (104 pts, 48 comments) by @mooreds",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
       "source": "Hacker News",
       "category": "Hacker News Tech",
-      "badge": "219 pts",
-      "upvotes": 219,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary": "Hacker News (257 pts, 110 comments) by @matanyall",
-      "url": "https://usb2shell.com/",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "257 pts",
-      "upvotes": 257,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "summary": "Hacker News (110 pts, 12 comments) by @joshcsimmons",
-      "url": "https://github.com/Th0rgal/satmux",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "110 pts",
-      "upvotes": 110,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "We Must Pace the Frontier, Part 2",
-      "summary": "Hacker News (494 pts, 977 comments) by @denysvitali",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "494 pts",
-      "upvotes": 494,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "summary": "Hacker News (172 pts, 72 comments) by @solyin",
-      "url": "https://bel.belfortlabs.com/",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "172 pts",
-      "upvotes": 172,
-      "published_at": "Hôm nay",
-      "tags": [
-        "hackernews",
-        "tech-news",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-      "summary": "Hacker News (86 pts, 24 comments) by @Skyfall106",
-      "url": "https://retrocomputing.stackexchange.com/questions/15611",
-      "source": "Hacker News",
-      "category": "Hacker News Tech",
-      "badge": "86 pts",
-      "upvotes": 86,
+      "badge": "104 pts",
+      "upvotes": 104,
       "published_at": "Hôm nay",
       "tags": [
         "hackernews",
