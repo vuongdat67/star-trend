@@ -9,9 +9,9 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "language_color": "#663399",
-      "stars": 64880,
-      "forks": 3610,
-      "stars_since": "20,003",
+      "stars": 66118,
+      "forks": 3680,
+      "stars_since": "19,575",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -47,9 +47,9 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 81518,
-      "forks": 5556,
-      "stars_since": "25,473",
+      "stars": 81979,
+      "forks": 5591,
+      "stars_since": "24,957",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -77,9 +77,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 29978,
-      "forks": 4278,
-      "stars_since": "19,783",
+      "stars": 30295,
+      "forks": 4330,
+      "stars_since": "19,211",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -115,9 +115,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 87054,
-      "forks": 15155,
-      "stars_since": "49,700",
+      "stars": 88370,
+      "forks": 15318,
+      "stars_since": "47,623",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -138,8 +138,8 @@
           "username": "t3dotgg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/263261067?s=40&v=4",
-          "username": "only21mil"
+          "avatar": "https://avatars.githubusercontent.com/u/4596216?s=40&v=4",
+          "username": "saphid"
         }
       ],
       "source": "github"
@@ -153,9 +153,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 203541,
-      "forks": 23823,
-      "stars_since": "17,593",
+      "stars": 203994,
+      "forks": 23883,
+      "stars_since": "17,562",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -191,9 +191,9 @@
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 121329,
-      "forks": 10565,
-      "stars_since": "13,258",
+      "stars": 121568,
+      "forks": 10595,
+      "stars_since": "11,718",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -229,9 +229,9 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 11227,
-      "forks": 1781,
-      "stars_since": "6,655",
+      "stars": 11671,
+      "forks": 1820,
+      "stars_since": "6,818",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -255,9 +255,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16168,
-      "forks": 1427,
-      "stars_since": "6,273",
+      "stars": 16333,
+      "forks": 1380,
+      "stars_since": "6,417",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -293,9 +293,9 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 92806,
-      "forks": 2642,
-      "stars_since": "39,629",
+      "stars": 93603,
+      "forks": 2665,
+      "stars_since": "38,831",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -327,9 +327,9 @@
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 65104,
-      "forks": 7843,
-      "stars_since": "11,735",
+      "stars": 65397,
+      "forks": 7867,
+      "stars_since": "11,282",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -361,9 +361,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 44812,
-      "forks": 4126,
-      "stars_since": "17,257",
+      "stars": 45314,
+      "forks": 4175,
+      "stars_since": "17,005",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -399,9 +399,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 120769,
-      "forks": 7271,
-      "stars_since": "21,714",
+      "stars": 121471,
+      "forks": 7328,
+      "stars_since": "21,211",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -426,6 +426,32 @@
     },
     {
       "rank": 13,
+      "full_name": "Jakeschincariol/replica-skill",
+      "owner": "Jakeschincariol",
+      "name": "replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 11319,
+      "forks": 2084,
+      "stars_since": "4,085",
+      "since": "monthly",
+      "period_label": "this month",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "username": "claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/196724947?s=40&v=4",
+          "username": "Jakeschincariol"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 14,
       "full_name": "sherlock-project/sherlock",
       "owner": "sherlock-project",
       "name": "sherlock",
@@ -433,9 +459,9 @@
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 120315,
-      "forks": 13677,
-      "stars_since": "24,973",
+      "stars": 120753,
+      "forks": 13717,
+      "stars_since": "25,298",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -463,7 +489,7 @@
       "source": "github"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "full_name": "AgriciDaniel/claude-seo",
       "owner": "AgriciDaniel",
       "name": "claude-seo",
@@ -471,9 +497,9 @@
       "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 34165,
-      "forks": 4150,
-      "stars_since": "8,692",
+      "stars": 34456,
+      "forks": 4310,
+      "stars_since": "8,474",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -497,7 +523,7 @@
       "source": "github"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "full_name": "google-labs-code/stitch-skills",
       "owner": "google-labs-code",
       "name": "stitch-skills",
@@ -505,9 +531,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15556,
-      "forks": 1855,
-      "stars_since": "6,505",
+      "stars": 16068,
+      "forks": 1841,
+      "stars_since": "6,906",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -535,7 +561,7 @@
       "source": "github"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "full_name": "heygen-com/hyperframes",
       "owner": "heygen-com",
       "name": "hyperframes",
@@ -543,9 +569,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 94571,
-      "forks": 8874,
-      "stars_since": "17,361",
+      "stars": 95292,
+      "forks": 8990,
+      "stars_since": "17,451",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -573,7 +599,7 @@
       "source": "github"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "full_name": "elementalsouls/Claude-BugHunter",
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
@@ -581,9 +607,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32731,
-      "forks": 3282,
-      "stars_since": "25,825",
+      "stars": 34287,
+      "forks": 3356,
+      "stars_since": "27,436",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -607,7 +633,7 @@
       "source": "github"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "full_name": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "name": "ffmpeg-skill",
@@ -615,9 +641,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 13616,
-      "forks": 1084,
-      "stars_since": "9,066",
+      "stars": 13975,
+      "forks": 1095,
+      "stars_since": "9,296",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [
@@ -637,7 +663,7 @@
       "source": "github"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "full_name": "vercel-labs/agent-browser",
       "owner": "vercel-labs",
       "name": "agent-browser",
@@ -645,9 +671,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 55109,
-      "forks": 3839,
-      "stars_since": "10,009",
+      "stars": 55314,
+      "forks": 3860,
+      "stars_since": "10,066",
       "since": "monthly",
       "period_label": "this month",
       "contributors": [

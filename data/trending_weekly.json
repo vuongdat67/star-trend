@@ -9,9 +9,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16168,
-      "forks": 1427,
-      "stars_since": "1,222",
+      "stars": 16333,
+      "forks": 1380,
+      "stars_since": "1,177",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -47,9 +47,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15556,
-      "forks": 1855,
-      "stars_since": "2,622",
+      "stars": 16068,
+      "forks": 1841,
+      "stars_since": "2,668",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -85,9 +85,9 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 12361,
-      "forks": 806,
-      "stars_since": "1,487",
+      "stars": 12502,
+      "forks": 756,
+      "stars_since": "1,420",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -119,9 +119,9 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 6150,
-      "forks": 895,
-      "stars_since": "2,504",
+      "stars": 6514,
+      "forks": 938,
+      "stars_since": "2,709",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -157,9 +157,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 57856,
-      "forks": 4672,
-      "stars_since": "1,761",
+      "stars": 58029,
+      "forks": 4617,
+      "stars_since": "1,678",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -192,12 +192,12 @@
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 79378,
-      "forks": 7219,
-      "stars_since": "4,939",
+      "stars": 80154,
+      "forks": 7378,
+      "stars_since": "4,684",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -229,9 +229,9 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 60173,
-      "forks": 4849,
-      "stars_since": "969",
+      "stars": 60344,
+      "forks": 4856,
+      "stars_since": "922",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -263,9 +263,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 9472,
-      "forks": 1553,
-      "stars_since": "1,116",
+      "stars": 9628,
+      "forks": 1515,
+      "stars_since": "1,076",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -282,8 +282,8 @@
           "username": "pinewhite"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/271589886?s=40&v=4",
-          "username": "charlie-morrison"
+          "avatar": "https://avatars.githubusercontent.com/u/84220930?s=40&v=4",
+          "username": "Max-Reisinger"
         }
       ],
       "source": "github"
@@ -297,9 +297,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 22468,
-      "forks": 2113,
-      "stars_since": "883",
+      "stars": 22560,
+      "forks": 2052,
+      "stars_since": "808",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -335,9 +335,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 34411,
-      "forks": 2680,
-      "stars_since": "1,529",
+      "stars": 34703,
+      "forks": 2701,
+      "stars_since": "1,429",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -369,9 +369,9 @@
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
       "language_color": "#438eff",
-      "stars": 2754,
-      "forks": 217,
-      "stars_since": "253",
+      "stars": 2778,
+      "forks": 218,
+      "stars_since": "251",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -407,9 +407,9 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "language_color": "#701516",
-      "stars": 18793,
-      "forks": 1612,
-      "stars_since": "1,015",
+      "stars": 18979,
+      "forks": 1604,
+      "stars_since": "945",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -441,9 +441,9 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 55787,
-      "forks": 3949,
-      "stars_since": "1,935",
+      "stars": 56066,
+      "forks": 3959,
+      "stars_since": "2,082",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -479,9 +479,9 @@
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 32391,
-      "forks": 2857,
-      "stars_since": "826",
+      "stars": 32478,
+      "forks": 2850,
+      "stars_since": "731",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -517,9 +517,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 13616,
-      "forks": 1084,
-      "stars_since": "2,804",
+      "stars": 13975,
+      "forks": 1095,
+      "stars_since": "2,675",
       "since": "weekly",
       "period_label": "this week",
       "contributors": [
@@ -534,6 +534,44 @@
         {
           "avatar": "https://avatars.githubusercontent.com/u/128294874?s=40&v=4",
           "username": "Ethereal49"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 16,
+      "full_name": "jiwoochris/artex-global",
+      "owner": "jiwoochris",
+      "name": "artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "stars": 5767,
+      "forks": 4310,
+      "stars_since": "658",
+      "since": "weekly",
+      "period_label": "this week",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "username": "claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
+          "username": "Autumn-27"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83687471?s=40&v=4",
+          "username": "jiwoochris"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26845888?s=40&v=4",
+          "username": "neouks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79234113?s=40&v=4",
+          "username": "RuoJi6"
         }
       ],
       "source": "github"
