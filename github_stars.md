@@ -1,7 +1,7 @@
 # 🌟 GitHub Starred Repositories - @vuongdat67
 
 > Danh sách toàn bộ starred repositories của **[@vuongdat67](https://github.com/vuongdat67)**.
-> 🕒 Cập nhật: `2026-12-03 20:23:33` | 📦 Tổng số: **702** repositories
+> 🕒 Cập nhật: `2026-12-05 02:11:32` | 📦 Tổng số: **702** repositories
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Ngôn ngữ | Số lượng | Tỷ lệ (%) |
 | :--- | :---: | :---: |
-| **Python** | `196` | `27.9%` |
-| **TypeScript** | `127` | `18.1%` |
-| **Others** | `62` | `8.8%` |
+| **Python** | `195` | `27.8%` |
+| **TypeScript** | `126` | `17.9%` |
+| **Others** | `63` | `9.0%` |
 | **Jupyter Notebook** | `59` | `8.4%` |
-| **Rust** | `44` | `6.3%` |
+| **Rust** | `45` | `6.4%` |
 | **JavaScript** | `35` | `5.0%` |
 | **Go** | `30` | `4.3%` |
 | **HTML** | `27` | `3.8%` |
@@ -34,60 +34,60 @@
 
 ## 📦 Danh Sách Chi Tiết Theo Ngôn Ngữ
 
-### Python `(196)`
+### Python `(195)`
 
 - [**practical-tutorials/project-based-learning**](https://github.com/practical-tutorials/project-based-learning) - ⭐ **291.0k** | 🍴 36.9k | 📅 `2026-02-06`
   - Curated list of project-based tutorials
 
-- [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) - ⭐ **268.1k** | 🍴 61.1k | 📅 `2026-04-05`
+- [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) - ⭐ **268.4k** | 🍴 61.2k | 📅 `2026-04-05`
   - The agent that grows with you
 
 - [**TheAlgorithms/Python**](https://github.com/TheAlgorithms/Python) - ⭐ **226.6k** | 🍴 51.4k | 📅 `2026-02-05`
   - All Algorithms implemented in Python
 
-- [**anthropics/skills**](https://github.com/anthropics/skills) - ⭐ **204.0k** | 🍴 23.9k | 📅 `2026-04-03`
+- [**anthropics/skills**](https://github.com/anthropics/skills) - ⭐ **204.4k** | 🍴 24.0k | 📅 `2026-04-03`
   - Public repository for Agent Skills
 
-- [**microsoft/markitdown**](https://github.com/microsoft/markitdown) - ⭐ **199.7k** | 🍴 15.2k | 📅 `2026-04-10`
+- [**microsoft/markitdown**](https://github.com/microsoft/markitdown) - ⭐ **199.8k** | 🍴 15.2k | 📅 `2026-04-10`
   - Python tool for converting files and office documents to Markdown.
 
-- [**521xueweihan/HelloGitHub**](https://github.com/521xueweihan/HelloGitHub) - ⭐ **192.8k** | 🍴 13.5k | 📅 `2026-07-15`
+- [**521xueweihan/HelloGitHub**](https://github.com/521xueweihan/HelloGitHub) - ⭐ **193.0k** | 🍴 13.5k | 📅 `2026-07-15`
   - :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
 
 - [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) - ⭐ **188.3k** | 🍴 45.8k | 📅 `2026-08-23`
   - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 
-- [**langgenius/dify**](https://github.com/langgenius/dify) - ⭐ **162.4k** | 🍴 25.6k | 📅 `2026-08-30`
+- [**langgenius/dify**](https://github.com/langgenius/dify) - ⭐ **162.4k** | 🍴 25.7k | 📅 `2026-08-30`
   - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
-- [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - ⭐ **158.1k** | 🍴 16.7k | 📅 `2026-01-12`
+- [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - ⭐ **158.8k** | 🍴 16.7k | 📅 `2026-01-12`
   - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-- [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) - ⭐ **156.6k** | 🍴 15.1k | 📅 `2026-04-10`
+- [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) - ⭐ **157.1k** | 🍴 15.1k | 📅 `2026-04-10`
   - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
-- [**github/spec-kit**](https://github.com/github/spec-kit) - ⭐ **153.7k** | 🍴 13.8k | 📅 `2026-05-10`
+- [**github/spec-kit**](https://github.com/github/spec-kit) - ⭐ **153.8k** | 🍴 13.8k | 📅 `2026-05-10`
   - 💫 Toolkit to help you get started with SDD or any other process!
 
-- [**Comfy-Org/ComfyUI**](https://github.com/Comfy-Org/ComfyUI) - ⭐ **149.8k** | 🍴 17.9k | 📅 `2026-05-01`
+- [**Comfy-Org/ComfyUI**](https://github.com/Comfy-Org/ComfyUI) - ⭐ **150.0k** | 🍴 18.0k | 📅 `2026-05-01`
   - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
 
-- [**harry0703/MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) - ⭐ **147.4k** | 🍴 23.8k | 📅 `2026-05-29`
+- [**harry0703/MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) - ⭐ **147.6k** | 🍴 23.8k | 📅 `2026-05-29`
   - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
-- [**Shubhamsaboo/awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) - ⭐ **146.8k** | 🍴 21.7k | 📅 `2026-07-02`
+- [**Shubhamsaboo/awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) - ⭐ **146.9k** | 🍴 21.7k | 📅 `2026-07-02`
   - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
-- [**debpalash/VoiceStudio**](https://github.com/debpalash/VoiceStudio) - ⭐ **122.2k** | 🍴 13.7k | 📅 `2026-08-22`
+- [**debpalash/VoiceStudio**](https://github.com/debpalash/VoiceStudio) - ⭐ **122.9k** | 🍴 13.8k | 📅 `2026-08-22`
   - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-- [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) - ⭐ **120.8k** | 🍴 13.7k | 📅 `2026-04-05`
+- [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) - ⭐ **121.1k** | 🍴 13.7k | 📅 `2026-04-05`
   - Hunt down social media accounts by username across social networks
 
-- [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai) - ⭐ **88.4k** | 🍴 9.2k | 📅 `2026-07-13`
+- [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai) - ⭐ **88.5k** | 🍴 9.2k | 📅 `2026-07-13`
   - Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 
-- [**OpenMontageInc/OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) - ⭐ **85.3k** | 🍴 11.7k | 📅 `2026-06-24`
+- [**OpenMontageInc/OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) - ⭐ **85.6k** | 🍴 11.7k | 📅 `2026-06-24`
   - World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 
 - [**swisskyrepo/PayloadsAllTheThings**](https://github.com/swisskyrepo/PayloadsAllTheThings) - ⭐ **83.2k** | 🍴 17.6k | 📅 `2026-01-22`
@@ -96,58 +96,55 @@
 - [**Z4nzu/hackingtool**](https://github.com/Z4nzu/hackingtool) - ⭐ **82.4k** | 🍴 9.3k | 📅 `2026-04-23`
   - ALL IN ONE Hacking Tool For Hackers
 
-- [**rohitg00/ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) - ⭐ **81.5k** | 🍴 14.7k | 📅 `2026-05-25`
+- [**rohitg00/ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) - ⭐ **81.6k** | 🍴 14.7k | 📅 `2026-05-25`
   - Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 - [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) - ⭐ **81.5k** | 🍴 6.4k | 📅 `2026-07-26`
   - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
-- [**shareAI-lab/learn-claude-code**](https://github.com/shareAI-lab/learn-claude-code) - ⭐ **81.3k** | 🍴 12.9k | 📅 `2026-04-12`
+- [**shareAI-lab/learn-claude-code**](https://github.com/shareAI-lab/learn-claude-code) - ⭐ **81.3k** | 🍴 13.0k | 📅 `2026-04-12`
   - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 
-- [**ComposioHQ/awesome-claude-skills**](https://github.com/ComposioHQ/awesome-claude-skills) - ⭐ **80.9k** | 🍴 10.0k | 📅 `2026-08-07`
+- [**ComposioHQ/awesome-claude-skills**](https://github.com/ComposioHQ/awesome-claude-skills) - ⭐ **81.0k** | 🍴 10.1k | 📅 `2026-08-07`
   - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
-- [**unslothai/unsloth**](https://github.com/unslothai/unsloth) - ⭐ **80.7k** | 🍴 7.6k | 📅 `2026-08-14`
-  - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [**unslothai/unsloth**](https://github.com/unslothai/unsloth) - ⭐ **80.9k** | 🍴 7.6k | 📅 `2026-08-14`
+  - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
-- [**Asabeneh/30-Days-Of-Python**](https://github.com/Asabeneh/30-Days-Of-Python) - ⭐ **80.1k** | 🍴 14.3k | 📅 `2026-05-12`
+- [**Asabeneh/30-Days-Of-Python**](https://github.com/Asabeneh/30-Days-Of-Python) - ⭐ **80.2k** | 🍴 14.3k | 📅 `2026-05-12`
   - The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw
 
-- [**usestrix/strix**](https://github.com/usestrix/strix) - ⭐ **78.9k** | 🍴 9.2k | 📅 `2026-07-02`
+- [**usestrix/strix**](https://github.com/usestrix/strix) - ⭐ **79.1k** | 🍴 9.2k | 📅 `2026-07-02`
   - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 
-- [**blader/humanizer**](https://github.com/blader/humanizer) - ⭐ **76.7k** | 🍴 6.0k | 📅 `2026-09-04`
+- [**blader/humanizer**](https://github.com/blader/humanizer) - ⭐ **77.1k** | 🍴 6.1k | 📅 `2026-09-04`
   - Agent skill that removes signs of AI-generated writing from text
 
-- [**Alishahryar1/free-claude-code**](https://github.com/Alishahryar1/free-claude-code) - ⭐ **76.1k** | 🍴 11.8k | 📅 `2026-04-24`
+- [**Alishahryar1/free-claude-code**](https://github.com/Alishahryar1/free-claude-code) - ⭐ **76.7k** | 🍴 11.9k | 📅 `2026-04-24`
   - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
-- [**jingyaogong/minimind**](https://github.com/jingyaogong/minimind) - ⭐ **75.2k** | 🍴 10.0k | 📅 `2026-09-01`
+- [**jingyaogong/minimind**](https://github.com/jingyaogong/minimind) - ⭐ **75.6k** | 🍴 10.0k | 📅 `2026-09-01`
   - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
-- [**ai-job-search-dev/ai-job-search**](https://github.com/ai-job-search-dev/ai-job-search) - ⭐ **74.5k** | 🍴 23.7k | 📅 `2026-07-06`
+- [**ai-job-search-dev/ai-job-search**](https://github.com/ai-job-search-dev/ai-job-search) - ⭐ **74.6k** | 🍴 23.7k | 📅 `2026-07-06`
   - The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
 
-- [**asgeirtj/system_prompts_leaks**](https://github.com/asgeirtj/system_prompts_leaks) - ⭐ **74.0k** | 🍴 12.2k | 📅 `2026-01-29`
+- [**asgeirtj/system_prompts_leaks**](https://github.com/asgeirtj/system_prompts_leaks) - ⭐ **74.1k** | 🍴 12.2k | 📅 `2026-01-29`
   - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
 
-- [**NanmiCoder/MediaCrawler**](https://github.com/NanmiCoder/MediaCrawler) - ⭐ **72.1k** | 🍴 13.5k | 📅 `2026-07-18`
-  - 小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫
-
-- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) - ⭐ **65.4k** | 🍴 7.9k | 📅 `2026-05-02`
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) - ⭐ **65.6k** | 🍴 7.9k | 📅 `2026-05-02`
   - DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+
+- [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) - ⭐ **65.0k** | 🍴 7.5k | 📅 `2026-09-26`
+  - Hindsight: Agent Memory That Learns
 
 - [**virattt/ai-hedge-fund**](https://github.com/virattt/ai-hedge-fund) - ⭐ **65.0k** | 🍴 11.4k | 📅 `2026-07-13`
   - An AI Hedge Fund Team
 
-- [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) - ⭐ **64.6k** | 🍴 7.4k | 📅 `2026-09-26`
-  - Hindsight: Agent Memory That Learns
-
-- [**BerriAI/litellm**](https://github.com/BerriAI/litellm) - ⭐ **64.4k** | 🍴 13.8k | 📅 `2026-07-28`
+- [**BerriAI/litellm**](https://github.com/BerriAI/litellm) - ⭐ **64.5k** | 🍴 13.8k | 📅 `2026-07-28`
   - The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
 
-- [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) - ⭐ **64.0k** | 🍴 3.8k | 📅 `2026-07-28`
+- [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) - ⭐ **64.4k** | 🍴 3.8k | 📅 `2026-07-28`
   - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 - [**1c7/chinese-independent-developer**](https://github.com/1c7/chinese-independent-developer) - ⭐ **62.5k** | 🍴 5.7k | 📅 `2026-07-14`
@@ -165,16 +162,16 @@
 - [**MemPalace/mempalace**](https://github.com/MemPalace/mempalace) - ⭐ **60.8k** | 🍴 7.7k | 📅 `2026-04-10`
   - The best-benchmarked open-source AI memory system. And it's free.
 
-- [**bojieli/ai-agent-book**](https://github.com/bojieli/ai-agent-book) - ⭐ **60.7k** | 🍴 7.1k | 📅 `2026-07-18`
+- [**bojieli/ai-agent-book**](https://github.com/bojieli/ai-agent-book) - ⭐ **60.8k** | 🍴 7.2k | 📅 `2026-07-18`
   - 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码
 
-- [**Imbad0202/academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) - ⭐ **59.6k** | 🍴 4.5k | 📅 `2026-05-20`
+- [**Imbad0202/academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) - ⭐ **59.7k** | 🍴 4.5k | 📅 `2026-05-20`
   - Academic Research Skills for Claude Code: research → write → review → revise → finalize
 
-- [**K-Dense-AI/scientific-agent-skills**](https://github.com/K-Dense-AI/scientific-agent-skills) - ⭐ **59.5k** | 🍴 5.2k | 📅 `2026-08-30`
+- [**K-Dense-AI/scientific-agent-skills**](https://github.com/K-Dense-AI/scientific-agent-skills) - ⭐ **59.6k** | 🍴 5.2k | 📅 `2026-08-30`
   - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
 
-- [**hesreallyhim/awesome-claude-code**](https://github.com/hesreallyhim/awesome-claude-code) - ⭐ **59.3k** | 🍴 5.0k | 📅 `2026-07-08`
+- [**hesreallyhim/awesome-claude-code**](https://github.com/hesreallyhim/awesome-claude-code) - ⭐ **59.4k** | 🍴 5.0k | 📅 `2026-07-08`
   - A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
 
 - [**FoundationAgents/OpenManus**](https://github.com/FoundationAgents/OpenManus) - ⭐ **59.1k** | 🍴 10.2k | 📅 `2026-08-12`
@@ -192,7 +189,7 @@
 - [**Aider-AI/aider**](https://github.com/Aider-AI/aider) - ⭐ **50.4k** | 🍴 5.2k | 📅 `2026-01-25`
   - aider is AI pair programming in your terminal
 
-- [**anthropics/claude-plugins-official**](https://github.com/anthropics/claude-plugins-official) - ⭐ **49.1k** | 🍴 5.2k | 📅 `2026-05-22`
+- [**anthropics/claude-plugins-official**](https://github.com/anthropics/claude-plugins-official) - ⭐ **49.2k** | 🍴 5.2k | 📅 `2026-05-22`
   - Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 - [**luongnv89/claude-howto**](https://github.com/luongnv89/claude-howto) - ⭐ **47.8k** | 🍴 5.8k | 📅 `2026-04-02`
@@ -201,7 +198,7 @@
 - [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) - ⭐ **43.2k** | 🍴 3.6k | 📅 `2026-07-06`
   - Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 
-- [**frappe/erpnext**](https://github.com/frappe/erpnext) - ⭐ **41.8k** | 🍴 13.7k | 📅 `2026-09-29`
+- [**frappe/erpnext**](https://github.com/frappe/erpnext) - ⭐ **41.9k** | 🍴 13.7k | 📅 `2026-09-29`
   - Free and Open Source Enterprise Resource Planning (ERP)
 
 - [**anthropics/financial-services**](https://github.com/anthropics/financial-services) - ⭐ **41.7k** | 🍴 5.8k | 📅 `2026-05-09`
@@ -215,7 +212,7 @@
 - [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) - ⭐ **37.6k** | 🍴 4.2k | 📅 `2026-05-25`
   - Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
 
-- [**mukul975/Anthropic-Cybersecurity-Skills**](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - ⭐ **37.1k** | 🍴 4.5k | 📅 `2026-06-23`
+- [**mukul975/Anthropic-Cybersecurity-Skills**](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - ⭐ **37.2k** | 🍴 4.6k | 📅 `2026-06-23`
   - 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0
 
 - [**microsoft/graphrag**](https://github.com/microsoft/graphrag) - ⭐ **36.8k** | 🍴 3.9k | 📅 `2026-11-23`
@@ -224,11 +221,11 @@
 - [**NandhaKishorM/laya**](https://github.com/NandhaKishorM/laya) - ⭐ **36.2k** | 🍴 3.2k | 📅 `2026-10-24`
   - Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
 
-- [**davila7/claude-code-templates**](https://github.com/davila7/claude-code-templates) - ⭐ **34.8k** | 🍴 4.2k | 📅 `2026-07-11`
-  - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
-
-- [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) - ⭐ **34.3k** | 🍴 3.4k | 📅 `2026-05-19`
+- [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) - ⭐ **35.3k** | 🍴 3.5k | 📅 `2026-05-19`
   - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+
+- [**davila7/claude-code-templates**](https://github.com/davila7/claude-code-templates) - ⭐ **34.8k** | 🍴 4.3k | 📅 `2026-07-11`
+  - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
 
 - [**baidu/Unlimited-OCR**](https://github.com/baidu/Unlimited-OCR) - ⭐ **33.1k** | 🍴 3.6k | 📅 `2026-06-25`
   - Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
@@ -242,7 +239,7 @@
 - [**ATH-MaaS/Pixelle-Video**](https://github.com/ATH-MaaS/Pixelle-Video) - ⭐ **30.7k** | 🍴 4.4k | 📅 `2026-05-16`
   - 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
 
-- [**guillaumemeyer/watermarks-remover**](https://github.com/guillaumemeyer/watermarks-remover) - ⭐ **29.6k** | 🍴 3.3k | 📅 `2026-08-12`
+- [**guillaumemeyer/watermarks-remover**](https://github.com/guillaumemeyer/watermarks-remover) - ⭐ **29.7k** | 🍴 3.3k | 📅 `2026-08-12`
   - A privacy-first app that strips AI watermarks from content you own.
 
 - [**srbhr/Resume-Matcher**](https://github.com/srbhr/Resume-Matcher) - ⭐ **29.5k** | 🍴 5.2k | 📅 `2026-04-10`
@@ -251,19 +248,19 @@
 - [**SYSTRAN/faster-whisper**](https://github.com/SYSTRAN/faster-whisper) - ⭐ **27.2k** | 🍴 2.3k | 📅 `2026-08-09`
   - Faster Whisper transcription with CTranslate2
 
-- [**google/skills**](https://github.com/google/skills) - ⭐ **25.5k** | 🍴 2.1k | 📅 `2026-04-25`
+- [**google/skills**](https://github.com/google/skills) - ⭐ **25.6k** | 🍴 2.1k | 📅 `2026-04-25`
   - Agent Skills for Google products and technologies
 
 - [**HKUDS/RAG-Anything**](https://github.com/HKUDS/RAG-Anything) - ⭐ **25.4k** | 🍴 3.0k | 📅 `2026-10-16`
   - "RAG-Anything: All-in-One RAG Framework"
 
-- [**img2threejs/img2threejs**](https://github.com/img2threejs/img2threejs) - ⭐ **22.6k** | 🍴 1.9k | 📅 `2026-08-27`
+- [**img2threejs/img2threejs**](https://github.com/img2threejs/img2threejs) - ⭐ **22.7k** | 🍴 1.9k | 📅 `2026-08-27`
   - Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.
 
 - [**SWE-agent/SWE-agent**](https://github.com/SWE-agent/SWE-agent) - ⭐ **20.9k** | 🍴 2.3k | 📅 `2026-01-16`
   - SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]
 
-- [**andrewyng/openworker**](https://github.com/andrewyng/openworker) - ⭐ **20.1k** | 🍴 2.9k | 📅 `2026-07-26`
+- [**andrewyng/openworker**](https://github.com/andrewyng/openworker) - ⭐ **20.4k** | 🍴 3.0k | 📅 `2026-07-26`
 
 - [**jianchang512/pyvideotrans**](https://github.com/jianchang512/pyvideotrans) - ⭐ **20.0k** | 🍴 2.5k | 📅 `2026-08-09`
   - Translate the video from one language to another and embed dubbing & subtitles.
@@ -307,7 +304,7 @@
 - [**omnigent-ai/omnigent**](https://github.com/omnigent-ai/omnigent) - ⭐ **11.7k** | 🍴 2.0k | 📅 `2026-06-17`
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 
-- [**SigmaHQ/sigma**](https://github.com/SigmaHQ/sigma) - ⭐ **11.6k** | 🍴 3.0k | 📅 `2026-10-05`
+- [**SigmaHQ/sigma**](https://github.com/SigmaHQ/sigma) - ⭐ **11.7k** | 🍴 3.0k | 📅 `2026-10-05`
   - Main Sigma Rule Repository
 
 - [**MoonshotAI/kimi-cli**](https://github.com/MoonshotAI/kimi-cli) - ⭐ **11.4k** | 🍴 1.3k | 📅 `2026-08-10`
@@ -316,7 +313,7 @@
 - [**Doriandarko/claude-engineer**](https://github.com/Doriandarko/claude-engineer) - ⭐ **11.2k** | 🍴 1.2k | 📅 `2026-01-04`
   - Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface
 
-- [**Agents365-ai/drawio-skill**](https://github.com/Agents365-ai/drawio-skill) - ⭐ **11.1k** | 🍴 763 | 📅 `2026-09-23`
+- [**Agents365-ai/drawio-skill**](https://github.com/Agents365-ai/drawio-skill) - ⭐ **11.1k** | 🍴 765 | 📅 `2026-09-23`
   - Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.
 
 - [**OpenPipe/ART**](https://github.com/OpenPipe/ART) - ⭐ **10.9k** | 🍴 1.0k | 📅 `2026-01-28`
@@ -328,43 +325,43 @@
 - [**anthropics/claude-for-legal**](https://github.com/anthropics/claude-for-legal) - ⭐ **10.2k** | 🍴 2.0k | 📅 `2026-05-17`
   - A suite of plugins for legal workflows
 
-- [**beenuar/AiSOC**](https://github.com/beenuar/AiSOC) - ⭐ **9.1k** | 🍴 944 | 📅 `2026-11-15`
+- [**beenuar/AiSOC**](https://github.com/beenuar/AiSOC) - ⭐ **9.3k** | 🍴 946 | 📅 `2026-11-15`
   - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 
-- [**anthropics/defending-code-reference-harness**](https://github.com/anthropics/defending-code-reference-harness) - ⭐ **7.8k** | 🍴 655 | 📅 `2026-06-06`
+- [**anthropics/defending-code-reference-harness**](https://github.com/anthropics/defending-code-reference-harness) - ⭐ **7.9k** | 🍴 656 | 📅 `2026-06-06`
   - Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
 
 - [**PleasePrompto/notebooklm-skill**](https://github.com/PleasePrompto/notebooklm-skill) - ⭐ **7.8k** | 🍴 915 | 📅 `2026-01-30`
   - Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base.
 
-- [**dwzhu-pku/PaperBanana**](https://github.com/dwzhu-pku/PaperBanana) - ⭐ **7.7k** | 🍴 587 | 📅 `2026-08-17`
+- [**dwzhu-pku/PaperBanana**](https://github.com/dwzhu-pku/PaperBanana) - ⭐ **7.7k** | 🍴 588 | 📅 `2026-08-17`
   - PaperBanana: Automating Academic Illustration For AI Scientists
 
-- [**FlorianBruniaux/claude-code-ultimate-guide**](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) - ⭐ **7.6k** | 🍴 943 | 📅 `2026-04-04`
+- [**FlorianBruniaux/claude-code-ultimate-guide**](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) - ⭐ **7.6k** | 🍴 945 | 📅 `2026-04-04`
   - The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
 
-- [**deepseek-ai/DeepSpec**](https://github.com/deepseek-ai/DeepSpec) - ⭐ **7.3k** | 🍴 709 | 📅 `2026-06-30`
+- [**deepseek-ai/DeepSpec**](https://github.com/deepseek-ai/DeepSpec) - ⭐ **7.4k** | 🍴 709 | 📅 `2026-06-30`
   - DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms
 
-- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) - ⭐ **7.1k** | 🍴 1.4k | 📅 `2026-05-01`
+- [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) - ⭐ **7.2k** | 🍴 1.5k | 📅 `2026-05-01`
   - Autonomous Hacking Agent for Red Team
 
 - [**guardicore/monkey**](https://github.com/guardicore/monkey) - ⭐ **7.1k** | 🍴 827 | 📅 `2026-05-17`
   - Infection Monkey - An open-source adversary emulation platform
 
-- [**jacob-bd/gemini-notebook-mcp-cli**](https://github.com/jacob-bd/gemini-notebook-mcp-cli) - ⭐ **6.7k** | 🍴 996 | 📅 `2026-07-24`
+- [**jacob-bd/gemini-notebook-mcp-cli**](https://github.com/jacob-bd/gemini-notebook-mcp-cli) - ⭐ **6.7k** | 🍴 998 | 📅 `2026-07-24`
   - Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
 
 - [**devanshbatham/Awesome-Bugbounty-Writeups**](https://github.com/devanshbatham/Awesome-Bugbounty-Writeups) - ⭐ **6.2k** | 🍴 1.2k | 📅 `2026-04-23`
   - A curated list of bugbounty writeups (Bug type wise) , inspired from https://github.com/ngalongc/bug-bounty-reference
 
-- [**microsoft/CUAWright**](https://github.com/microsoft/CUAWright) - ⭐ **6.1k** | 🍴 391 | 📅 `2026-05-29`
+- [**microsoft/CUAWright**](https://github.com/microsoft/CUAWright) - ⭐ **6.1k** | 🍴 392 | 📅 `2026-05-29`
   - A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks
 
-- [**geeklee/srt-whiteboard-animation**](https://github.com/geeklee/srt-whiteboard-animation) - ⭐ **6.0k** | 🍴 927 | 📅 `2026-08-19`
+- [**geeklee/srt-whiteboard-animation**](https://github.com/geeklee/srt-whiteboard-animation) - ⭐ **6.0k** | 🍴 930 | 📅 `2026-08-19`
   - 将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（ink→color）。
 
-- [**freedomofpress/dangerzone**](https://github.com/freedomofpress/dangerzone) - ⭐ **5.9k** | 🍴 281 | 📅 `2026-06-11`
+- [**freedomofpress/dangerzone**](https://github.com/freedomofpress/dangerzone) - ⭐ **5.9k** | 🍴 282 | 📅 `2026-06-11`
   - Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs
 
 - [**RhinoSecurityLabs/pacu**](https://github.com/RhinoSecurityLabs/pacu) - ⭐ **5.4k** | 🍴 806 | 📅 `2026-09-18`
@@ -373,17 +370,17 @@
 - [**aws-cloudformation/aws-cloudformation-templates**](https://github.com/aws-cloudformation/aws-cloudformation-templates) - ⭐ **5.2k** | 🍴 4.6k | 📅 `2026-07-27`
   - A collection of useful CloudFormation templates
 
-- [**arxhr007/Aliens_eye**](https://github.com/arxhr007/Aliens_eye) - ⭐ **5.1k** | 🍴 599 | 📅 `2026-07-16`
+- [**arxhr007/Aliens_eye**](https://github.com/arxhr007/Aliens_eye) - ⭐ **5.1k** | 🍴 601 | 📅 `2026-07-16`
   - AI powered OSINT engine to discover and map  7,700+ social media identities across the web
 
-- [**volatilityfoundation/volatility3**](https://github.com/volatilityfoundation/volatility3) - ⭐ **4.7k** | 🍴 766 | 📅 `2026-04-14`
+- [**volatilityfoundation/volatility3**](https://github.com/volatilityfoundation/volatility3) - ⭐ **4.7k** | 🍴 769 | 📅 `2026-04-14`
   - Volatility 3.0 development
 
 - [**JoshuaC215/agent-service-toolkit**](https://github.com/JoshuaC215/agent-service-toolkit) - ⭐ **4.6k** | 🍴 816 | 📅 `2026-01-25`
   - Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit
 
-- [**stickerdaniel/linkedin-mcp-server**](https://github.com/stickerdaniel/linkedin-mcp-server) - ⭐ **4.4k** | 🍴 787 | 📅 `2026-06-27`
-  - Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
+- [**stickerdaniel/linkedin-mcp-server**](https://github.com/stickerdaniel/linkedin-mcp-server) - ⭐ **4.4k** | 🍴 791 | 📅 `2026-06-27`
+  - Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
 
 - [**theori-io/copy-fail-CVE-2026-31431**](https://github.com/theori-io/copy-fail-CVE-2026-31431) - ⭐ **4.1k** | 🍴 896 | 📅 `2026-05-01`
   - Copy Fail (CVE-2026-31431): 9-year-old Linux kernel LPE found by Theori's Xint Code
@@ -391,10 +388,10 @@
 - [**sanyuan0704/sanyuan-skills**](https://github.com/sanyuan0704/sanyuan-skills) - ⭐ **4.0k** | 🍴 349 | 📅 `2026-02-11`
   - Expert code review skill: SOLID, security, performance, error handling, boundary conditions
 
-- [**TracecatHQ/tracecat**](https://github.com/TracecatHQ/tracecat) - ⭐ **3.9k** | 🍴 452 | 📅 `2026-09-22`
+- [**TracecatHQ/tracecat**](https://github.com/TracecatHQ/tracecat) - ⭐ **3.9k** | 🍴 453 | 📅 `2026-09-22`
   - Open-source agentic security automation platform.
 
-- [**cv-cat/DouYin_Spider**](https://github.com/cv-cat/DouYin_Spider) - ⭐ **3.8k** | 🍴 996 | 📅 `2026-09-04`
+- [**cv-cat/DouYin_Spider**](https://github.com/cv-cat/DouYin_Spider) - ⭐ **3.8k** | 🍴 997 | 📅 `2026-09-04`
   - 抖音逆向，抖音爬虫，抖音全部api、私信、直播间监听
 
 - [**pnnbao97/VieNeu-TTS**](https://github.com/pnnbao97/VieNeu-TTS) - ⭐ **3.7k** | 🍴 1.1k | 📅 `2026-06-10`
@@ -409,10 +406,10 @@
 - [**oil-oil/oil-motion**](https://github.com/oil-oil/oil-motion) - ⭐ **3.2k** | 🍴 233 | 📅 `2026-08-17`
   - Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。
 
-- [**zilliztech/memsearch**](https://github.com/zilliztech/memsearch) - ⭐ **3.0k** | 🍴 301 | 📅 `2026-10-24`
+- [**zilliztech/memsearch**](https://github.com/zilliztech/memsearch) - ⭐ **3.0k** | 🍴 303 | 📅 `2026-10-24`
   - A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.
 
-- [**zakirkun/deep-eye**](https://github.com/zakirkun/deep-eye) - ⭐ **2.9k** | 🍴 541 | 📅 `2026-08-22`
+- [**zakirkun/deep-eye**](https://github.com/zakirkun/deep-eye) - ⭐ **2.9k** | 🍴 553 | 📅 `2026-08-22`
   - Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM, LM Studio) for intelligent payload generation, scans targets for 45+ vulnerability types, and produces professional reports with compliance mapping.
 
 - [**NVIDIA/NeMo-Agent-Toolkit**](https://github.com/NVIDIA/NeMo-Agent-Toolkit) - ⭐ **2.7k** | 🍴 846 | 📅 `2026-01-25`
@@ -427,22 +424,22 @@
 - [**mgechev/skills-best-practices**](https://github.com/mgechev/skills-best-practices) - ⭐ **2.3k** | 🍴 167 | 📅 `2026-08-07`
   - Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window.
 
-- [**HackUnderway/SearchPhone**](https://github.com/HackUnderway/SearchPhone) - ⭐ **2.2k** | 🍴 290 | 📅 `2026-01-15`
+- [**HackUnderway/SearchPhone**](https://github.com/HackUnderway/SearchPhone) - ⭐ **2.2k** | 🍴 291 | 📅 `2026-01-15`
   - Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infostealer intelligence, and automatic report generation.
 
-- [**travisvn/openai-edge-tts**](https://github.com/travisvn/openai-edge-tts) - ⭐ **2.2k** | 🍴 345 | 📅 `2026-08-09`
+- [**travisvn/openai-edge-tts**](https://github.com/travisvn/openai-edge-tts) - ⭐ **2.2k** | 🍴 346 | 📅 `2026-08-09`
   - Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs
 
 - [**hexo-ai/sia**](https://github.com/hexo-ai/sia) - ⭐ **2.2k** | 🍴 256 | 📅 `2026-06-30`
   - SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.
 
-- [**OpenOSINT/OpenOSINT**](https://github.com/OpenOSINT/OpenOSINT) - ⭐ **2.1k** | 🍴 317 | 📅 `2026-05-31`
+- [**OpenOSINT/OpenOSINT**](https://github.com/OpenOSINT/OpenOSINT) - ⭐ **2.1k** | 🍴 318 | 📅 `2026-05-31`
   - Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.
 
 - [**tsale/EDR-Telemetry**](https://github.com/tsale/EDR-Telemetry) - ⭐ **2.0k** | 🍴 201 | 📅 `2026-08-02`
   - This project aims to compare and evaluate the telemetry of various EDR products.
 
-- [**mukul975/cve-mcp-server**](https://github.com/mukul975/cve-mcp-server) - ⭐ **1.8k** | 🍴 289 | 📅 `2026-04-29`
+- [**mukul975/cve-mcp-server**](https://github.com/mukul975/cve-mcp-server) - ⭐ **1.8k** | 🍴 291 | 📅 `2026-04-29`
   - Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
 
 - [**splunk/security_content**](https://github.com/splunk/security_content) - ⭐ **1.7k** | 🍴 516 | 📅 `2026-10-27`
@@ -463,7 +460,7 @@
 - [**H-mmer/pentest-agents**](https://github.com/H-mmer/pentest-agents) - ⭐ **1.4k** | 🍴 275 | 📅 `2026-10-18`
   - Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder.
 
-- [**ASCIT31/Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) - ⭐ **1.4k** | 🍴 242 | 📅 `2026-07-10`
+- [**ASCIT31/Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) - ⭐ **1.4k** | 🍴 245 | 📅 `2026-07-10`
   - Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM (OWASP LLM Top 10), with an evidence-checked attack-path graph. Runs on a local LLM behind a Privacy Gateway. Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana & Splunk.
 
 - [**FunnyWolf/agentic-soc-platform**](https://github.com/FunnyWolf/agentic-soc-platform) - ⭐ **1.2k** | 🍴 226 | 📅 `2026-04-05`
@@ -475,10 +472,10 @@
 - [**pikpikcu/airecon**](https://github.com/pikpikcu/airecon) - ⭐ **1.1k** | 🍴 178 | 📅 `2026-10-18`
   - AIRecon is an autonomous cybersecurity agent that combines a self-hosted Large Language Model (Ollama) with a Kali Linux Docker sandbox and a Textual TUI. It is designed to automate security assessments, penetration testing, and bug bounty reconnaissance — without any API keys or cloud dependency.
 
-- [**CRui5in/paper-ppt-agent**](https://github.com/CRui5in/paper-ppt-agent) - ⭐ **1.1k** | 🍴 69 | 📅 `2026-06-18`
+- [**CRui5in/paper-ppt-agent**](https://github.com/CRui5in/paper-ppt-agent) - ⭐ **1.1k** | 🍴 70 | 📅 `2026-06-18`
   - Generate editable PPT decks from paper PDFs or LaTeX sources
 
-- [**vil/H4X-Tools**](https://github.com/vil/H4X-Tools) - ⭐ **857** | 🍴 112 | 📅 `2026-05-19`
+- [**vil/H4X-Tools**](https://github.com/vil/H4X-Tools) - ⭐ **860** | 🍴 113 | 📅 `2026-05-19`
   - A modular, terminal-based toolkit for OSINT, reconnaissance, and scraping - built in Python, runs on Linux and Windows.
 
 - [**splunk/attack_data**](https://github.com/splunk/attack_data) - ⭐ **853** | 🍴 160 | 📅 `2026-10-25`
@@ -486,28 +483,28 @@
 
 - [**breslee1707/VI-Translate**](https://github.com/breslee1707/VI-Translate) - ⭐ **764** | 🍴 117 | 📅 `2026-08-28`
 
-- [**OWASP/DockSec**](https://github.com/OWASP/DockSec) - ⭐ **514** | 🍴 104 | 📅 `2026-07-08`
+- [**OWASP/DockSec**](https://github.com/OWASP/DockSec) - ⭐ **514** | 🍴 105 | 📅 `2026-07-08`
   - AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.
 
-- [**safarsin/AutoRewarder**](https://github.com/safarsin/AutoRewarder) - ⭐ **480** | 🍴 33 | 📅 `2026-11-07`
+- [**safarsin/AutoRewarder**](https://github.com/safarsin/AutoRewarder) - ⭐ **482** | 🍴 33 | 📅 `2026-11-07`
   - An advanced, set-and-forget automation tool for Microsoft Rewards. AutoRewarder performs Bing searches for PC and mobile point collection, collects Daily Sets, and uses mathematically driven, human-like input simulation (W3C Actions, Bezier curves, and smart scrolling). Packaged as an executable app for a seamless, plug-and-play experience
 
-- [**Nebulock-Inc/agentic-threat-hunting-framework**](https://github.com/Nebulock-Inc/agentic-threat-hunting-framework) - ⭐ **431** | 🍴 57 | 📅 `2026-04-05`
+- [**Nebulock-Inc/agentic-threat-hunting-framework**](https://github.com/Nebulock-Inc/agentic-threat-hunting-framework) - ⭐ **432** | 🍴 57 | 📅 `2026-04-05`
   - ATHF is a framework for agentic threat hunting - building systems that can remember, learn, and act with increasing autonomy.
 
-- [**notepower2k1/CapCap**](https://github.com/notepower2k1/CapCap) - ⭐ **417** | 🍴 255 | 📅 `2026-08-17`
+- [**notepower2k1/CapCap**](https://github.com/notepower2k1/CapCap) - ⭐ **421** | 🍴 257 | 📅 `2026-08-17`
   - CapCap is a Windows desktop app for short-form video localization and dubbing. It brings transcription, translation, subtitle styling, voice generation, timeline editing, preview, and export into a single project workflow for content production.
 
 - [**Anning01/novelvids**](https://github.com/Anning01/novelvids) - ⭐ **405** | 🍴 116 | 📅 `2026-08-17`
   - 从故事创作、角色资产管理、分镜设计，到 AI 图片与视频生成，打造完整的开源 AI 漫剧与短剧创作工作台。支持创作助手、无限画布、本地部署与多模型接入。
 
-- [**Encod3d-Sec/TORCH**](https://github.com/Encod3d-Sec/TORCH) - ⭐ **344** | 🍴 49 | 📅 `2026-07-16`
+- [**Encod3d-Sec/TORCH**](https://github.com/Encod3d-Sec/TORCH) - ⭐ **344** | 🍴 48 | 📅 `2026-07-16`
   - Karpathy LLM based claude harness for PenetrationTesting / Bugbounty using obsidian
 
 - [**ValarDragon/CTF-Crypto**](https://github.com/ValarDragon/CTF-Crypto) - ⭐ **339** | 🍴 67 | 📅 `2026-04-06`
   - Contains tools for solving RSA and other crypto problems in CTFs.
 
-- [**Cuongyd196/cit-voice-studio**](https://github.com/Cuongyd196/cit-voice-studio) - ⭐ **286** | 🍴 153 | 📅 `2026-11-18`
+- [**Cuongyd196/cit-voice-studio**](https://github.com/Cuongyd196/cit-voice-studio) - ⭐ **290** | 🍴 155 | 📅 `2026-11-18`
   - CIT Voice Stuido - Chuyển văn bản thành giọng nói tự nhiên ngay trên máy tính của bạn: tiếng Việt và hơn 30 ngôn ngữ khác.
 
 - [**AgentSecOps/SecOpsAgentKit**](https://github.com/AgentSecOps/SecOpsAgentKit) - ⭐ **239** | 🍴 45 | 📅 `2026-09-05`
@@ -522,7 +519,7 @@
 - [**zhadyz/AI_SOC**](https://github.com/zhadyz/AI_SOC) - ⭐ **176** | 🍴 36 | 📅 `2026-11-15`
   - Open-source AI-augmented Security Operations Center using LLMs + Multi-Agent Orchestration | Foundation-Sec-8B | Wazuh | TheHive | RAG
 
-- [**SafelineMan/Agentic-SOC-Simulation**](https://github.com/SafelineMan/Agentic-SOC-Simulation) - ⭐ **169** | 🍴 29 | 📅 `2026-04-05`
+- [**SafelineMan/Agentic-SOC-Simulation**](https://github.com/SafelineMan/Agentic-SOC-Simulation) - ⭐ **168** | 🍴 29 | 📅 `2026-04-05`
   - AI 驱动的 SOC 仿真平台
 
 - [**yaswanthpalaghat/Disease-prediction-using-Machine-Learning**](https://github.com/yaswanthpalaghat/Disease-prediction-using-Machine-Learning) - ⭐ **167** | 🍴 92 | 📅 `2026-01-12`
@@ -543,7 +540,7 @@
 - [**timvink/mkdocs-charts-plugin**](https://github.com/timvink/mkdocs-charts-plugin) - ⭐ **91** | 🍴 7 | 📅 `2026-11-08`
   - Mkdocs plugin to add plots from data using vegalite
 
-- [**gensecaihq/Wazuh-Autopilot**](https://github.com/gensecaihq/Wazuh-Autopilot) - ⭐ **71** | 🍴 17 | 📅 `2026-10-13`
+- [**gensecaihq/Wazuh-Autopilot**](https://github.com/gensecaihq/Wazuh-Autopilot) - ⭐ **70** | 🍴 17 | 📅 `2026-10-13`
   - Agentic SOC for Wazuh built on Strands Agents: a 13-agent swarm with 37 Wazuh-verified skills triages, investigates and plans response through the Wazuh MCP Server. Policy-gated autonomy, approvals, RBAC, audit, tracing and evals in one Docker stack. Bedrock, Anthropic, NVIDIA NIM, vLLM, LiteLLM or air-gapped Ollama.
 
 - [**7Rocky/HackTheBox-scripts**](https://github.com/7Rocky/HackTheBox-scripts) - ⭐ **70** | 🍴 13 | 📅 `2026-05-22`
@@ -561,11 +558,11 @@
 - [**7Rocky/CTF-scripts**](https://github.com/7Rocky/CTF-scripts) - ⭐ **50** | 🍴 3 | 📅 `2026-06-27`
   - Useful scripts from past CTF challenges
 
+- [**jameskaois/ctf-writeups**](https://github.com/jameskaois/ctf-writeups) - ⭐ **50** | 🍴 9 | 📅 `2026-03-09`
+  - CTF write-ups, solutions, and scripts for learning ethical hacking.
+
 - [**S3N4T0R-0X0/APT29-Adversary-Simulation**](https://github.com/S3N4T0R-0X0/APT29-Adversary-Simulation) - ⭐ **49** | 🍴 9 | 📅 `2026-07-16`
   - This is a simulation of attack by the Cozy Bear group (APT-29) targeting diplomatic missions
-
-- [**jameskaois/ctf-writeups**](https://github.com/jameskaois/ctf-writeups) - ⭐ **48** | 🍴 9 | 📅 `2026-03-09`
-  - CTF write-ups, solutions, and scripts for learning ethical hacking.
 
 - [**nexpeakcore/deepseek-harness-pr-review**](https://github.com/nexpeakcore/deepseek-harness-pr-review) - ⭐ **43** | 🍴 20 | 📅 `2026-08-16`
   - AI code review with DeepSeek: headless PR review automation that verifies PR descriptions claim-by-claim against real code, checks docs against reality, flags requirement impact, human-in-the-loop + auto review poller + web dashboard
@@ -619,105 +616,105 @@
   - Solutions, scripts, and working files for solving rootme challenges. Emphasis on reverse engineering ("cracking") and static analysis.
 
 
-### TypeScript `(127)`
+### TypeScript `(126)`
 
-- [**morluto/rea**](https://github.com/morluto/rea) - ⭐ **488.4k** | 🍴 118.1k | 📅 `2026-10-16`
-  - Reverse engineer anything with agents, from app behavior down to native binaries.
+- [**morluto/rea**](https://github.com/morluto/rea) - ⭐ **489.6k** | 🍴 118.3k | 📅 `2026-10-16`
+  - Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.
 
-- [**openclaw/openclaw**](https://github.com/openclaw/openclaw) - ⭐ **395.6k** | 🍴 83.1k | 📅 `2026-01-25`
+- [**openclaw/openclaw**](https://github.com/openclaw/openclaw) - ⭐ **395.7k** | 🍴 83.1k | 📅 `2026-01-25`
   - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
-- [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) - ⭐ **290.6k** | 🍴 36.4k | 📅 `2026-08-14`
+- [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) - ⭐ **291.0k** | 🍴 36.5k | 📅 `2026-08-14`
   - DeepSeek Harness: Everything is a Plugin.
 
-- [**anomalyco/opencode**](https://github.com/anomalyco/opencode) - ⭐ **230.9k** | 🍴 31.5k | 📅 `2026-04-23`
+- [**anomalyco/opencode**](https://github.com/anomalyco/opencode) - ⭐ **231.1k** | 🍴 31.6k | 📅 `2026-04-23`
   - The open source coding agent.
 
-- [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) - ⭐ **216.1k** | 🍴 11.5k | 📅 `2026-07-11`
+- [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) - ⭐ **216.9k** | 🍴 11.6k | 📅 `2026-07-11`
   - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-- [**n8n-io/n8n**](https://github.com/n8n-io/n8n) - ⭐ **213.0k** | 🍴 61.7k | 📅 `2026-05-10`
+- [**n8n-io/n8n**](https://github.com/n8n-io/n8n) - ⭐ **213.1k** | 🍴 61.8k | 📅 `2026-05-10`
   - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
-- [**microsoft/vscode**](https://github.com/microsoft/vscode) - ⭐ **195.7k** | 🍴 43.9k | 📅 `2026-08-03`
+- [**microsoft/vscode**](https://github.com/microsoft/vscode) - ⭐ **195.4k** | 🍴 44.3k | 📅 `2026-08-03`
   - Visual Studio Code
 
-- [**anthropics/claude-code**](https://github.com/anthropics/claude-code) - ⭐ **158.0k** | 🍴 25.2k | 📅 `2026-01-15`
+- [**anthropics/claude-code**](https://github.com/anthropics/claude-code) - ⭐ **158.1k** | 🍴 25.2k | 📅 `2026-01-15`
   - Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
-- [**stablyai/orca**](https://github.com/stablyai/orca) - ⭐ **154.0k** | 🍴 9.9k | 📅 `2026-07-18`
+- [**stablyai/orca**](https://github.com/stablyai/orca) - ⭐ **156.6k** | 🍴 10.1k | 📅 `2026-07-18`
   - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-- [**iptv-org/iptv**](https://github.com/iptv-org/iptv) - ⭐ **145.6k** | 🍴 8.7k | 📅 `2026-06-14`
+- [**iptv-org/iptv**](https://github.com/iptv-org/iptv) - ⭐ **145.7k** | 🍴 8.7k | 📅 `2026-06-14`
   - Collection of publicly available IPTV channels from all over the world
 
-- [**garrytan/gstack**](https://github.com/garrytan/gstack) - ⭐ **143.4k** | 🍴 21.2k | 📅 `2026-04-04`
+- [**garrytan/gstack**](https://github.com/garrytan/gstack) - ⭐ **142.5k** | 🍴 21.2k | 📅 `2026-04-04`
   - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
-- [**shadcn-ui/ui**](https://github.com/shadcn-ui/ui) - ⭐ **129.9k** | 🍴 11.5k | 📅 `2026-11-06`
+- [**shadcn-ui/ui**](https://github.com/shadcn-ui/ui) - ⭐ **130.0k** | 🍴 11.5k | 📅 `2026-11-06`
   - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 
-- [**earendil-works/pi**](https://github.com/earendil-works/pi) - ⭐ **125.5k** | 🍴 16.2k | 📅 `2026-07-21`
+- [**earendil-works/pi**](https://github.com/earendil-works/pi) - ⭐ **125.6k** | 🍴 16.3k | 📅 `2026-07-21`
   - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
-- [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) - ⭐ **124.6k** | 🍴 23.8k | 📅 `2026-05-02`
+- [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) - ⭐ **125.1k** | 🍴 23.9k | 📅 `2026-05-02`
   - TradingAgents: Towards Agentic Finance Research
 
-- [**thedotmack/claude-mem**](https://github.com/thedotmack/claude-mem) - ⭐ **121.6k** | 🍴 10.6k | 📅 `2025-12-10`
+- [**thedotmack/claude-mem**](https://github.com/thedotmack/claude-mem) - ⭐ **121.8k** | 🍴 10.6k | 📅 `2025-12-10`
   - Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
 
-- [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) - ⭐ **119.2k** | 🍴 19.9k | 📅 `2026-09-26`
+- [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) - ⭐ **119.5k** | 🍴 19.9k | 📅 `2026-09-26`
   - The open-source app everyone uses to manage agents at work
 
-- [**nexu-io/open-design**](https://github.com/nexu-io/open-design) - ⭐ **110.9k** | 🍴 12.5k | 📅 `2026-05-01`
+- [**nexu-io/open-design**](https://github.com/nexu-io/open-design) - ⭐ **111.1k** | 🍴 12.5k | 📅 `2026-05-01`
   - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
 - [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) - ⭐ **109.6k** | 🍴 15.1k | 📅 `2026-05-17`
   - An open-source AI agent that brings the power of Gemini directly into your terminal.
 
-- [**OpenCut-app/OpenCut**](https://github.com/OpenCut-app/OpenCut) - ⭐ **99.8k** | 🍴 10.0k | 📅 `2026-07-15`
+- [**OpenCut-app/OpenCut**](https://github.com/OpenCut-app/OpenCut) - ⭐ **99.9k** | 🍴 10.0k | 📅 `2026-07-15`
   - The open-source CapCut alternative
 
-- [**Egonex-AI/Understand-Anything**](https://github.com/Egonex-AI/Understand-Anything) - ⭐ **95.3k** | 🍴 8.1k | 📅 `2026-04-25`
-  - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
-
-- [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) - ⭐ **95.3k** | 🍴 9.0k | 📅 `2026-08-17`
+- [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) - ⭐ **95.9k** | 🍴 9.1k | 📅 `2026-08-17`
   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+- [**Egonex-AI/Understand-Anything**](https://github.com/Egonex-AI/Understand-Anything) - ⭐ **95.5k** | 🍴 8.1k | 📅 `2026-04-25`
+  - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
 - [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) - ⭐ **92.5k** | 🍴 12.0k | 📅 `2026-01-25`
   - Model Context Protocol Reference Servers
 
-- [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) - ⭐ **92.0k** | 🍴 14.4k | 📅 `2026-07-21`
+- [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) - ⭐ **92.3k** | 🍴 14.5k | 📅 `2026-07-21`
   - OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.
 
 - [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) - ⭐ **91.5k** | 🍴 14.2k | 📅 `2026-07-22`
   - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
-- [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) - ⭐ **88.4k** | 🍴 15.3k | 📅 `2026-07-13`
+- [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) - ⭐ **89.5k** | 🍴 15.5k | 📅 `2026-07-13`
   - The best way to control Claude Code, Codex and more from any computer or phone
 
-- [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) - ⭐ **82.8k** | 🍴 9.8k | 📅 `2026-04-09`
+- [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) - ⭐ **82.9k** | 🍴 9.8k | 📅 `2026-04-09`
   - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
-- [**colbymchenry/codegraph**](https://github.com/colbymchenry/codegraph) - ⭐ **79.5k** | 🍴 5.3k | 📅 `2026-05-20`
+- [**colbymchenry/codegraph**](https://github.com/colbymchenry/codegraph) - ⭐ **79.6k** | 🍴 5.3k | 📅 `2026-05-20`
   - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 
-- [**cline/cline**](https://github.com/cline/cline) - ⭐ **72.0k** | 🍴 8.0k | 📅 `2026-08-31`
+- [**cline/cline**](https://github.com/cline/cline) - ⭐ **72.1k** | 🍴 8.0k | 📅 `2026-08-31`
   - Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
 - [**meta/docusaurus**](https://github.com/meta/docusaurus) - ⭐ **66.8k** | 🍴 10.2k | 📅 `2026-07-26`
   - Easy to maintain open source documentation websites.
 
-- [**upstash/context7**](https://github.com/upstash/context7) - ⭐ **65.8k** | 🍴 3.3k | 📅 `2026-01-17`
+- [**upstash/context7**](https://github.com/upstash/context7) - ⭐ **65.9k** | 🍴 3.3k | 📅 `2026-01-17`
   - Context7 Platform -- Up-to-date docs for AI agents
 
 - [**usememos/memos**](https://github.com/usememos/memos) - ⭐ **64.9k** | 🍴 5.0k | 📅 `2026-01-06`
   - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 
-- [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) - ⭐ **60.3k** | 🍴 4.9k | 📅 `2026-05-02`
+- [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) - ⭐ **60.6k** | 🍴 4.9k | 📅 `2026-05-02`
   - Chrome DevTools for coding agents
 
-- [**KeygraphHQ/shannon**](https://github.com/KeygraphHQ/shannon) - ⭐ **52.6k** | 🍴 6.2k | 📅 `2026-05-16`
+- [**KeygraphHQ/shannon**](https://github.com/KeygraphHQ/shannon) - ⭐ **52.7k** | 🍴 6.2k | 📅 `2026-05-16`
   - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 - [**moeru-ai/airi**](https://github.com/moeru-ai/airi) - ⭐ **52.1k** | 🍴 5.2k | 📅 `2026-04-09`
@@ -726,13 +723,13 @@
 - [**chenglou/pretext**](https://github.com/chenglou/pretext) - ⭐ **51.1k** | 🍴 2.8k | 📅 `2026-03-31`
   - Fast, accurate & comprehensive text measurement & layout
 
-- [**abhigyanpatwari/GitNexus**](https://github.com/abhigyanpatwari/GitNexus) - ⭐ **49.0k** | 🍴 5.5k | 📅 `2026-03-20`
+- [**abhigyanpatwari/GitNexus**](https://github.com/abhigyanpatwari/GitNexus) - ⭐ **49.1k** | 🍴 5.5k | 📅 `2026-03-20`
   - GitNexus: The Zero-Server Code Intelligence Engine
 
-- [**THU-MAIC/OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - ⭐ **45.6k** | 🍴 7.0k | 📅 `2026-08-30`
+- [**THU-MAIC/OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - ⭐ **45.8k** | 🍴 7.0k | 📅 `2026-08-30`
   - Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
 
-- [**JCodesMore/ai-website-cloner-template**](https://github.com/JCodesMore/ai-website-cloner-template) - ⭐ **40.5k** | 🍴 6.0k | 📅 `2026-06-23`
+- [**JCodesMore/ai-website-cloner-template**](https://github.com/JCodesMore/ai-website-cloner-template) - ⭐ **40.6k** | 🍴 6.0k | 📅 `2026-06-23`
   - Clone any website with one command using AI coding agents
 
 - [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) - ⭐ **40.5k** | 🍴 4.7k | 📅 `2026-08-08`
@@ -768,16 +765,16 @@
 - [**simstudioai/sim**](https://github.com/simstudioai/sim) - ⭐ **30.3k** | 🍴 3.9k | 📅 `2026-05-20`
   - Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.
 
-- [**google-labs-code/design.md**](https://github.com/google-labs-code/design.md) - ⭐ **29.4k** | 🍴 2.4k | 📅 `2026-06-25`
+- [**google-labs-code/design.md**](https://github.com/google-labs-code/design.md) - ⭐ **29.5k** | 🍴 2.4k | 📅 `2026-06-25`
   - A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
 
-- [**getpaseo/paseo**](https://github.com/getpaseo/paseo) - ⭐ **27.0k** | 🍴 3.3k | 📅 `2026-08-27`
+- [**getpaseo/paseo**](https://github.com/getpaseo/paseo) - ⭐ **27.1k** | 🍴 3.3k | 📅 `2026-08-27`
   - Orchestrate multiple coding agents from desktop and mobile
 
 - [**mattermost-community/focalboard**](https://github.com/mattermost-community/focalboard) - ⭐ **26.6k** | 🍴 2.6k | 📅 `2026-01-16`
   - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
 
-- [**Redocly/redoc**](https://github.com/Redocly/redoc) - ⭐ **26.0k** | 🍴 2.4k | 📅 `2026-11-08`
+- [**Redocly/redoc**](https://github.com/Redocly/redoc) - ⭐ **26.1k** | 🍴 2.4k | 📅 `2026-11-08`
   - 📘  OpenAPI/Swagger-generated API Reference Documentation
 
 - [**different-ai/openwork**](https://github.com/different-ai/openwork) - ⭐ **24.7k** | 🍴 2.5k | 📅 `2026-01-20`
@@ -789,41 +786,41 @@
 - [**claude-code-best/claude-code**](https://github.com/claude-code-best/claude-code) - ⭐ **23.6k** | 🍴 16.4k | 📅 `2026-04-02`
   - 原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复
 
-- [**winboat-org/winboat**](https://github.com/winboat-org/winboat) - ⭐ **23.5k** | 🍴 773 | 📅 `2026-05-25`
+- [**winboat-org/winboat**](https://github.com/winboat-org/winboat) - ⭐ **23.5k** | 🍴 774 | 📅 `2026-05-25`
   - Run Windows apps on 🐧 Linux with ✨ seamless integration
 
 - [**refactoringhq/tolaria**](https://github.com/refactoringhq/tolaria) - ⭐ **20.7k** | 🍴 1.4k | 📅 `2026-04-24`
   - Desktop app to manage markdown knowledge bases
 
-- [**nexu-io/openmotion**](https://github.com/nexu-io/openmotion) - ⭐ **18.6k** | 🍴 1.8k | 📅 `2026-05-15`
+- [**nexu-io/openmotion**](https://github.com/nexu-io/openmotion) - ⭐ **18.8k** | 🍴 1.9k | 📅 `2026-05-15`
   - The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
 
 - [**vuejs/vitepress**](https://github.com/vuejs/vitepress) - ⭐ **18.5k** | 🍴 2.8k | 📅 `2026-11-13`
   - Vite & Vue powered static site generator.
 
-- [**langchain-ai/openwiki**](https://github.com/langchain-ai/openwiki) - ⭐ **18.2k** | 🍴 1.3k | 📅 `2026-07-06`
+- [**langchain-ai/openwiki**](https://github.com/langchain-ai/openwiki) - ⭐ **18.3k** | 🍴 1.3k | 📅 `2026-07-06`
   - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
 
-- [**Effect-TS/effect**](https://github.com/Effect-TS/effect) - ⭐ **17.8k** | 🍴 967 | 📅 `2026-08-28`
+- [**Effect-TS/effect**](https://github.com/Effect-TS/effect) - ⭐ **17.9k** | 🍴 973 | 📅 `2026-08-28`
   - Build production-ready applications in TypeScript
 
-- [**yc-software/qm**](https://github.com/yc-software/qm) - ⭐ **16.2k** | 🍴 2.0k | 📅 `2026-08-02`
+- [**google-labs-code/stitch-skills**](https://github.com/google-labs-code/stitch-skills) - ⭐ **16.5k** | 🍴 1.9k | 📅 `2026-07-11`
+  - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+
+- [**yc-software/qm**](https://github.com/yc-software/qm) - ⭐ **16.3k** | 🍴 2.0k | 📅 `2026-08-02`
   - Multiplayer agent harness for teams
 
 - [**YishenTu/claudian**](https://github.com/YishenTu/claudian) - ⭐ **16.2k** | 🍴 1.1k | 📅 `2026-04-16`
   - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
 
-- [**google-labs-code/stitch-skills**](https://github.com/google-labs-code/stitch-skills) - ⭐ **16.1k** | 🍴 1.8k | 📅 `2026-07-11`
-  - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-
 - [**miuuyy/codex-chatgpt-web**](https://github.com/miuuyy/codex-chatgpt-web) - ⭐ **16.1k** | 🍴 1.2k | 📅 `2026-09-02`
   - Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.
 
-- [**NanmiCoder/cc-haha**](https://github.com/NanmiCoder/cc-haha) - ⭐ **15.7k** | 🍴 8.6k | 📅 `2026-04-02`
-  - 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.
-
 - [**Stremio/stremio-web**](https://github.com/Stremio/stremio-web) - ⭐ **15.7k** | 🍴 1.9k | 📅 `2026-06-14`
   - Stremio - Freedom to Stream
+
+- [**NanmiCoder/cc-haha**](https://github.com/NanmiCoder/cc-haha) - ⭐ **15.7k** | 🍴 8.6k | 📅 `2026-04-02`
+  - 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.
 
 - [**oblien/openship**](https://github.com/oblien/openship) - ⭐ **15.5k** | 🍴 1.4k | 📅 `2026-07-28`
   - Self-hosted deployment platform
@@ -831,11 +828,11 @@
 - [**emdash-cms/emdash**](https://github.com/emdash-cms/emdash) - ⭐ **14.7k** | 🍴 1.4k | 📅 `2026-04-03`
   - EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress
 
-- [**fathah/hermes-desktop**](https://github.com/fathah/hermes-desktop) - ⭐ **14.7k** | 🍴 1.6k | 📅 `2026-05-11`
-  - Desktop Companion for Hermes Agent
-
 - [**krillinai/OpenCreator**](https://github.com/krillinai/OpenCreator) - ⭐ **14.7k** | 🍴 1.7k | 📅 `2026-08-17`
   - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+
+- [**fathah/hermes-desktop**](https://github.com/fathah/hermes-desktop) - ⭐ **14.7k** | 🍴 1.6k | 📅 `2026-05-11`
+  - Desktop Companion for Hermes Agent
 
 - [**openai/codex-security**](https://github.com/openai/codex-security) - ⭐ **14.6k** | 🍴 1.2k | 📅 `2026-11-13`
   - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
@@ -864,7 +861,7 @@
 - [**mehdihadeli/awesome-software-architecture**](https://github.com/mehdihadeli/awesome-software-architecture) - ⭐ **11.9k** | 🍴 1.1k | 📅 `2025-12-18`
   - 📚 A curated list of awesome articles, videos, and other resources to learn and practice software architecture, patterns, and principles.
 
-- [**ibelick/ui-skills**](https://github.com/ibelick/ui-skills) - ⭐ **11.7k** | 🍴 573 | 📅 `2026-07-16`
+- [**ibelick/ui-skills**](https://github.com/ibelick/ui-skills) - ⭐ **11.7k** | 🍴 574 | 📅 `2026-07-16`
   - Skills for Design Engineers
 
 - [**Narcooo/inkos**](https://github.com/Narcooo/inkos) - ⭐ **11.6k** | 🍴 2.1k | 📅 `2026-08-01`
@@ -879,13 +876,13 @@
 - [**crynta/terax-ai**](https://github.com/crynta/terax-ai) - ⭐ **9.5k** | 🍴 1.1k | 📅 `2026-05-11`
   - Lightweight (7MB) terminal-first AI-native development environment
 
-- [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) - ⭐ **9.0k** | 🍴 788 | 📅 `2026-09-29`
+- [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) - ⭐ **9.0k** | 🍴 790 | 📅 `2026-09-29`
   - Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 
 - [**ever-co/ever-gauzy**](https://github.com/ever-co/ever-gauzy) - ⭐ **8.9k** | 🍴 1.4k | 📅 `2026-10-01`
   - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co
 
-- [**lightningpixel/modly**](https://github.com/lightningpixel/modly) - ⭐ **8.9k** | 🍴 841 | 📅 `2026-08-14`
+- [**lightningpixel/modly**](https://github.com/lightningpixel/modly) - ⭐ **8.9k** | 🍴 846 | 📅 `2026-08-14`
   - Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU
 
 - [**freecodexyz/free-code**](https://github.com/freecodexyz/free-code) - ⭐ **8.8k** | 🍴 2.0k | 📅 `2026-04-02`
@@ -894,12 +891,12 @@
 - [**MoonshotAI/kimi-code**](https://github.com/MoonshotAI/kimi-code) - ⭐ **8.4k** | 🍴 1.4k | 📅 `2026-08-01`
   - Kimi Code CLI  —  The Starting Point for Next-Gen Agents
 
-- [**vudovn/ag-kit**](https://github.com/vudovn/ag-kit) - ⭐ **8.3k** | 🍴 1.5k | 📅 `2026-01-16`
+- [**vudovn/ag-kit**](https://github.com/vudovn/ag-kit) - ⭐ **8.2k** | 🍴 1.5k | 📅 `2026-01-16`
 
-- [**tamaratran/fast-jev-compaction**](https://github.com/tamaratran/fast-jev-compaction) - ⭐ **8.0k** | 🍴 596 | 📅 `2026-09-21`
+- [**tamaratran/fast-jev-compaction**](https://github.com/tamaratran/fast-jev-compaction) - ⭐ **8.0k** | 🍴 595 | 📅 `2026-09-21`
   - Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 
-- [**bashalarmistalt/decimen-optical-transfer**](https://github.com/bashalarmistalt/decimen-optical-transfer) - ⭐ **7.1k** | 🍴 843 | 📅 `2026-08-02`
+- [**bashalarmistalt/decimen-optical-transfer**](https://github.com/bashalarmistalt/decimen-optical-transfer) - ⭐ **7.1k** | 🍴 844 | 📅 `2026-08-02`
 
 - [**synthetic-sciences/openscience**](https://github.com/synthetic-sciences/openscience) - ⭐ **4.5k** | 🍴 559 | 📅 `2026-07-26`
   - The open-source AI workbench for scientific research
@@ -919,7 +916,7 @@
 - [**oboard/claude-code-rev**](https://github.com/oboard/claude-code-rev) - ⭐ **3.3k** | 🍴 3.8k | 📅 `2026-04-02`
   - Runnable ClaudeCode source code
 
-- [**dzhng/jevgrep**](https://github.com/dzhng/jevgrep) - ⭐ **3.3k** | 🍴 251 | 📅 `2026-10-24`
+- [**dzhng/jevgrep**](https://github.com/dzhng/jevgrep) - ⭐ **3.3k** | 🍴 250 | 📅 `2026-10-24`
   - Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.
 
 - [**mitsuhiko/agent-stuff**](https://github.com/mitsuhiko/agent-stuff) - ⭐ **3.2k** | 🍴 236 | 📅 `2026-08-01`
@@ -940,38 +937,35 @@
 - [**tanbiralam/claude-code**](https://github.com/tanbiralam/claude-code) - ⭐ **2.4k** | 🍴 2.8k | 📅 `2026-07-12`
   - Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. All original source code is the property of Anthropic.
 
-- [**web-infra-dev/rspress**](https://github.com/web-infra-dev/rspress) - ⭐ **2.4k** | 🍴 240 | 📅 `2026-07-26`
+- [**web-infra-dev/rspress**](https://github.com/web-infra-dev/rspress) - ⭐ **2.4k** | 🍴 241 | 📅 `2026-07-26`
   - 🦀 A fast Rsbuild-based static site generator.
 
-- [**lessweb/deepcode-cli**](https://github.com/lessweb/deepcode-cli) - ⭐ **2.2k** | 🍴 227 | 📅 `2026-08-01`
-  - Deep Code 是专为 deepseek-v4 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制以及 Agent Skills。
-
-- [**AtomicBot-ai/Atomic-Chat**](https://github.com/AtomicBot-ai/Atomic-Chat) - ⭐ **2.2k** | 🍴 257 | 📅 `2026-04-02`
+- [**AtomicBot-ai/Atomic-Chat**](https://github.com/AtomicBot-ai/Atomic-Chat) - ⭐ **2.2k** | 🍴 261 | 📅 `2026-04-02`
   - Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V
+
+- [**lessweb/deepcode-cli**](https://github.com/lessweb/deepcode-cli) - ⭐ **2.2k** | 🍴 225 | 📅 `2026-08-01`
+  - Deep Code 是专为 deepseek-v4 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制以及 Agent Skills。
 
 - [**vriteio/andesine**](https://github.com/vriteio/andesine) - ⭐ **2.0k** | 🍴 83 | 📅 `2026-07-26`
   - Open-source versatile content workspace
 
-- [**perminder-klair/subwave**](https://github.com/perminder-klair/subwave) - ⭐ **1.7k** | 🍴 152 | 📅 `2026-08-05`
+- [**perminder-klair/subwave**](https://github.com/perminder-klair/subwave) - ⭐ **1.7k** | 🍴 151 | 📅 `2026-08-05`
   - Personal internet radio: Agentic AI DJ
 
 - [**sourcey/sourcey**](https://github.com/sourcey/sourcey) - ⭐ **1.4k** | 🍴 332 | 📅 `2026-07-26`
   - Precision documentation from OpenAPI, MCP, Doxygen, and Markdown guides. Static HTML you own.
 
-- [**duanyytop/agents-radar**](https://github.com/duanyytop/agents-radar) - ⭐ **1.2k** | 🍴 227 | 📅 `2026-11-23`
+- [**duanyytop/agents-radar**](https://github.com/duanyytop/agents-radar) - ⭐ **1.2k** | 🍴 226 | 📅 `2026-11-23`
   - Daily AI ecosystem digest from 10 sources (GitHub, ArXiv, HN, HuggingFace, Product Hunt, Dev.to, Lobste.rs). Bilingual ZH/EN reports via GitHub Actions.
 
 - [**numman-ali/n-skills**](https://github.com/numman-ali/n-skills) - ⭐ **1.1k** | 🍴 108 | 📅 `2026-01-18`
   - Curated plugin marketplace for AI agents - works with Claude Code, Codex, and openskills
 
-- [**zuplo/zudoku**](https://github.com/zuplo/zudoku) - ⭐ **629** | 🍴 98 | 📅 `2026-07-21`
+- [**zuplo/zudoku**](https://github.com/zuplo/zudoku) - ⭐ **629** | 🍴 99 | 📅 `2026-07-21`
   - Framework for building high quality, interactive API documentation.
 
 - [**HoangNguyen0403/agent-skills-standard**](https://github.com/HoangNguyen0403/agent-skills-standard) - ⭐ **597** | 🍴 167 | 📅 `2026-09-02`
   - A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks that help our AI Agent follow best practies on frameworks and programming laguages
-
-- [**Agions/dramaxis**](https://github.com/Agions/dramaxis) - ⭐ **469** | 🍴 108 | 📅 `2026-08-12`
-  - 🎬 Dramaxis (剧枢) — 电影级多智能体影视叙事与智能解说平台 (Tauri 2 + Rust + React 19)。6 大智能体协同导演、5 轨毫秒级对齐时间轴、四道质量闸门硬核质检、本地优先沙箱架构与剪映草稿深度互通。
 
 - [**AprilNEA/claude-code-source**](https://github.com/AprilNEA/claude-code-source) - ⭐ **393** | 🍴 591 | 📅 `2026-08-30`
   - Claude Code source code recovered from source map
@@ -983,7 +977,7 @@
 
 - [**ChrisRoyse/CodeGraph**](https://github.com/ChrisRoyse/CodeGraph) - ⭐ **91** | 🍴 30 | 📅 `2026-04-10`
 
-- [**tranhieutt/for-learn-claude-cli**](https://github.com/tranhieutt/for-learn-claude-cli) - ⭐ **50** | 🍴 169 | 📅 `2026-04-02`
+- [**tranhieutt/for-learn-claude-cli**](https://github.com/tranhieutt/for-learn-claude-cli) - ⭐ **50** | 🍴 168 | 📅 `2026-04-02`
   - About Claude Code Snapshot for Research. All original source code is the property of Anthropic.
 
 - [**profullstack/threatcrush**](https://github.com/profullstack/threatcrush) - ⭐ **27** | 🍴 15 | 📅 `2026-04-10`
@@ -991,49 +985,52 @@
 
 - [**zedofflineGITHUB/KairoCode**](https://github.com/zedofflineGITHUB/KairoCode) - ⭐ **18** | 🍴 5 | 📅 `2026-07-06`
 
-- [**Doko-Demo-Doa/react-native-pdf-editor**](https://github.com/Doko-Demo-Doa/react-native-pdf-editor) - ⭐ **12** | 🍴 2 | 📅 `2026-07-24`
-  - React Native PDF editor, powered by PoDoFo with PadES signing support.
+- [**Doko-Demo-Doa/nitro-pdf-editor**](https://github.com/Doko-Demo-Doa/nitro-pdf-editor) - ⭐ **12** | 🍴 2 | 📅 `2026-07-24`
+  - React Native and NitroUI PDF editor, powered by PoDoFo with PadES signing support.
 
 - [**lidless-labs/wazuh-mcp**](https://github.com/lidless-labs/wazuh-mcp) - ⭐ **9** | 🍴 1 | 📅 `2026-10-08`
   - Your SIEM answers live behind a console you babysit. wazuh-mcp reads Wazuh alerts, agents, and CVEs straight into your AI client. Read-only, nothing leaves the box.
 
 
-### Others `(62)`
+### Others `(63)`
 
-- [**sindresorhus/awesome**](https://github.com/sindresorhus/awesome) - ⭐ **547.0k** | 🍴 38.8k | 📅 `2026-02-11`
+- [**sindresorhus/awesome**](https://github.com/sindresorhus/awesome) - ⭐ **547.6k** | 🍴 38.9k | 📅 `2026-02-11`
   - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
 
-- [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) - ⭐ **238.3k** | 🍴 23.6k | 📅 `2026-04-10`
+- [**multica-ai/andrej-karpathy-skills**](https://github.com/multica-ai/andrej-karpathy-skills) - ⭐ **238.6k** | 🍴 23.7k | 📅 `2026-04-10`
   - A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
 - [**x1xhlol/system-prompts-and-models-of-ai-tools**](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - ⭐ **145.0k** | 🍴 34.6k | 📅 `2026-02-22`
   - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 
-- [**VoltAgent/awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) - ⭐ **132.1k** | 🍴 14.5k | 📅 `2026-04-05`
+- [**VoltAgent/awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) - ⭐ **133.5k** | 🍴 14.7k | 📅 `2026-04-05`
   - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
 - [**Hack-with-Github/Awesome-Hacking**](https://github.com/Hack-with-Github/Awesome-Hacking) - ⭐ **127.3k** | 🍴 11.1k | 📅 `2026-07-10`
   - A collection of various awesome lists for hackers, pentesters and security researchers
 
-- [**punkpeye/awesome-mcp-servers**](https://github.com/punkpeye/awesome-mcp-servers) - ⭐ **98.8k** | 🍴 21.6k | 📅 `2026-05-23`
+- [**punkpeye/awesome-mcp-servers**](https://github.com/punkpeye/awesome-mcp-servers) - ⭐ **98.8k** | 🍴 21.7k | 📅 `2026-05-23`
   - A collection of MCP servers.
 
 - [**Developer-Y/cs-video-courses**](https://github.com/Developer-Y/cs-video-courses) - ⭐ **85.1k** | 🍴 11.7k | 📅 `2026-04-04`
   - List of Computer Science courses with video lectures.
 
-- [**awesomedata/awesome-public-datasets**](https://github.com/awesomedata/awesome-public-datasets) - ⭐ **80.6k** | 🍴 12.0k | 📅 `2026-05-31`
+- [**awesomedata/awesome-public-datasets**](https://github.com/awesomedata/awesome-public-datasets) - ⭐ **80.7k** | 🍴 12.0k | 📅 `2026-05-31`
   - A topic-centric list of HQ open datasets.
 
 - [**fffaraz/awesome-cpp**](https://github.com/fffaraz/awesome-cpp) - ⭐ **74.8k** | 🍴 8.4k | 📅 `2026-02-06`
   - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
 
+- [**NanmiCoder/MediaCrawler**](https://github.com/NanmiCoder/MediaCrawler) - ⭐ **72.2k** | 🍴 13.5k | 📅 `2026-07-18`
+  - 该项目已永久停止维护与代码分发，仓库已归档。This repository has been permanently discontinued and archived.
+
 - [**ngosang/trackerslist**](https://github.com/ngosang/trackerslist) - ⭐ **55.9k** | 🍴 6.6k | 📅 `2026-07-16`
   - Updated list of public BitTorrent trackers
 
-- [**elder-plinius/CL4R1T4S**](https://github.com/elder-plinius/CL4R1T4S) - ⭐ **53.9k** | 🍴 11.2k | 📅 `2026-04-22`
+- [**elder-plinius/CL4R1T4S**](https://github.com/elder-plinius/CL4R1T4S) - ⭐ **54.0k** | 🍴 11.3k | 📅 `2026-04-22`
   - LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐
 
-- [**liquidslr/leetcode-company-wise-problems**](https://github.com/liquidslr/leetcode-company-wise-problems) - ⭐ **36.3k** | 🍴 7.1k | 📅 `2026-03-30`
+- [**liquidslr/leetcode-company-wise-problems**](https://github.com/liquidslr/leetcode-company-wise-problems) - ⭐ **36.4k** | 🍴 7.1k | 📅 `2026-03-30`
   - Lists of company wise questions. Every csv file in the companies directory corresponds to a list of questions on leetcode for a specific company based on the leetcode company tags. Updated as of 20 Oct, 2025
 
 - [**hesamsheikh/awesome-openclaw-usecases**](https://github.com/hesamsheikh/awesome-openclaw-usecases) - ⭐ **31.6k** | 🍴 2.7k | 📅 `2026-04-06`
@@ -1045,7 +1042,7 @@
 - [**phuryn/pm-skills**](https://github.com/phuryn/pm-skills) - ⭐ **28.5k** | 🍴 2.9k | 📅 `2026-06-11`
   - PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
 
-- [**togg53192-cmd/jailbreaks**](https://github.com/togg53192-cmd/jailbreaks) - ⭐ **24.8k** | 🍴 5.4k | 📅 `2026-10-13`
+- [**togg53192-cmd/jailbreaks**](https://github.com/togg53192-cmd/jailbreaks) - ⭐ **25.1k** | 🍴 5.4k | 📅 `2026-10-13`
   - LIST OF ALL MY JAILBREAKS
 
 - [**rshipp/awesome-malware-analysis**](https://github.com/rshipp/awesome-malware-analysis) - ⭐ **14.5k** | 🍴 2.7k | 📅 `2026-02-01`
@@ -1057,13 +1054,13 @@
 - [**revfactory/harness**](https://github.com/revfactory/harness) - ⭐ **9.4k** | 🍴 1.3k | 📅 `2026-09-13`
   - A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.
 
-- [**MoonshotAI/Kimi-K3**](https://github.com/MoonshotAI/Kimi-K3) - ⭐ **9.2k** | 🍴 803 | 📅 `2026-08-08`
+- [**MoonshotAI/Kimi-K3**](https://github.com/MoonshotAI/Kimi-K3) - ⭐ **9.2k** | 🍴 805 | 📅 `2026-08-08`
   - Open Frontier Intelligence
 
 - [**agrinman/tunnelto**](https://github.com/agrinman/tunnelto) - ⭐ **7.1k** | 🍴 562 | 📅 `2026-07-15`
   - Expose your local web server to the internet with a public URL.
 
-- [**open-free-llm-api/awesome-freellm-apis**](https://github.com/open-free-llm-api/awesome-freellm-apis) - ⭐ **6.4k** | 🍴 1.0k | 📅 `2026-08-30`
+- [**open-free-llm-api/awesome-freellm-apis**](https://github.com/open-free-llm-api/awesome-freellm-apis) - ⭐ **6.5k** | 🍴 1.0k | 📅 `2026-08-30`
   - 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.
 
 - [**Hamed233/Cybersecurity-Mastery-Roadmap**](https://github.com/Hamed233/Cybersecurity-Mastery-Roadmap) - ⭐ **4.0k** | 🍴 555 | 📅 `2026-02-12`
@@ -1097,13 +1094,13 @@
 - [**LetsDefend/awesome-soc-analyst**](https://github.com/LetsDefend/awesome-soc-analyst) - ⭐ **1.1k** | 🍴 166 | 📅 `2026-02-01`
   - Useful resources for SOC Analyst and SOC Analyst candidates.
 
-- [**Ditectrev/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers**](https://github.com/Ditectrev/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers) - ⭐ **768** | 🍴 325 | 📅 `2026-06-06`
+- [**Ditectrev/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers**](https://github.com/Ditectrev/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers) - ⭐ **769** | 🍴 325 | 📅 `2026-06-06`
   - ⛳️ PASS: Amazon Web Services Certified (AWS Certified) Solutions Architect Associate (SAA-C03) by learning based on our Questions & Answers (Q&A) Practice Tests Exams.
 
-- [**mitre-attack/attack-stix-data**](https://github.com/mitre-attack/attack-stix-data) - ⭐ **740** | 🍴 153 | 📅 `2026-01-22`
+- [**mitre-attack/attack-stix-data**](https://github.com/mitre-attack/attack-stix-data) - ⭐ **742** | 🍴 153 | 📅 `2026-01-22`
   - STIX data representing MITRE ATT&CK
 
-- [**0x1ceKing/HTB-Certified-Penetration-Testing-Specialist**](https://github.com/0x1ceKing/HTB-Certified-Penetration-Testing-Specialist) - ⭐ **546** | 🍴 108 | 📅 `2026-10-05`
+- [**0x1ceKing/HTB-Certified-Penetration-Testing-Specialist**](https://github.com/0x1ceKing/HTB-Certified-Penetration-Testing-Specialist) - ⭐ **548** | 🍴 108 | 📅 `2026-10-05`
 
 - [**Fr6ey/HackTheBox-All-Cheatsheets**](https://github.com/Fr6ey/HackTheBox-All-Cheatsheets) - ⭐ **511** | 🍴 134 | 📅 `2026-08-18`
   - :)
@@ -1127,7 +1124,7 @@
 - [**kananinirav/aws-certified-ai-practitioner-study-notes**](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) - ⭐ **100** | 🍴 34 | 📅 `2026-05-17`
   - AWS Certified AI Practitioner Exam Study Notes and Practice Test (AIF-C01)
 
-- [**naemazam/cybersecurity-career-roadmap**](https://github.com/naemazam/cybersecurity-career-roadmap) - ⭐ **91** | 🍴 15 | 📅 `2026-02-01`
+- [**naemazam/cybersecurity-career-roadmap**](https://github.com/naemazam/cybersecurity-career-roadmap) - ⭐ **92** | 🍴 15 | 📅 `2026-02-01`
   - Complete career paths for SOC, Pentesting, Blue Team, Red Team & more
 
 - [**tim-barc/ctf_writeups**](https://github.com/tim-barc/ctf_writeups) - ⭐ **67** | 🍴 6 | 📅 `2026-04-20`
@@ -1183,28 +1180,28 @@
 
 ### Jupyter Notebook `(59)`
 
-- [**microsoft/AI-For-Beginners**](https://github.com/microsoft/AI-For-Beginners) - ⭐ **71.5k** | 🍴 14.0k | 📅 `2026-08-01`
+- [**microsoft/AI-For-Beginners**](https://github.com/microsoft/AI-For-Beginners) - ⭐ **71.6k** | 🍴 14.0k | 📅 `2026-08-01`
   - 12 Weeks, 24 Lessons, AI for All!
 
 - [**Lordog/dive-into-llms**](https://github.com/Lordog/dive-into-llms) - ⭐ **61.9k** | 🍴 7.5k | 📅 `2026-04-16`
   - 《动手学大模型Dive into LLMs》系列编程实践教程
 
-- [**anthropics/claude-cookbooks**](https://github.com/anthropics/claude-cookbooks) - ⭐ **55.6k** | 🍴 6.8k | 📅 `2026-06-17`
+- [**anthropics/claude-cookbooks**](https://github.com/anthropics/claude-cookbooks) - ⭐ **55.7k** | 🍴 6.8k | 📅 `2026-06-17`
   - A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 
-- [**patchy631/ai-engineering-hub**](https://github.com/patchy631/ai-engineering-hub) - ⭐ **42.2k** | 🍴 6.7k | 📅 `2026-01-06`
+- [**patchy631/ai-engineering-hub**](https://github.com/patchy631/ai-engineering-hub) - ⭐ **42.3k** | 🍴 6.8k | 📅 `2026-01-06`
   - In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 - [**The-Art-of-Hacking/h4cker**](https://github.com/The-Art-of-Hacking/h4cker) - ⭐ **30.5k** | 🍴 5.5k | 📅 `2026-03-06`
   - This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org
 
-- [**unslothai/notebooks**](https://github.com/unslothai/notebooks) - ⭐ **5.9k** | 🍴 987 | 📅 `2026-04-04`
+- [**unslothai/notebooks**](https://github.com/unslothai/notebooks) - ⭐ **5.9k** | 🍴 992 | 📅 `2026-04-04`
   - 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.
 
 - [**rolling-panda-san/notebooks**](https://github.com/rolling-panda-san/notebooks) - ⭐ **788** | 🍴 121 | 📅 `2026-06-17`
   - Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.
 
-- [**anujvyas/Machine-Learning-Projects**](https://github.com/anujvyas/Machine-Learning-Projects) - ⭐ **771** | 🍴 140 | 📅 `2026-04-23`
+- [**anujvyas/Machine-Learning-Projects**](https://github.com/anujvyas/Machine-Learning-Projects) - ⭐ **772** | 🍴 140 | 📅 `2026-04-23`
   - This repository consists of all my Machine Learning Projects.
 
 - [**Fraud-Detection-Handbook/fraud-detection-handbook**](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook) - ⭐ **761** | 🍴 228 | 📅 `2026-07-02`
@@ -1224,7 +1221,7 @@
 - [**georgymh/ml-fraud-detection**](https://github.com/georgymh/ml-fraud-detection) - ⭐ **293** | 🍴 120 | 📅 `2026-05-12`
   - Credit card fraud detection through logistic regression, k-means, and deep learning.
 
-- [**krishnaik06/Car-Price-Prediction**](https://github.com/krishnaik06/Car-Price-Prediction) - ⭐ **293** | 🍴 524 | 📅 `2026-05-11`
+- [**krishnaik06/Car-Price-Prediction**](https://github.com/krishnaik06/Car-Price-Prediction) - ⭐ **293** | 🍴 523 | 📅 `2026-05-11`
 
 - [**kb22/Heart-Disease-Prediction**](https://github.com/kb22/Heart-Disease-Prediction) - ⭐ **274** | 🍴 221 | 📅 `2026-05-12`
   - The project involves training a machine learning model (K Neighbors Classifier) to predict whether someone is suffering from a heart disease with 87% accuracy.
@@ -1351,36 +1348,36 @@
   - Fraud transaction detection model using machine learning techniques, trained on an imbalanced dataset.
 
 
-### Rust `(44)`
+### Rust `(45)`
 
-- [**ultraworkers/claw-code**](https://github.com/ultraworkers/claw-code) - ⭐ **194.7k** | 🍴 106.9k | 📅 `2026-04-01`
+- [**ultraworkers/claw-code**](https://github.com/ultraworkers/claw-code) - ⭐ **194.6k** | 🍴 106.9k | 📅 `2026-04-01`
   - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 
-- [**openai/codex**](https://github.com/openai/codex) - ⭐ **137.2k** | 🍴 21.7k | 📅 `2026-01-15`
+- [**openai/codex**](https://github.com/openai/codex) - ⭐ **137.3k** | 🍴 21.8k | 📅 `2026-01-15`
   - Lightweight coding agent that runs in your terminal
 
-- [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) - ⭐ **121.5k** | 🍴 7.3k | 📅 `2026-07-24`
+- [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) - ⭐ **122.1k** | 🍴 7.4k | 📅 `2026-07-24`
   - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
-- [**ruvnet/RuView**](https://github.com/ruvnet/RuView) - ⭐ **106.0k** | 🍴 13.9k | 📅 `2026-05-25`
+- [**ruvnet/RuView**](https://github.com/ruvnet/RuView) - ⭐ **106.1k** | 🍴 13.9k | 📅 `2026-05-25`
   - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 - [**oven-sh/bun**](https://github.com/oven-sh/bun) - ⭐ **97.2k** | 🍴 5.2k | 📅 `2026-05-17`
   - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
-- [**zed-industries/zed**](https://github.com/zed-industries/zed) - ⭐ **96.3k** | 🍴 12.0k | 📅 `2026-06-18`
+- [**zed-industries/zed**](https://github.com/zed-industries/zed) - ⭐ **96.4k** | 🍴 12.0k | 📅 `2026-06-18`
   - Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 
-- [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk) - ⭐ **88.7k** | 🍴 5.7k | 📅 `2026-07-18`
+- [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk) - ⭐ **88.8k** | 🍴 5.7k | 📅 `2026-07-18`
   - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 
 - [**warpdotdev/warp**](https://github.com/warpdotdev/warp) - ⭐ **66.2k** | 🍴 5.8k | 📅 `2026-04-29`
   - Warp is an agentic development environment, born out of the terminal.
 
-- [**vercel-labs/agent-browser**](https://github.com/vercel-labs/agent-browser) - ⭐ **55.3k** | 🍴 3.9k | 📅 `2026-06-26`
+- [**vercel-labs/agent-browser**](https://github.com/vercel-labs/agent-browser) - ⭐ **55.5k** | 🍴 3.9k | 📅 `2026-06-26`
   - Browser automation CLI for AI agents
 
-- [**herdrdev/herdr**](https://github.com/herdrdev/herdr) - ⭐ **54.1k** | 🍴 4.4k | 📅 `2026-09-26`
+- [**herdrdev/herdr**](https://github.com/herdrdev/herdr) - ⭐ **54.2k** | 🍴 4.4k | 📅 `2026-09-26`
   - the runtime your coding agents live on
 
 - [**bevyengine/bevy**](https://github.com/bevyengine/bevy) - ⭐ **50.2k** | 🍴 5.1k | 📅 `2026-01-28`
@@ -1392,19 +1389,19 @@
 - [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) - ⭐ **41.2k** | 🍴 3.6k | 📅 `2026-05-06`
   - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
 
-- [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) - ⭐ **38.8k** | 🍴 3.1k | 📅 `2026-08-17`
+- [**h4ckf0r0day/obscura**](https://github.com/h4ckf0r0day/obscura) - ⭐ **38.9k** | 🍴 3.1k | 📅 `2026-08-17`
   - The headless browser for AI agents and web scraping
 
 - [**block/buzz**](https://github.com/block/buzz) - ⭐ **37.9k** | 🍴 5.0k | 📅 `2026-07-24`
   - A hive mind communication platform
 
-- [**xai-org/x-algorithm**](https://github.com/xai-org/x-algorithm) - ⭐ **34.5k** | 🍴 5.6k | 📅 `2026-05-18`
+- [**xai-org/x-algorithm**](https://github.com/xai-org/x-algorithm) - ⭐ **34.6k** | 🍴 5.6k | 📅 `2026-05-18`
   - Algorithm powering the For You feed on X
 
 - [**Zackriya-Solutions/meetily**](https://github.com/Zackriya-Solutions/meetily) - ⭐ **33.3k** | 🍴 3.7k | 📅 `2026-07-06`
   - Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai
 
-- [**ankitects/anki**](https://github.com/ankitects/anki) - ⭐ **33.2k** | 🍴 3.5k | 📅 `2026-08-01`
+- [**ankitects/anki**](https://github.com/ankitects/anki) - ⭐ **33.3k** | 🍴 3.5k | 📅 `2026-08-01`
   - Anki is a smart spaced repetition flashcard program
 
 - [**BloopAI/vibe-kanban**](https://github.com/BloopAI/vibe-kanban) - ⭐ **28.9k** | 🍴 3.1k | 📅 `2026-05-31`
@@ -1416,7 +1413,7 @@
 - [**ai-openshell/openshell**](https://github.com/ai-openshell/openshell) - ⭐ **22.2k** | 🍴 2.2k | 📅 `2026-10-01`
   - OpenShell is the safe, private runtime for autonomous AI agents.
 
-- [**jlcodes99/cockpit-tools**](https://github.com/jlcodes99/cockpit-tools) - ⭐ **20.9k** | 🍴 1.9k | 📅 `2026-08-13`
+- [**jlcodes99/cockpit-tools**](https://github.com/jlcodes99/cockpit-tools) - ⭐ **21.0k** | 🍴 1.9k | 📅 `2026-08-13`
   - 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta
 
 - [**firecrawl/pdf-inspector**](https://github.com/firecrawl/pdf-inspector) - ⭐ **20.2k** | 🍴 1.4k | 📅 `2026-09-02`
@@ -1431,31 +1428,31 @@
 - [**pollen-robotics/microduck**](https://github.com/pollen-robotics/microduck) - ⭐ **14.3k** | 🍴 1.8k | 📅 `2026-09-01`
   - A Tiny biped duck robot 🦆
 
-- [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) - ⭐ **13.4k** | 🍴 1.1k | 📅 `2026-11-18`
+- [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) - ⭐ **14.0k** | 🍴 1.2k | 📅 `2026-11-18`
   - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
 - [**Kuberwastaken/claurst**](https://github.com/Kuberwastaken/claurst) - ⭐ **10.4k** | 🍴 7.6k | 📅 `2026-04-02`
   - Agentic Coding for Builders who Ship
 
-- [**xberg-io/xberg**](https://github.com/xberg-io/xberg) - ⭐ **9.7k** | 🍴 626 | 📅 `2026-01-12`
+- [**xberg-io/xberg**](https://github.com/xberg-io/xberg) - ⭐ **9.7k** | 🍴 629 | 📅 `2026-01-12`
   - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 
 - [**ultraworkers/claw-code-parity**](https://github.com/ultraworkers/claw-code-parity) - ⭐ **6.6k** | 🍴 5.1k | 📅 `2026-04-02`
   - Join Discord: https://discord.gg/5TUQKqFWd /  claw-code Rust port parity work - it is temporary work while claw-code repo is doing migration
 
-- [**malisper/pgrust**](https://github.com/malisper/pgrust) - ⭐ **6.4k** | 🍴 263 | 📅 `2026-07-13`
+- [**malisper/pgrust**](https://github.com/malisper/pgrust) - ⭐ **6.4k** | 🍴 262 | 📅 `2026-07-13`
   - Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 
-- [**zensical/zensical**](https://github.com/zensical/zensical) - ⭐ **6.3k** | 🍴 150 | 📅 `2026-07-26`
+- [**zensical/zensical**](https://github.com/zensical/zensical) - ⭐ **6.3k** | 🍴 151 | 📅 `2026-07-26`
   - A modern static site generator by the Material for MkDocs team
 
-- [**signalapp/libsignal**](https://github.com/signalapp/libsignal) - ⭐ **6.2k** | 🍴 828 | 📅 `2026-01-22`
+- [**signalapp/libsignal**](https://github.com/signalapp/libsignal) - ⭐ **6.2k** | 🍴 829 | 📅 `2026-01-22`
   - Home to the Signal Protocol as well as other cryptographic primitives which make Signal possible.
 
-- [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) - ⭐ **4.7k** | 🍴 127 | 📅 `2026-10-01`
+- [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) - ⭐ **5.2k** | 🍴 154 | 📅 `2026-10-01`
   - programmatic video rendering framework that is actually fast
 
-- [**marcelroed/gigatoken**](https://github.com/marcelroed/gigatoken) - ⭐ **4.2k** | 🍴 228 | 📅 `2026-07-24`
+- [**marcelroed/gigatoken**](https://github.com/marcelroed/gigatoken) - ⭐ **4.2k** | 🍴 229 | 📅 `2026-07-24`
   - Language model tokenization at GB/s
 
 - [**soongenwong/claudecode**](https://github.com/soongenwong/claudecode) - ⭐ **1.2k** | 🍴 419 | 📅 `2026-07-12`
@@ -1467,15 +1464,18 @@
 - [**milos-agathon/forge3d**](https://github.com/milos-agathon/forge3d) - ⭐ **886** | 🍴 87 | 📅 `2026-09-04`
   - Rust‑first, cross‑platform wgpu/WebGPU renderer exposed to Python for fast, headless 3D rendering. Built in Rust, shipped as Python wheels.
 
-- [**RustCrypto/signatures**](https://github.com/RustCrypto/signatures) - ⭐ **678** | 🍴 217 | 📅 `2026-05-04`
+- [**RustCrypto/signatures**](https://github.com/RustCrypto/signatures) - ⭐ **680** | 🍴 220 | 📅 `2026-05-04`
   - Cryptographic signature algorithms: DSA, ECDSA, Ed25519
+
+- [**Agions/dramaxis**](https://github.com/Agions/dramaxis) - ⭐ **470** | 🍴 108 | 📅 `2026-08-12`
+  - 🎬 Dramaxis (剧枢) — 电影级多智能体影视叙事与智能解说平台 (Tauri 2 + Rust + React 19)。6 大智能体协同导演、5 轨毫秒级对齐时间轴、四道质量闸门硬核质检、本地优先沙箱架构与剪映草稿深度互通。
 
 - [**srothgan/claude-code-rust**](https://github.com/srothgan/claude-code-rust) - ⭐ **286** | 🍴 63 | 📅 `2026-10-23`
   - A native Rust terminal frontend for Claude Code 🦀
 
-- [**SceneWorks/SceneWorks**](https://github.com/SceneWorks/SceneWorks) - ⭐ **259** | 🍴 61 | 📅 `2026-07-13`
+- [**SceneWorks/SceneWorks**](https://github.com/SceneWorks/SceneWorks) - ⭐ **258** | 🍴 61 | 📅 `2026-07-13`
 
-- [**talmetis-labs/aizen**](https://github.com/talmetis-labs/aizen) - ⭐ **129** | 🍴 21 | 📅 `2026-08-13`
+- [**talmetis-labs/aizen**](https://github.com/talmetis-labs/aizen) - ⭐ **129** | 🍴 20 | 📅 `2026-08-13`
   - Aizen is an AI coding agent that lives on your PC or VPS. Control it from your phone while it autonomously fixes code, runs tests, and reports the results back to you.
 
 - [**nghyane/hands**](https://github.com/nghyane/hands) - ⭐ **46** | 🍴 14 | 📅 `2026-08-27`
@@ -1487,32 +1487,32 @@
 
 ### JavaScript `(35)`
 
-- [**affaan-m/ECC**](https://github.com/affaan-m/ECC) - ⭐ **315.8k** | 🍴 46.3k | 📅 `2026-01-20`
+- [**affaan-m/ECC**](https://github.com/affaan-m/ECC) - ⭐ **316.6k** | 🍴 46.4k | 📅 `2026-01-20`
   - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-- [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) - ⭐ **204.2k** | 🍴 11.7k | 📅 `2026-06-17`
+- [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) - ⭐ **204.9k** | 🍴 11.8k | 📅 `2026-06-17`
   - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-- [**vercel/next.js**](https://github.com/vercel/next.js) - ⭐ **143.9k** | 🍴 32.7k | 📅 `2026-07-11`
+- [**vercel/next.js**](https://github.com/vercel/next.js) - ⭐ **144.0k** | 🍴 32.7k | 📅 `2026-07-11`
   - The React Framework
 
-- [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) - ⭐ **125.1k** | 🍴 8.5k | 📅 `2026-07-14`
+- [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) - ⭐ **125.6k** | 🍴 8.5k | 📅 `2026-07-14`
   - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-- [**nodejs/node**](https://github.com/nodejs/node) - ⭐ **123.8k** | 🍴 37.9k | 📅 `2026-05-22`
+- [**nodejs/node**](https://github.com/nodejs/node) - ⭐ **123.6k** | 🍴 37.9k | 📅 `2026-05-22`
   - Node.js JavaScript runtime ✨🐢🚀✨
 
-- [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) - ⭐ **122.4k** | 🍴 12.7k | 📅 `2026-04-07`
+- [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) - ⭐ **122.7k** | 🍴 12.8k | 📅 `2026-04-07`
   - Production-grade engineering skills for AI coding agents.
 
-- [**tt-a1i/archify**](https://github.com/tt-a1i/archify) - ⭐ **102.9k** | 🍴 7.0k | 📅 `2026-08-30`
+- [**tt-a1i/archify**](https://github.com/tt-a1i/archify) - ⭐ **103.4k** | 🍴 7.1k | 📅 `2026-08-30`
   - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+
+- [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) - ⭐ **64.4k** | 🍴 9.5k | 📅 `2026-01-22`
+  - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 - [**jgraph/drawio-desktop**](https://github.com/jgraph/drawio-desktop) - ⭐ **64.3k** | 🍴 5.8k | 📅 `2026-07-17`
   - Official electron build of draw.io
-
-- [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) - ⭐ **64.2k** | 🍴 9.5k | 📅 `2026-01-22`
-  - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 - [**usebruno/bruno**](https://github.com/usebruno/bruno) - ⭐ **48.7k** | 🍴 3.2k | 📅 `2026-05-17`
   - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
@@ -1523,7 +1523,7 @@
 - [**saadeghi/daisyui**](https://github.com/saadeghi/daisyui) - ⭐ **43.1k** | 🍴 1.7k | 📅 `2026-07-06`
   - 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library
 
-- [**vercel-labs/agent-skills**](https://github.com/vercel-labs/agent-skills) - ⭐ **35.4k** | 🍴 3.1k | 📅 `2026-01-19`
+- [**vercel-labs/agent-skills**](https://github.com/vercel-labs/agent-skills) - ⭐ **35.5k** | 🍴 3.1k | 📅 `2026-01-19`
   - Vercel's official collection of agent skills
 
 - [**decolua/9router**](https://github.com/decolua/9router) - ⭐ **33.1k** | 🍴 6.5k | 📅 `2026-03-31`
@@ -1544,31 +1544,31 @@
 - [**jgraph/drawio**](https://github.com/jgraph/drawio) - ⭐ **9.7k** | 🍴 1.4k | 📅 `2026-07-21`
   - draw.io is a JavaScript, client-side editor for general diagramming.
 
-- [**JannisX11/blockbench**](https://github.com/JannisX11/blockbench) - ⭐ **6.3k** | 🍴 558 | 📅 `2026-06-11`
+- [**JannisX11/blockbench**](https://github.com/JannisX11/blockbench) - ⭐ **6.3k** | 🍴 560 | 📅 `2026-06-11`
   - Blockbench - A low poly 3D model editor
 
 - [**darkzOGx/youtube-automation-agent**](https://github.com/darkzOGx/youtube-automation-agent) - ⭐ **5.5k** | 🍴 1.7k | 📅 `2026-08-18`
   - 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.
 
-- [**QwenAudio/qwen-audio-agent**](https://github.com/QwenAudio/qwen-audio-agent) - ⭐ **3.3k** | 🍴 362 | 📅 `2026-08-01`
+- [**QwenAudio/qwen-audio-agent**](https://github.com/QwenAudio/qwen-audio-agent) - ⭐ **3.3k** | 🍴 364 | 📅 `2026-08-01`
   - A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents
 
 - [**kimchi-project/kimchi**](https://github.com/kimchi-project/kimchi) - ⭐ **3.2k** | 🍴 361 | 📅 `2026-08-11`
   - An HTML5 management interface for KVM guests
 
-- [**LeoYeAI/talewell**](https://github.com/LeoYeAI/talewell) - ⭐ **548** | 🍴 28 | 📅 `2026-03-30`
+- [**LeoYeAI/talewell**](https://github.com/LeoYeAI/talewell) - ⭐ **547** | 🍴 28 | 📅 `2026-03-30`
   - Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).
 
-- [**ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03**](https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03) - ⭐ **465** | 🍴 182 | 📅 `2026-06-06`
+- [**ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03**](https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03) - ⭐ **466** | 🍴 184 | 📅 `2026-06-06`
   - Study notes, architecture diagrams, hands-on labs, and exam-focused summaries for the AWS Certified Solutions Architect – Associate (SAA-C03) certification.
 
-- [**wazuh/wazuh-documentation**](https://github.com/wazuh/wazuh-documentation) - ⭐ **282** | 🍴 401 | 📅 `2026-09-24`
+- [**wazuh/wazuh-documentation**](https://github.com/wazuh/wazuh-documentation) - ⭐ **283** | 🍴 401 | 📅 `2026-09-24`
   - Wazuh - Project documentation
 
-- [**bestagentkits/motion-video-skill**](https://github.com/bestagentkits/motion-video-skill) - ⭐ **161** | 🍴 42 | 📅 `2026-11-14`
+- [**bestagentkits/motion-video-skill**](https://github.com/bestagentkits/motion-video-skill) - ⭐ **162** | 🍴 42 | 📅 `2026-11-14`
   - Agent skill that produces beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with an AI voice-over, karaoke captions, SFX and generated music. MIT.
 
-- [**fdhhhdjd/Class_RabbitMQ**](https://github.com/fdhhhdjd/Class_RabbitMQ) - ⭐ **161** | 🍴 53 | 📅 `2026-05-19`
+- [**fdhhhdjd/Class_RabbitMQ**](https://github.com/fdhhhdjd/Class_RabbitMQ) - ⭐ **160** | 🍴 53 | 📅 `2026-05-19`
   - 🐰 A practical RabbitMQ learning project demonstrating message queues, producers, consumers, and asynchronous communication using real-world examples. Designed to help developers understand how message brokers improve scalability, reliability, and decoupled system architecture.
 
 - [**lacvietanh/aki-mcp-sv**](https://github.com/lacvietanh/aki-mcp-sv) - ⭐ **156** | 🍴 46 | 📅 `2026-08-09`
@@ -1580,7 +1580,7 @@
 - [**hieuphung97/dely**](https://github.com/hieuphung97/dely) - ⭐ **103** | 🍴 27 | 📅 `2026-08-30`
   - Multi-harness control protocol that turns requests into approved design contracts, orchestrating isolated worker sessions for sequential implementation and independent code reviews under Orca supervision for Claude Code, Codex, Cursor, Antigravity, and other AI coding agents.
 
-- [**splunk/splunk-agent-skills**](https://github.com/splunk/splunk-agent-skills) - ⭐ **72** | 🍴 11 | 📅 `2026-10-03`
+- [**splunk/splunk-agent-skills**](https://github.com/splunk/splunk-agent-skills) - ⭐ **74** | 🍴 11 | 📅 `2026-10-03`
   - Open source, enterprise-ready AI skills for Splunk use cases, built for secure discovery, consistent execution, and production-grade customer workflows.
 
 - [**fdhhhdjd/class-prometheus-grafana-telegram-alerts**](https://github.com/fdhhhdjd/class-prometheus-grafana-telegram-alerts) - ⭐ **60** | 🍴 34 | 📅 `2026-04-12`
@@ -1594,58 +1594,58 @@
 
 ### Go `(30)`
 
-- [**golang/go**](https://github.com/golang/go) - ⭐ **139.7k** | 🍴 20.1k | 📅 `2026-09-26`
+- [**golang/go**](https://github.com/golang/go) - ⭐ **139.5k** | 🍴 20.1k | 📅 `2026-09-26`
   - The Go programming language
 
-- [**JuliusBrussee/caveman**](https://github.com/JuliusBrussee/caveman) - ⭐ **124.7k** | 🍴 7.3k | 📅 `2026-05-08`
+- [**JuliusBrussee/caveman**](https://github.com/JuliusBrussee/caveman) - ⭐ **124.9k** | 🍴 7.3k | 📅 `2026-05-08`
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 - [**microsoft/TypeScript**](https://github.com/microsoft/TypeScript) - ⭐ **112.0k** | 🍴 14.5k | 📅 `2026-07-11`
   - TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 
-- [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) - ⭐ **95.1k** | 🍴 11.5k | 📅 `2026-08-14`
+- [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) - ⭐ **95.2k** | 🍴 11.5k | 📅 `2026-08-14`
   - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 - [**router-for-me/CLIProxyAPI**](https://github.com/router-for-me/CLIProxyAPI) - ⭐ **60.0k** | 🍴 9.2k | 📅 `2026-08-10`
   - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
 
-- [**multica-ai/multica**](https://github.com/multica-ai/multica) - ⭐ **59.0k** | 🍴 7.8k | 📅 `2026-04-11`
+- [**multica-ai/multica**](https://github.com/multica-ai/multica) - ⭐ **59.2k** | 🍴 7.8k | 📅 `2026-04-11`
   - Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
 
-- [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) - ⭐ **58.0k** | 🍴 4.6k | 📅 `2026-06-06`
+- [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) - ⭐ **58.3k** | 🍴 4.6k | 📅 `2026-06-06`
   - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 - [**hashicorp/terraform**](https://github.com/hashicorp/terraform) - ⭐ **50.5k** | 🍴 10.6k | 📅 `2026-07-11`
   - Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
 
-- [**gofiber/fiber**](https://github.com/gofiber/fiber) - ⭐ **40.4k** | 🍴 2.2k | 📅 `2026-08-05`
+- [**gofiber/fiber**](https://github.com/gofiber/fiber) - ⭐ **40.4k** | 🍴 2.3k | 📅 `2026-08-05`
   - ⚡️ Express inspired web framework written in Go
 
-- [**tailscale/tailscale**](https://github.com/tailscale/tailscale) - ⭐ **40.2k** | 🍴 3.6k | 📅 `2026-07-11`
+- [**tailscale/tailscale**](https://github.com/tailscale/tailscale) - ⭐ **40.3k** | 🍴 3.6k | 📅 `2026-07-11`
   - The easiest, most secure way to use WireGuard and 2FA.
 
-- [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) - ⭐ **40.0k** | 🍴 989 | 📅 `2026-04-22`
+- [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) - ⭐ **40.0k** | 🍴 997 | 📅 `2026-04-22`
   - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 - [**esengine/DeepSeek-Reasonix**](https://github.com/esengine/DeepSeek-Reasonix) - ⭐ **36.0k** | 🍴 2.6k | 📅 `2026-08-01`
   - A reliable coding agent for complex software engineering tasks.
 
-- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) - ⭐ **35.6k** | 🍴 5.8k | 📅 `2026-10-12`
+- [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) - ⭐ **35.7k** | 🍴 5.8k | 📅 `2026-10-12`
   - Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 
-- [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) - ⭐ **31.0k** | 🍴 11.1k | 📅 `2026-11-15`
+- [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) - ⭐ **32.3k** | 🍴 11.5k | 📅 `2026-11-15`
   - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 - [**goharbor/harbor**](https://github.com/goharbor/harbor) - ⭐ **29.9k** | 🍴 5.5k | 📅 `2026-09-17`
   - Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
 
-- [**dolthub/dolt**](https://github.com/dolthub/dolt) - ⭐ **25.0k** | 🍴 931 | 📅 `2026-05-04`
+- [**dolthub/dolt**](https://github.com/dolthub/dolt) - ⭐ **25.1k** | 🍴 933 | 📅 `2026-05-04`
   - Dolt – Git for Data
 
-- [**TencentCloud/CubeSandbox**](https://github.com/TencentCloud/CubeSandbox) - ⭐ **13.5k** | 🍴 1.3k | 📅 `2026-04-23`
+- [**TencentCloud/CubeSandbox**](https://github.com/TencentCloud/CubeSandbox) - ⭐ **13.6k** | 🍴 1.3k | 📅 `2026-04-23`
   - Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
-- [**anchore/grype**](https://github.com/anchore/grype) - ⭐ **13.4k** | 🍴 976 | 📅 `2026-07-22`
+- [**anchore/grype**](https://github.com/anchore/grype) - ⭐ **13.4k** | 🍴 979 | 📅 `2026-07-22`
   - A vulnerability scanner for container images and filesystems
 
 - [**gcla/termshark**](https://github.com/gcla/termshark) - ⭐ **10.1k** | 🍴 446 | 📅 `2026-07-16`
@@ -1657,28 +1657,28 @@
 - [**btcsuite/btcd**](https://github.com/btcsuite/btcd) - ⭐ **6.7k** | 🍴 2.5k | 📅 `2026-04-02`
   - An alternative full node bitcoin implementation written in Go (golang)
 
-- [**cpamp-hq/cpamp**](https://github.com/cpamp-hq/cpamp) - ⭐ **4.1k** | 🍴 469 | 📅 `2026-09-16`
+- [**cpamp-hq/cpamp**](https://github.com/cpamp-hq/cpamp) - ⭐ **4.1k** | 🍴 470 | 📅 `2026-09-16`
   - A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
 
-- [**Asymptote-Labs/agent-beacon**](https://github.com/Asymptote-Labs/agent-beacon) - ⭐ **3.9k** | 🍴 347 | 📅 `2026-10-24`
+- [**Asymptote-Labs/agent-beacon**](https://github.com/Asymptote-Labs/agent-beacon) - ⭐ **4.0k** | 🍴 350 | 📅 `2026-10-24`
   - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
 
-- [**strelov1/freehire**](https://github.com/strelov1/freehire) - ⭐ **3.9k** | 🍴 412 | 📅 `2026-11-16`
+- [**strelov1/freehire**](https://github.com/strelov1/freehire) - ⭐ **3.9k** | 🍴 414 | 📅 `2026-11-16`
   - freehire — the open-source search engine for job seekers
 
 - [**nextlevelbuilder/goclaw**](https://github.com/nextlevelbuilder/goclaw) - ⭐ **3.7k** | 🍴 1.1k | 📅 `2026-04-08`
   - GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at scale without compromising on safety.
 
-- [**Armur-Ai/Pentest-Swarm-AI**](https://github.com/Armur-Ai/Pentest-Swarm-AI) - ⭐ **3.4k** | 🍴 631 | 📅 `2026-06-17`
+- [**Armur-Ai/Pentest-Swarm-AI**](https://github.com/Armur-Ai/Pentest-Swarm-AI) - ⭐ **3.4k** | 🍴 634 | 📅 `2026-06-17`
   - Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
 
-- [**voocel/ainovel-cli**](https://github.com/voocel/ainovel-cli) - ⭐ **2.4k** | 🍴 490 | 📅 `2026-08-28`
+- [**voocel/ainovel-cli**](https://github.com/voocel/ainovel-cli) - ⭐ **2.4k** | 🍴 489 | 📅 `2026-08-28`
   - ✨多agent实现全自动AI小说生成
 
-- [**versenilvis/IRIS**](https://github.com/versenilvis/IRIS) - ⭐ **1.3k** | 🍴 55 | 📅 `2026-08-02`
+- [**versenilvis/IRIS**](https://github.com/versenilvis/IRIS) - ⭐ **1.3k** | 🍴 56 | 📅 `2026-08-02`
   - A shell auto-completion tool for your terminal
 
-- [**kentjuno/ainovel-cli**](https://github.com/kentjuno/ainovel-cli) - ⭐ **542** | 🍴 267 | 📅 `2026-08-27`
+- [**kentjuno/ainovel-cli**](https://github.com/kentjuno/ainovel-cli) - ⭐ **542** | 🍴 266 | 📅 `2026-08-27`
   - CLI sáng tác tiểu thuyết AI đa agent — Bản tiếng Việt của voocel/ainovel-cli
 
 - [**splunk/splunkctl**](https://github.com/splunk/splunkctl) - ⭐ **14** | 🍴 1 | 📅 `2026-10-10`
@@ -1687,13 +1687,13 @@
 
 ### HTML `(27)`
 
-- [**ripienaar/free-for-dev**](https://github.com/ripienaar/free-for-dev) - ⭐ **144.7k** | 🍴 15.7k | 📅 `2026-06-28`
+- [**ripienaar/free-for-dev**](https://github.com/ripienaar/free-for-dev) - ⭐ **144.8k** | 🍴 15.7k | 📅 `2026-06-28`
   - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
-- [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) - ⭐ **78.5k** | 🍴 5.5k | 📅 `2026-08-12`
+- [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) - ⭐ **79.2k** | 🍴 5.5k | 📅 `2026-08-12`
   - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-- [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) - ⭐ **69.6k** | 🍴 6.9k | 📅 `2026-04-10`
+- [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) - ⭐ **69.7k** | 🍴 6.9k | 📅 `2026-04-10`
   - from vibe coding to agentic engineering - practice makes claude perfect
 
 - [**hasaneyldrm/exercises-dataset**](https://github.com/hasaneyldrm/exercises-dataset) - ⭐ **24.3k** | 🍴 3.1k | 📅 `2026-06-30`
@@ -1702,10 +1702,10 @@
 - [**xbtlin/ai-berkshire**](https://github.com/xbtlin/ai-berkshire) - ⭐ **17.3k** | 🍴 2.6k | 📅 `2026-06-27`
   - AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.
 
-- [**AhmadHassan-BTed/Turnitout-Humanizer**](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) - ⭐ **12.9k** | 🍴 358 | 📅 `2026-11-07`
+- [**AhmadHassan-BTed/Turnitout-Humanizer**](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) - ⭐ **12.9k** | 🍴 361 | 📅 `2026-11-07`
   - FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similarity Evader. Bypass Turnitin, iThenticate, GPTZero, CopyLeaks, Quillbot & ZeroGPT for LaTeX, DOCX, & Multi-Language Source Code.
 
-- [**cotes2020/jekyll-theme-chirpy**](https://github.com/cotes2020/jekyll-theme-chirpy) - ⭐ **10.4k** | 🍴 7.1k | 📅 `2026-02-07`
+- [**cotes2020/jekyll-theme-chirpy**](https://github.com/cotes2020/jekyll-theme-chirpy) - ⭐ **10.3k** | 🍴 7.1k | 📅 `2026-02-07`
   - A minimal, responsive, and feature-rich Jekyll theme for technical writing.
 
 - [**AhmadIbrahiim/Website-downloader**](https://github.com/AhmadIbrahiim/Website-downloader) - ⭐ **6.7k** | 🍴 1.5k | 📅 `2026-07-08`
@@ -1717,7 +1717,7 @@
 - [**anonystick/anonystick**](https://github.com/anonystick/anonystick) - ⭐ **2.8k** | 🍴 867 | 📅 `2026-04-08`
   - FullStack
 
-- [**NomaDamas/slides-grab**](https://github.com/NomaDamas/slides-grab) - ⭐ **1.2k** | 🍴 131 | 📅 `2026-06-06`
+- [**NomaDamas/slides-grab**](https://github.com/NomaDamas/slides-grab) - ⭐ **1.2k** | 🍴 130 | 📅 `2026-06-06`
   - Best harness + editor + linter for generating slides in Claude Code / Codex - Claude Design Open Source Alternative
 
 - [**bear2u/my-skills**](https://github.com/bear2u/my-skills) - ⭐ **947** | 🍴 205 | 📅 `2026-08-29`
@@ -1726,10 +1726,10 @@
 - [**digitalcraftsman/hugo-material-docs**](https://github.com/digitalcraftsman/hugo-material-docs) - ⭐ **696** | 🍴 174 | 📅 `2026-02-07`
   - Port of Martin Donath's mkdocs-material theme to Hugo
 
-- [**eugenekolo/sec-tools**](https://github.com/eugenekolo/sec-tools) - ⭐ **692** | 🍴 142 | 📅 `2026-03-17`
+- [**eugenekolo/sec-tools**](https://github.com/eugenekolo/sec-tools) - ⭐ **693** | 🍴 142 | 📅 `2026-03-17`
   - A set of security related tools
 
-- [**OWASP/owasp.github.io**](https://github.com/OWASP/owasp.github.io) - ⭐ **670** | 🍴 323 | 📅 `2026-02-05`
+- [**OWASP/owasp.github.io**](https://github.com/OWASP/owasp.github.io) - ⭐ **671** | 🍴 323 | 📅 `2026-02-05`
   - OWASP Foundation main site repository
 
 - [**evondev/evondevKit**](https://github.com/evondev/evondevKit) - ⭐ **578** | 🍴 91 | 📅 `2026-11-15`
@@ -1742,7 +1742,7 @@
 - [**mduongvandinh/llm-wiki**](https://github.com/mduongvandinh/llm-wiki) - ⭐ **222** | 🍴 94 | 📅 `2026-04-07`
   - Hệ thống knowledge base cá nhân hoàn toàn tự động, vận hành bởi LLM. Dựa trên pattern LLM Wiki của Andrej Karpathy.
 
-- [**usnistgov/ACVP**](https://github.com/usnistgov/ACVP) - ⭐ **218** | 🍴 81 | 📅 `2026-06-17`
+- [**usnistgov/ACVP**](https://github.com/usnistgov/ACVP) - ⭐ **219** | 🍴 81 | 📅 `2026-06-17`
   - Industry Working Group on Automated Cryptographic Algorithm Validation
 
 - [**ditikrushna/End-to-End-Diabetes-Prediction-Application-Using-Machine-Learning**](https://github.com/ditikrushna/End-to-End-Diabetes-Prediction-Application-Using-Machine-Learning) - ⭐ **193** | 🍴 70 | 📅 `2026-05-04`
@@ -1768,7 +1768,7 @@
 
 ### C `(27)`
 
-- [**JustVugg/colibri**](https://github.com/JustVugg/colibri) - ⭐ **54.5k** | 🍴 6.6k | 📅 `2026-07-14`
+- [**JustVugg/colibri**](https://github.com/JustVugg/colibri) - ⭐ **54.8k** | 🍴 6.6k | 📅 `2026-07-14`
   - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
 
 - [**DeusData/codebase-memory-mcp**](https://github.com/DeusData/codebase-memory-mcp) - ⭐ **49.6k** | 🍴 4.2k | 📅 `2026-06-17`
@@ -1794,10 +1794,10 @@
 - [**concurrencykit/ck**](https://github.com/concurrencykit/ck) - ⭐ **2.7k** | 🍴 339 | 📅 `2026-05-11`
   - Concurrency primitives, safe memory reclamation mechanisms and non-blocking (including lock-free) data structures designed to aid in the research, design and implementation of high performance concurrent systems developed in C99+.
 
-- [**NebuSec/CyberMeowfia**](https://github.com/NebuSec/CyberMeowfia) - ⭐ **1.9k** | 🍴 444 | 📅 `2026-07-09`
+- [**NebuSec/CyberMeowfia**](https://github.com/NebuSec/CyberMeowfia) - ⭐ **1.9k** | 🍴 442 | 📅 `2026-07-09`
   - PoCs and exploits for CVEs discovered by NebuSec.
 
-- [**microsoft/SymCrypt**](https://github.com/microsoft/SymCrypt) - ⭐ **901** | 🍴 93 | 📅 `2026-05-20`
+- [**microsoft/SymCrypt**](https://github.com/microsoft/SymCrypt) - ⭐ **902** | 🍴 93 | 📅 `2026-05-20`
   - Core cryptographic library for Windows, Azure Linux and other products
 
 - [**libtom/libtommath**](https://github.com/libtom/libtommath) - ⭐ **817** | 🍴 226 | 📅 `2026-04-24`
@@ -1815,7 +1815,7 @@
 - [**apache/apr**](https://github.com/apache/apr) - ⭐ **540** | 🍴 229 | 📅 `2026-05-13`
   - Mirror of Apache Portable Runtime
 
-- [**relic-toolkit/relic**](https://github.com/relic-toolkit/relic) - ⭐ **514** | 🍴 188 | 📅 `2026-05-08`
+- [**relic-toolkit/relic**](https://github.com/relic-toolkit/relic) - ⭐ **513** | 🍴 188 | 📅 `2026-05-08`
   - Code
 
 - [**gost-engine/engine**](https://github.com/gost-engine/engine) - ⭐ **470** | 🍴 201 | 📅 `2026-05-03`
@@ -1838,7 +1838,7 @@
 - [**openssl-projects/pkcs11-provider**](https://github.com/openssl-projects/pkcs11-provider) - ⭐ **129** | 🍴 96 | 📅 `2026-05-10`
   - A pkcs#11 provider for OpenSSL 3.0+
 
-- [**wolfSSL/osp**](https://github.com/wolfSSL/osp) - ⭐ **45** | 🍴 51 | 📅 `2026-05-04`
+- [**wolfSSL/osp**](https://github.com/wolfSSL/osp) - ⭐ **46** | 🍴 51 | 📅 `2026-05-04`
   - wolfSSL Open Source project ports
 
 - [**Majestic9169/USC-CTF-Fall-2024**](https://github.com/Majestic9169/USC-CTF-Fall-2024) - ⭐ **1** | 🍴 0 | 📅 `2026-06-27`
@@ -1850,8 +1850,8 @@
 
 ### C++ `(21)`
 
-- [**Niko1221/Strata**](https://github.com/Niko1221/Strata) - ⭐ **50.3k** | 🍴 5.7k | 📅 `2026-10-01`
-  - Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.
+- [**Niko1221/Strata**](https://github.com/Niko1221/Strata) - ⭐ **51.1k** | 🍴 5.8k | 📅 `2026-10-01`
+  - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 - [**grpc/grpc**](https://github.com/grpc/grpc) - ⭐ **45.5k** | 🍴 11.3k | 📅 `2026-07-11`
   - C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
@@ -1865,7 +1865,7 @@
 - [**fmtlib/fmt**](https://github.com/fmtlib/fmt) - ⭐ **26.0k** | 🍴 3.1k | 📅 `2026-09-04`
   - A modern formatting library
 
-- [**imputnet/helium**](https://github.com/imputnet/helium) - ⭐ **23.3k** | 🍴 733 | 📅 `2026-08-27`
+- [**imputnet/helium**](https://github.com/imputnet/helium) - ⭐ **23.4k** | 🍴 737 | 📅 `2026-08-27`
   - Private, fast, and honest web browser
 
 - [**catchorg/Catch2**](https://github.com/catchorg/Catch2) - ⭐ **21.7k** | 🍴 3.4k | 📅 `2026-07-11`
@@ -1874,16 +1874,16 @@
 - [**abseil/abseil-cpp**](https://github.com/abseil/abseil-cpp) - ⭐ **18.2k** | 🍴 3.2k | 📅 `2026-07-11`
   - Abseil Common Libraries (C++)
 
-- [**wazuh/wazuh**](https://github.com/wazuh/wazuh) - ⭐ **18.0k** | 🍴 2.7k | 📅 `2026-08-13`
+- [**wazuh/wazuh**](https://github.com/wazuh/wazuh) - ⭐ **18.1k** | 🍴 2.7k | 📅 `2026-08-13`
   - Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.
 
 - [**PrismLauncher/PrismLauncher**](https://github.com/PrismLauncher/PrismLauncher) - ⭐ **11.3k** | 🍴 1.8k | 📅 `2026-04-13`
   - A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC)
 
-- [**zeux/meshoptimizer**](https://github.com/zeux/meshoptimizer) - ⭐ **9.1k** | 🍴 783 | 📅 `2026-07-11`
+- [**zeux/meshoptimizer**](https://github.com/zeux/meshoptimizer) - ⭐ **9.1k** | 🍴 785 | 📅 `2026-07-11`
   - Mesh optimization library that makes meshes smaller and faster to render
 
-- [**TwilitRealm/dusklight**](https://github.com/TwilitRealm/dusklight) - ⭐ **6.6k** | 🍴 513 | 📅 `2026-05-12`
+- [**TwilitRealm/dusklight**](https://github.com/TwilitRealm/dusklight) - ⭐ **6.6k** | 🍴 515 | 📅 `2026-05-12`
   - Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.
 
 - [**chriskohlhoff/asio**](https://github.com/chriskohlhoff/asio) - ⭐ **6.3k** | 🍴 1.5k | 📅 `2026-07-11`
@@ -1892,7 +1892,7 @@
 - [**weidai11/cryptopp**](https://github.com/weidai11/cryptopp) - ⭐ **5.5k** | 🍴 1.7k | 📅 `2026-05-22`
   - free C++ class library of cryptographic schemes
 
-- [**randombit/botan**](https://github.com/randombit/botan) - ⭐ **3.4k** | 🍴 674 | 📅 `2026-04-19`
+- [**randombit/botan**](https://github.com/randombit/botan) - ⭐ **3.4k** | 🍴 675 | 📅 `2026-04-19`
   - Cryptography Toolkit
 
 - [**quickshell-mirror/quickshell**](https://github.com/quickshell-mirror/quickshell) - ⭐ **3.3k** | 🍴 287 | 📅 `2026-06-30`
@@ -1910,22 +1910,22 @@
 - [**Bitfaring/Deskhub**](https://github.com/Bitfaring/Deskhub) - ⭐ **155** | 🍴 39 | 📅 `2026-08-13`
   - Open-source remote desktop for Windows, macOS, Linux, Android and iOS. Share your screen and control your computer over your own network or VPN.
 
-- [**BenjaminYde/CPP-Guide**](https://github.com/BenjaminYde/CPP-Guide) - ⭐ **82** | 🍴 7 | 📅 `2026-02-06`
+- [**BenjaminYde/CPP-Guide**](https://github.com/BenjaminYde/CPP-Guide) - ⭐ **83** | 🍴 7 | 📅 `2026-02-06`
   - Modern C++ (C++17/20/23) guide and cheat sheet with runnable examples. Zero-setup dev environment using Docker and VS Code Dev Containers on Linux. 🚀
 
 
 ### Shell `(17)`
 
-- [**mattpocock/skills**](https://github.com/mattpocock/skills) - ⭐ **338.5k** | 🍴 28.6k | 📅 `2026-03-20`
+- [**mattpocock/skills**](https://github.com/mattpocock/skills) - ⭐ **339.6k** | 🍴 28.7k | 📅 `2026-03-20`
   - Skills for Real Engineers. Straight from my .agents directory.
 
-- [**obra/superpowers**](https://github.com/obra/superpowers) - ⭐ **332.2k** | 🍴 29.7k | 📅 `2026-05-12`
+- [**obra/superpowers**](https://github.com/obra/superpowers) - ⭐ **332.9k** | 🍴 29.8k | 📅 `2026-05-12`
   - An agentic skills framework & software development methodology that works.
 
-- [**msitarzewski/agency-agents**](https://github.com/msitarzewski/agency-agents) - ⭐ **173.0k** | 🍴 28.3k | 📅 `2026-04-06`
+- [**msitarzewski/agency-agents**](https://github.com/msitarzewski/agency-agents) - ⭐ **173.1k** | 🍴 28.3k | 📅 `2026-04-06`
   - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
-- [**obsidianmd/obsidian-skills**](https://github.com/obsidianmd/obsidian-skills) - ⭐ **56.1k** | 🍴 4.0k | 📅 `2026-06-28`
+- [**obsidianmd/obsidian-skills**](https://github.com/obsidianmd/obsidian-skills) - ⭐ **56.3k** | 🍴 4.0k | 📅 `2026-06-28`
   - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
 - [**dockur/windows**](https://github.com/dockur/windows) - ⭐ **54.5k** | 🍴 5.2k | 📅 `2026-06-29`
@@ -1940,7 +1940,7 @@
 - [**steipete/agent-scripts**](https://github.com/steipete/agent-scripts) - ⭐ **7.6k** | 🍴 676 | 📅 `2026-07-10`
   - Scripts for agents, shared between my repositories.
 
-- [**Astrosp/Awesome-OSINT-List**](https://github.com/Astrosp/Awesome-OSINT-List) - ⭐ **4.7k** | 🍴 796 | 📅 `2026-04-19`
+- [**Astrosp/Awesome-OSINT-List**](https://github.com/Astrosp/Awesome-OSINT-List) - ⭐ **4.8k** | 🍴 798 | 📅 `2026-04-19`
   - 📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.
 
 - [**internetwache/GitTools**](https://github.com/internetwache/GitTools) - ⭐ **4.2k** | 🍴 631 | 📅 `2026-05-11`
@@ -1960,7 +1960,7 @@
 - [**taovietducofficial/CI-CD-Beginner**](https://github.com/taovietducofficial/CI-CD-Beginner) - ⭐ **156** | 🍴 25 | 📅 `2026-08-12`
   - Production CI/CD pipeline template with quality gates, container security, SLSA provenance, cosign signing, and automated release management.
 
-- [**CommandCodeAI/desktop**](https://github.com/CommandCodeAI/desktop) - ⭐ **122** | 🍴 12 | 📅 `2026-11-24`
+- [**CommandCodeAI/desktop**](https://github.com/CommandCodeAI/desktop) - ⭐ **124** | 🍴 12 | 📅 `2026-11-24`
   - Desktop App For Command Code
 
 - [**vascoray/soc-toolkit-termux**](https://github.com/vascoray/soc-toolkit-termux) - ⭐ **6** | 🍴 0 | 📅 `2026-11-18`
@@ -1972,18 +1972,18 @@
 - [**iOfficeAI/OfficeCLI**](https://github.com/iOfficeAI/OfficeCLI) - ⭐ **33.8k** | 🍴 2.3k | 📅 `2026-07-08`
   - OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
 
-- [**dotnet/skills**](https://github.com/dotnet/skills) - ⭐ **6.4k** | 🍴 520 | 📅 `2026-07-08`
+- [**dotnet/skills**](https://github.com/dotnet/skills) - ⭐ **6.5k** | 🍴 522 | 📅 `2026-07-08`
   - Repository for skills to assist AI coding agents with .NET and C#
 
 - [**dockersamples/example-voting-app**](https://github.com/dockersamples/example-voting-app) - ⭐ **5.9k** | 🍴 16.7k | 📅 `2026-05-25`
   - Example distributed app composed of multiple containers for Docker, Compose, Swarm, and Kubernetes
 
-- [**openclaw/openclaw-windows-node**](https://github.com/openclaw/openclaw-windows-node) - ⭐ **2.2k** | 🍴 362 | 📅 `2026-09-27`
+- [**openclaw/openclaw-windows-node**](https://github.com/openclaw/openclaw-windows-node) - ⭐ **2.2k** | 🍴 363 | 📅 `2026-09-27`
   - Windows companion suite for OpenClaw
 
 - [**microsoft/EventLogExpert**](https://github.com/microsoft/EventLogExpert) - ⭐ **598** | 🍴 60 | 📅 `2026-07-28`
 
-- [**usnistgov/ACVP-Server**](https://github.com/usnistgov/ACVP-Server) - ⭐ **137** | 🍴 41 | 📅 `2026-05-09`
+- [**usnistgov/ACVP-Server**](https://github.com/usnistgov/ACVP-Server) - ⭐ **138** | 🍴 41 | 📅 `2026-05-09`
   - A repository tracking releases of NIST's ACVP server. See www.github.com/usnistgov/ACVP for the protocol.
 
 - [**cherry9001/tiktok-live-bar**](https://github.com/cherry9001/tiktok-live-bar) - ⭐ **132** | 🍴 145 | 📅 `2026-08-12`
@@ -2000,7 +2000,7 @@
 
 ### MDX `(3)`
 
-- [**dair-ai/Prompt-Engineering-Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) - ⭐ **80.5k** | 🍴 8.8k | 📅 `2026-08-23`
+- [**dair-ai/Prompt-Engineering-Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) - ⭐ **80.6k** | 🍴 8.8k | 📅 `2026-08-23`
   - 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
 
 - [**mintlify/docs**](https://github.com/mintlify/docs) - ⭐ **469** | 🍴 248 | 📅 `2026-11-07`
@@ -2039,7 +2039,7 @@
 - [**ChrisTitusTech/winutil**](https://github.com/ChrisTitusTech/winutil) - ⭐ **67.1k** | 🍴 3.9k | 📅 `2026-06-29`
   - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 
-- [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) - ⭐ **45.7k** | 🍴 6.9k | 📅 `2026-06-24`
+- [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) - ⭐ **45.8k** | 🍴 6.9k | 📅 `2026-06-24`
   - Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端
 
 - [**mandiant/flare-vm**](https://github.com/mandiant/flare-vm) - ⭐ **9.4k** | 🍴 1.1k | 📅 `2026-09-22`
@@ -2060,19 +2060,19 @@
 
 ### Java `(3)`
 
-- [**NationalSecurityAgency/ghidra**](https://github.com/NationalSecurityAgency/ghidra) - ⭐ **102.1k** | 🍴 11.6k | 📅 `2026-08-03`
+- [**NationalSecurityAgency/ghidra**](https://github.com/NationalSecurityAgency/ghidra) - ⭐ **102.2k** | 🍴 11.7k | 📅 `2026-08-03`
   - Ghidra is a software reverse engineering (SRE) framework
 
 - [**opendataloader-project/opendataloader-pdf**](https://github.com/opendataloader-project/opendataloader-pdf) - ⭐ **30.4k** | 🍴 2.9k | 📅 `2026-04-10`
   - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
-- [**LaurieWired/GhidraMCP**](https://github.com/LaurieWired/GhidraMCP) - ⭐ **12.1k** | 🍴 1.3k | 📅 `2026-08-03`
+- [**LaurieWired/GhidraMCP**](https://github.com/LaurieWired/GhidraMCP) - ⭐ **12.2k** | 🍴 1.4k | 📅 `2026-08-03`
   - MCP Server for Ghidra
 
 
 ### CSS `(3)`
 
-- [**Nutlope/hallmark**](https://github.com/Nutlope/hallmark) - ⭐ **66.1k** | 🍴 3.7k | 📅 `2026-07-12`
+- [**Nutlope/hallmark**](https://github.com/Nutlope/hallmark) - ⭐ **66.9k** | 🍴 3.7k | 📅 `2026-07-12`
   - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 - [**isocpp/CppCoreGuidelines**](https://github.com/isocpp/CppCoreGuidelines) - ⭐ **45.5k** | 🍴 5.6k | 📅 `2026-02-06`
@@ -2102,7 +2102,7 @@
 
 ### PHP `(2)`
 
-- [**paragonie/awesome-appsec**](https://github.com/paragonie/awesome-appsec) - ⭐ **7.2k** | 🍴 822 | 📅 `2026-02-01`
+- [**paragonie/awesome-appsec**](https://github.com/paragonie/awesome-appsec) - ⭐ **7.2k** | 🍴 824 | 📅 `2026-02-01`
   - A curated list of resources for learning about application security
 
 - [**vaishnavid0604/agriculture-portal**](https://github.com/vaishnavid0604/agriculture-portal) - ⭐ **145** | 🍴 34 | 📅 `2026-05-30`
@@ -2135,7 +2135,7 @@
 
 ### Visual Basic .NET `(1)`
 
-- [**Lake1059/FFmpegFreeUI**](https://github.com/Lake1059/FFmpegFreeUI) - ⭐ **8.6k** | 🍴 520 | 📅 `2026-08-18`
+- [**Lake1059/FFmpegFreeUI**](https://github.com/Lake1059/FFmpegFreeUI) - ⭐ **8.6k** | 🍴 521 | 📅 `2026-08-18`
   - 3FUI 是 ffmpeg 在 Windows 上的轻度专业交互外壳，收录大量参数，界面美观，交互友好。此项目面向国内使用环境，让普通人也能够轻松压制视频和转换格式。
 
 
@@ -2153,7 +2153,7 @@
 
 ### Batchfile `(1)`
 
-- [**massgravel/Microsoft-Activation-Scripts**](https://github.com/massgravel/Microsoft-Activation-Scripts) - ⭐ **202.0k** | 🍴 19.0k | 📅 `2026-07-18`
+- [**massgravel/Microsoft-Activation-Scripts**](https://github.com/massgravel/Microsoft-Activation-Scripts) - ⭐ **202.1k** | 🍴 19.0k | 📅 `2026-07-18`
   - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
 
 
@@ -2165,13 +2165,13 @@
 
 ### Clojure `(1)`
 
-- [**penpot/penpot**](https://github.com/penpot/penpot) - ⭐ **63.1k** | 🍴 4.5k | 📅 `2026-06-23`
+- [**penpot/penpot**](https://github.com/penpot/penpot) - ⭐ **63.2k** | 🍴 4.5k | 📅 `2026-06-23`
   - Penpot: The open-source design platform for Product teams that need scalable collaboration.
 
 
 ### Less `(1)`
 
-- [**catppuccin/userstyles**](https://github.com/catppuccin/userstyles) - ⭐ **1.2k** | 🍴 307 | 📅 `2026-06-13`
+- [**catppuccin/userstyles**](https://github.com/catppuccin/userstyles) - ⭐ **1.2k** | 🍴 308 | 📅 `2026-06-13`
   - 🖌 Soothing pastel userstyles
 
 
@@ -2183,7 +2183,7 @@
 
 ### Markdown `(1)`
 
-- [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) - ⭐ **567.2k** | 🍴 53.0k | 📅 `2026-04-29`
+- [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) - ⭐ **567.5k** | 🍴 53.0k | 📅 `2026-04-29`
   - Master programming by recreating your favorite technologies from scratch.
 
 
@@ -2207,7 +2207,7 @@
 
 ### YARA `(1)`
 
-- [**Neo23x0/signature-base**](https://github.com/Neo23x0/signature-base) - ⭐ **3.1k** | 🍴 684 | 📅 `2026-04-19`
+- [**Neo23x0/signature-base**](https://github.com/Neo23x0/signature-base) - ⭐ **3.1k** | 🍴 683 | 📅 `2026-04-19`
   - YARA signature and IOC database for my scanners and tools
 
 

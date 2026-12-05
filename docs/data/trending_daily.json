@@ -2,154 +2,298 @@
   "repos": [
     {
       "rank": 1,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "owner": "elementalsouls",
-      "name": "Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 34287,
-      "forks": 3356,
-      "stars_since": "1,418",
+      "full_name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "stars": 339583,
+      "forks": 28709,
+      "stars_since": "694",
       "since": "daily",
       "period_label": "today",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+          "username": "mattpocock"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "username": "claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
-          "username": "elementalsouls"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
-          "username": "injectifytest"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "username": "rudycelekli"
+          "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
+          "username": "gabimoncha"
         }
       ],
       "source": "github"
     },
     {
       "rank": 2,
-      "full_name": "obra/superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 332170,
-      "forks": 29718,
-      "stars_since": "906",
+      "full_name": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 91043,
+      "forks": 39537,
+      "stars_since": "49",
       "since": "daily",
       "period_label": "today",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
-          "username": "obra"
+          "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
+          "username": "laanwj"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
-          "username": "arittr"
+          "avatar": "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
+          "username": "fanquake"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "username": "claude"
+          "avatar": "https://avatars.githubusercontent.com/u/3782274?s=40&v=4",
+          "username": "achow101"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
-          "username": "clkao"
+          "avatar": "https://avatars.githubusercontent.com/u/548488?s=40&v=4",
+          "username": "sipa"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&v=4",
-          "username": "arimu1"
+          "avatar": "https://avatars.githubusercontent.com/u/32963518?s=40&v=4",
+          "username": "hebasto"
         }
       ],
       "source": "github"
     },
     {
       "rank": 3,
-      "full_name": "HKUDS/CLI-Anything",
-      "owner": "HKUDS",
-      "name": "CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 70458,
-      "forks": 6611,
-      "stars_since": "588",
+      "full_name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 17241,
+      "forks": 1203,
+      "stars_since": "231",
       "since": "daily",
       "period_label": "today",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
-          "username": "yuh-yang"
+          "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+          "username": "i-subham23"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+          "username": "AbhinRustagi"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "username": "claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76622021?s=40&v=4",
-          "username": "AiMiDi"
+          "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+          "username": "ankit-thesys"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76780961?s=40&v=4",
-          "username": "omerarslan0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26110883?s=40&v=4",
-          "username": "hito0512"
+          "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&v=4",
+          "username": "zahlekhan"
         }
       ],
       "source": "github"
     },
     {
       "rank": 4,
-      "full_name": "jingyaogong/minimind",
-      "owner": "jingyaogong",
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "full_name": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 75242,
-      "forks": 9965,
-      "stars_since": "512",
+      "stars": 20434,
+      "forks": 2959,
+      "stars_since": "297",
       "since": "daily",
       "period_label": "today",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
-          "username": "jingyaogong"
+          "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
+          "username": "rohitprasad15"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
-          "username": "iomgaa-ycz"
+          "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
+          "username": "devikaverma"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
-          "username": "Linxiushen"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "username": "claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70605804?s=40&v=4",
-          "username": "basil-k-aji-dev"
+          "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&v=4",
+          "username": "rkfshakti"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16349082?s=40&v=4",
-          "username": "readlnh"
+          "avatar": "https://avatars.githubusercontent.com/u/147244828?s=40&v=4",
+          "username": "Ayushdevo"
         }
       ],
       "source": "github"
     },
     {
       "rank": 5,
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Others",
+      "language_color": "#8b949e",
+      "stars": 21323,
+      "forks": 1743,
+      "stars_since": "59",
+      "since": "daily",
+      "period_label": "today",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30880723?s=40&v=4",
+          "username": "Camilotk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22747307?s=40&v=4",
+          "username": "mateusrovedaa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50463866?s=40&v=4",
+          "username": "matheusfelipeog"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6178379?s=40&v=4",
+          "username": "jeffque"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58952984?s=40&v=4",
+          "username": "alissongdev"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 6,
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "language_color": "#A97BFF",
+      "stars": 3093,
+      "forks": 367,
+      "stars_since": "135",
+      "since": "daily",
+      "period_label": "today",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/126038496?s=40&v=4",
+          "username": "ravindu644"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "username": "weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82716291?s=40&v=4",
+          "username": "yoshi3jp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/447101?s=40&v=4",
+          "username": "snowwolf725"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63958697?s=40&v=4",
+          "username": "seriaTvT"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 7213,
+      "forks": 1457,
+      "stars_since": "28",
+      "since": "daily",
+      "period_label": "today",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+          "username": "PurpleCHOIms"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+          "username": "NetVar1337"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "username": "claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+          "username": "ChazyTheBest"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 8,
+      "full_name": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 31391,
+      "forks": 2573,
+      "stars_since": "66",
+      "since": "daily",
+      "period_label": "today",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
+          "username": "varonix0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
+          "username": "maidul98"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
+          "username": "akhilmhdh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
+          "username": "scott-ray-wilson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65645666?s=40&v=4",
+          "username": "sheensantoscapadngan"
+        }
+      ],
+      "source": "github"
+    },
+    {
+      "rank": 9,
       "full_name": "cursor/plugins",
       "owner": "cursor",
       "name": "plugins",
@@ -157,9 +301,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 21349,
-      "forks": 2529,
-      "stars_since": "287",
+      "stars": 21666,
+      "forks": 2630,
+      "stars_since": "279",
       "since": "daily",
       "period_label": "today",
       "contributors": [
@@ -187,395 +331,73 @@
       "source": "github"
     },
     {
-      "rank": 6,
-      "full_name": "firecrawl/firecrawl",
-      "owner": "firecrawl",
-      "name": "firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "rank": 10,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 216149,
-      "forks": 11530,
-      "stars_since": "969",
+      "stars": 60626,
+      "forks": 4910,
+      "stars_since": "158",
       "since": "daily",
       "period_label": "today",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
-          "username": "nickscamara"
+          "avatar": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
+          "username": "OrKoN"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
-          "username": "mogery"
+          "avatar": "https://avatars.githubusercontent.com/u/34244704?s=40&v=4",
+          "username": "Lightning00Blade"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/150964962?s=40&v=4",
-          "username": "rafaelsideguide"
+          "avatar": "https://avatars.githubusercontent.com/u/11618243?s=40&v=4",
+          "username": "yulunz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1450169?s=40&v=4",
-          "username": "abimaelmartell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "username": "claude"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 7,
-      "full_name": "nginx/nginx",
-      "owner": "nginx",
-      "name": "nginx",
-      "url": "https://github.com/nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "language_color": "#555555",
-      "stars": 34340,
-      "forks": 8695,
-      "stars_since": "119",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
-          "username": "mdounin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1236368?s=40&v=4",
-          "username": "arut"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11629712?s=40&v=4",
-          "username": "vl-homutov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2750827?s=40&v=4",
-          "username": "VBart"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105847909?s=40&v=4",
-          "username": "pluknet"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 8,
-      "full_name": "openvinotoolkit/openvino",
-      "owner": "openvinotoolkit",
-      "name": "openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 13728,
-      "forks": 4051,
-      "stars_since": "128",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
-          "username": "ilya-lavrenov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35459624?s=40&v=4",
-          "username": "rkazants"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4737252?s=40&v=4",
-          "username": "ilyachur"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16835333?s=40&v=4",
-          "username": "mvafin"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 9,
-      "full_name": "cathrynlavery/diagram-design",
-      "owner": "cathrynlavery",
-      "name": "diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 78496,
-      "forks": 5459,
-      "stars_since": "761",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&v=4",
-          "username": "cathrynlavery"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "username": "rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "username": "mvanhorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "username": "claude"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 10,
-      "full_name": "mvanhorn/last30days-skill",
-      "owner": "mvanhorn",
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 80154,
-      "forks": 7378,
-      "stars_since": "687",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "username": "mvanhorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "username": "claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
-          "username": "tmchow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-          "username": "iliaal"
+          "avatar": "https://avatars.githubusercontent.com/u/133232582?s=40&v=4",
+          "username": "browser-automation-bot"
         }
       ],
       "source": "github"
     },
     {
       "rank": 11,
-      "full_name": "google-labs-code/stitch-skills",
-      "owner": "google-labs-code",
-      "name": "stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_name": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16068,
-      "forks": 1841,
-      "stars_since": "493",
+      "stars": 125145,
+      "forks": 23929,
+      "stars_since": "215",
       "since": "daily",
       "period_label": "today",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-          "username": "JLXIA"
+          "avatar": "https://avatars.githubusercontent.com/u/48253104?s=40&v=4",
+          "username": "Yijia-Xiao"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
-          "username": "davideast"
+          "avatar": "https://avatars.githubusercontent.com/u/68405458?s=40&v=4",
+          "username": "EdwardoSunny"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "username": "rudycelekli"
+          "avatar": "https://avatars.githubusercontent.com/u/91041827?s=40&v=4",
+          "username": "CadeYu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
-          "username": "Emp1500"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4770?s=40&v=4",
-          "username": "dalmaer"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 12,
-      "full_name": "mjmirza/app-store-compliance",
-      "owner": "mjmirza",
-      "name": "app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 10915,
-      "forks": 888,
-      "stars_since": "399",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34001140?s=40&v=4",
-          "username": "mjmirza"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "username": "rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14197992?s=40&v=4",
-          "username": "satanyakiv"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17190925?s=40&v=4",
-          "username": "harpreetkbadhan"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 13,
-      "full_name": "Tracer-Cloud/opensre",
-      "owner": "Tracer-Cloud",
-      "name": "opensre",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "description": "The open-source agent for CI/CD reliability.",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 17969,
-      "forks": 2418,
-      "stars_since": "366",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33206282?s=40&v=4",
-          "username": "davincios"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85568177?s=40&v=4",
-          "username": "VaibhavUpreti"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8139783?s=40&v=4",
-          "username": "muddlebee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5603242?s=40&v=4",
-          "username": "YauhenBichel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "username": "cursoragent"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 14,
-      "full_name": "toeverything/AFFiNE",
-      "owner": "toeverything",
-      "name": "AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 82082,
-      "forks": 6162,
-      "stars_since": "448",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25152247?s=40&v=4",
-          "username": "darkskygit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
-          "username": "pengx17"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102217452?s=40&v=4",
-          "username": "JimmFly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13579374?s=40&v=4",
-          "username": "EYHN"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 15,
-      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "owner": "XiaoYouChR",
-      "name": "Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 24204,
-      "forks": 1710,
-      "stars_since": "834",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87308195?s=40&v=4",
-          "username": "XiaoYouChR"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16017904?s=40&v=4",
-          "username": "i0ntempest"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/154665575?s=40&v=4",
-          "username": "Alpha-Qian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/142714722?s=40&v=4",
-          "username": "LittleNightSong"
-        }
-      ],
-      "source": "github"
-    },
-    {
-      "rank": 16,
-      "full_name": "zhouxiaoka/autoclip",
-      "owner": "zhouxiaoka",
-      "name": "autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 21522,
-      "forks": 2985,
-      "stars_since": "702",
-      "since": "daily",
-      "period_label": "today",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
-          "username": "zhouxiaoka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "username": "cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/15189961?s=40&v=4",
+          "username": "luohy15"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "username": "claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "username": "codex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100739943?s=40&v=4",
-          "username": "HEOJUNFO"
         }
       ],
       "source": "github"
